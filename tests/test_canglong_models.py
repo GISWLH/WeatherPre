@@ -39,6 +39,7 @@ def test_aliases_do_not_shadow_the_live_model():
     assert C.canonical("cas-canglong") == "canglong" and C.canonical("canglong-r51") == "canglong-r5.1"
 
 def test_superres_grid_conserves_cell_means():
+    pytest.importorskip("torch")
     from weatherpre.canglong.r51 import superres as S
     c = np.random.default_rng(0).gamma(1.0, 3.0, (120, 240)).astype("f4")
     assert np.allclose(np.bincount(S.CELL.ravel(), weights=S.W.ravel()), 1)
@@ -46,6 +47,7 @@ def test_superres_grid_conserves_cell_means():
     assert y.shape == (720, 1440) and y.min() >= 0 and np.abs(S.down(y) - c).max() < 1e-4
 
 def test_member_choice_is_balanced():
+    pytest.importorskip("torch")
     from weatherpre.canglong.r51.choose import pick
     x = np.random.default_rng(1).normal(size=(40, 30)); D = np.abs(x[:, None] - x[None]).mean(-1); g = np.repeat(np.arange(4), 10)
     s, _ = pick(D, g, 2)
