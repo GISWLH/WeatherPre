@@ -79,7 +79,7 @@ def _gpu_route(m: str, t, scale) -> tuple[str, str, object]:
 
 def resolve(model: str, init, leads=None) -> tuple[str, str, object]:
     """-> (backend, canonical_model, init_datetime|'latest').
-    backend in wb2 | opendata | noaa | gefs | cfs | wb2-ext | baseline | canglong | hf | e2s."""
+    backend in wb2 | opendata | noaa | gefs | cfs | wb2-ext | baseline | canglong | canglong-hf | hf | e2s."""
     m, t = _canon(model), _init(init)
     lv = leads if isinstance(leads, L.Leads) else L.parse(lead_hours=leads) if leads is not None else L.parse("7d")
     scale = lv.scale
@@ -104,6 +104,7 @@ def resolve(model: str, init, leads=None) -> tuple[str, str, object]:
             if t == "latest": t = dt.datetime.utcnow().replace(hour=0, minute=0, second=0, microsecond=0)
             return "baseline", m, t
         if m == "canglong": return "canglong", m, t
+        if "canglong-hf" in spec.routes: return "canglong-hf", m, t
     if m == "aurora" and "e2s" in spec.routes and _e2s_local():
         return "e2s", m, t
     if m == "aurora": return "hf", m, t
@@ -284,6 +285,9 @@ def _forecast_s2s(be, m, t, lv: L.Leads, vs, cache):
     if be == "canglong":
         from .adapters import canglong_earth
         return canglong_earth.forecast(t, weeks, vs, cache / "canglong")
+    if be == "canglong-hf":
+        from .adapters import canglong_hf
+        return canglong_hf.forecast(m, t, weeks, vs, cache)
     hours = s2s.s2s_leads(weeks, 6)
     if be == "gefs": u = _gefs(t, hours, cache, precip="tp" in vs)
     elif be == "cfs": u = _cfs(t, hours[1:], vs, cache)

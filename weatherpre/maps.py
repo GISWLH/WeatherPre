@@ -21,13 +21,15 @@ MODEL_COLORS = {"graphcast": "#2a78d6", "pangu": "#eb6834", "fuxi": "#1baf7a", "
                 "aifs-single": "#2a78d6", "aigfs": "#1baf7a", "gfs": "#4a3aa7", "gefs": "#7d5ba6",
                 "ifs-ext": "#e34948", "cfsv2": "#4a3aa7", "persistence": "#8a8984", "climatology": "#b8b7b2",
                 "fcn3": "#76b900", "aifs2": "#1f5fa8", "aurora-1.5": "#2f9e44", "atlas": "#5c940d", "ucast": "#c2255c",
-                "fuxi-s2s": "#1baf7a", "dlesym": "#0b7285", "ace2": "#e67700", "weathernext2": "#eda100"}
+                "fuxi-s2s": "#1baf7a", "dlesym": "#0b7285", "ace2": "#e67700", "weathernext2": "#eda100",
+                "canglong": "#1b998b", "canglong-v6": "#1b998b", "canglong-r5.1": "#e8590c"}
 NWP = {"ifs-hres", "ifs-ens", "gfs", "gefs", "ifs-ext", "cfsv2"}
 BASELINE = {"persistence", "climatology"}
 LABELS = {"ifs-hres": "IFS HRES", "hres": "IFS HRES", "ifs-ens": "IFS ENS mean", "graphcast": "GraphCast", "pangu": "Pangu-Weather",
           "fuxi": "FuXi", "gencast": "GenCast mean", "neuralgcm": "NeuralGCM", "aurora": "Aurora",
           "aifs-single": "AIFS", "aigfs": "AIGFS", "gfs": "GFS", "era5": "ERA5", "gefs": "GEFS mean",
-          "ifs-ext": "ECMWF ext. range", "cfsv2": "CFSv2", "persistence": "Persistence", "climatology": "Climatology"}
+          "ifs-ext": "ECMWF ext. range", "cfsv2": "CFSv2", "persistence": "Persistence", "climatology": "Climatology",
+          "canglong": "CAS-Canglong", "canglong-v6": "CAS-Canglong V6", "canglong-r5.1": "CAS-Canglong R5.1"}
 
 def _cmap(colors, name):
     return mcolors.LinearSegmentedColormap.from_list(name, colors)

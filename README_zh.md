@@ -1,5 +1,5 @@
 <!-- readme-visual-refresh:banner -->
-![WeatherPre：29 个 AI / 数值模式，一次调用，统一的 xarray.Dataset，对 ERA5 评分（手绘头图）](assets/readme/header.svg)
+![WeatherPre：31 个 AI / 数值模式，一次调用，统一的 xarray.Dataset，对 ERA5 评分（手绘头图）](assets/readme/header.svg)
 <!-- /readme-visual-refresh:banner -->
 
 **2026-10-19 预报宇宙更新：** [PBC、GenFocal、灰天鹅 ERF](docs/RESEARCH.md) 已纳入研究目录。`wp.load_research(...)` 默认使用作者官方代码与公开权重，`lite=True` 才加载独立实验实现；PBC 无通用预训练权重，使用官方历史数据拟合流程。
@@ -9,7 +9,7 @@
 # <img src="assets/logo.svg" width="44" align="absmiddle" alt=""> WeatherPre
 
 **一行预报，一行对比。**<br>
-天气尺度（≤ 15 天）与次季节–季节尺度（S2S，> 15 天）预报：29 个 AI / 数值模式（GraphCast、AIFS、Aurora、FourCastNet 3、GEFS、ECMWF 延伸期、CFSv2 …）+ 2 个基准，统一用 WeatherBench-X 对 ERA5 评分。
+天气尺度（≤ 15 天）与次季节–季节尺度（S2S，> 15 天）预报：31 个 AI / 数值模式（GraphCast、AIFS、Aurora、FourCastNet 3、GEFS、ECMWF 延伸期、CFSv2 …）+ 2 个基准，统一用 WeatherBench-X 对 ERA5 评分。
 
 [English](README.md) · [中文](README_zh.md) · [示例](docs/EXAMPLES.md) · [调研](docs/SURVEY.md) · [GPU 路线](docs/GPU.md) · [贡献指南](CONTRIBUTING.md)
 
@@ -30,14 +30,15 @@ cmp.ranking()                                                               # �
 * **输入 模型 × 变量 × 预报期，直接得到结果**：不用处理 GRIB、插值或各家 API，所有模型输出同名同单位的 `xarray.Dataset`。
 * **两种尺度，一个接口**：`"48h"`、`"7d"`、`"15d"` → **天气尺度**（逐预报时效场）；`"6w"`、`"45d"`、`"week3-4"` → **S2S 尺度**（周平均与距平）。
 * **内置精度对比**：`wp.compare(...)` 把所有模型放到同一网格，用 [WeatherBench-X](https://github.com/google-research/weatherbenchX) 计算面积加权 RMSE 与 ACC（过去用 ERA5，最近的循环用 IFS 分析场代替），可对多个起报时刻平均、自动排名和出图。
-* **13 个模型 + 2 个基准无需 GPU**：直接读取 WeatherBench 2、ECMWF Open Data、NOAA 开放数据桶中的现成预报。GPU 模型（AIFS v2、Aurora 1.5、FourCastNet 3、Atlas、U-CAST、WeatherNext 2、FuXi-S2S …）通过 [NVIDIA Earth2Studio](https://github.com/NVIDIA/earth2studio) 或 HF ZeroGPU，**调用方式完全相同**。
-* **不重复造轮子**：每条路线都封装官方产品或上游库。
+* **16 个模型 + 2 个基准无需 GPU**：直接读取 WeatherBench 2、ECMWF Open Data、NOAA 开放数据桶中的现成预报。GPU 模型（AIFS v2、Aurora 1.5、FourCastNet 3、Atlas、U-CAST、WeatherNext 2、FuXi-S2S …）通过 [NVIDIA Earth2Studio](https://github.com/NVIDIA/earth2studio) 或 HF ZeroGPU，**调用方式完全相同**。
+* **不重复造轮子**：第三方模型的每条路线都封装官方产品或上游库；只有我们自己的 CAS-Canglong V6 与 R5.1 网络放在本仓库（`weatherpre.canglong`）。
 
 ## 🚀 安装
 
 ```bash
 pip install "weatherpre @ git+https://github.com/GISWLH/WeatherPre"      # Python >= 3.11
 pip install "weatherpre[gpu] @ git+https://github.com/GISWLH/WeatherPre" "earth2studio[fcn3]"   # 可选：GPU 模型
+pip install "weatherpre[canglong] @ git+https://github.com/GISWLH/WeatherPre"                    # 可选：自己运行 CAS-Canglong V6 / R5.1
 ```
 
 ## ⚡ 快速开始
@@ -52,6 +53,7 @@ ds = wp.forecast("e2s:FCN3", "t2m", "7d", init="2020-10-03")             # 任�
 s = wp.forecast("ifs-ext", "t2m", "6w", init="2020-10-01")               # ECMWF 延伸期，第 1–6 周
 s = wp.forecast("cfsv2", "tp", "week3-4")                                # 最新 CFSv2，第 3–4 周
 s = wp.forecast("canglong", "t2m", "6w")                                 # canglong.earth 上最新的 CAS-Canglong，第 1–6 周
+s = wp.forecast("canglong-r5.1", "t2m", "6w", init="2020-10-01")         # CAS-Canglong R5.1（或 canglong-v6）：已发布的回报
 wp.anomaly(s)                                                            # 相对 ERA5 1990–2017 周气候态的距平
 
 # 精度对比（可对多个起报时刻平均）
@@ -74,17 +76,62 @@ weatherpre compare ifs-ext,gefs,cfsv2,climatology t2m 6w --init 2020-10-01
 **S2S 尺度：2020 年 10 月所有周一/周四起报（9 次），第 1–6 周，周平均对 ERA5**：
 
 ```python
-cmp = wp.compare(["ifs-ext", "gefs", "cfsv2", "persistence", "climatology"], "t2m,z500,tp", "6w", init="2020-10-01..2020-10-29")
+cmp = wp.compare(["canglong-r5.1", "canglong-v6", "ifs-ext", "gefs", "cfsv2", "persistence", "climatology"], "t2m,z500,tp", "6w", init="2020-10-01..2020-10-29")
 ```
 
 | t2m ACC（周平均距平） | 第1周 | 第2周 | 第3周 | 第4周 | 第5周 | 第6周 |
 |---|---:|---:|---:|---:|---:|---:|
-| ECMWF 延伸期（集合平均） | **0.84** | **0.64** | 0.41 | 0.36 | 0.41 | **0.41** |
-| NOAA GEFS（集合平均，至 35 天） | 0.77 | 0.58 | **0.42** | **0.40** | **0.44** | – |
+| **CAS-Canglong R5.1**（200 成员） | 0.88 | 0.66 | **0.51** | **0.47** | **0.50** | **0.47** |
+| **CAS-Canglong V6**（4 成员）† | 0.45 | 0.26 | 0.19 | 0.12 | 0.13 | 0.15 |
+| ECMWF 延伸期，偏差订正 ‡ | **0.90** | **0.73** | 0.49 | 0.45 | **0.50** | 0.44 |
+| ECMWF 延伸期，原始（集合平均） | 0.84 | 0.64 | 0.41 | 0.36 | 0.41 | 0.41 |
+| NOAA GEFS（集合平均，至 35 天） | 0.77 | 0.58 | 0.42 | 0.40 | 0.44 | – |
 | NOAA CFSv2（成员 1） | 0.74 | 0.45 | 0.20 | 0.22 | 0.24 | 0.17 |
 | ERA5 距平持续 | 0.54 | 0.37 | 0.37 | 0.27 | 0.22 | 0.24 |
 
-第 2 周之后技巧迅速下降：第 3 周起集合平均的 t2m ACC 约 0.4，但 RMSE 仅略低于气候态，z500 ACC 降到 0.1–0.3；未订正的单个 CFSv2 成员的 t2m 不如持续预报。完整数据：[`results/examples/s2s_2020-10_scores.csv`](results/examples/s2s_2020-10_scores.csv)。
+| t2m RMSE [K] | 第1周 | 第2周 | 第3周 | 第4周 | 第5周 | 第6周 |
+|---|---:|---:|---:|---:|---:|---:|
+| **CAS-Canglong R5.1**（200 成员） | 0.71 | 1.35 | **1.62** | **1.74** | **1.78** | **1.91** |
+| **CAS-Canglong V6**（4 成员）† | 1.68 | 2.00 | 2.21 | 2.42 | 2.59 | 2.73 |
+| ECMWF 延伸期，偏差订正 ‡ | **0.58** | **1.21** | 1.66 | 1.78 | **1.78** | 1.96 |
+| ECMWF 延伸期，原始（集合平均） | 0.89 | 1.41 | 1.81 | 1.95 | 1.94 | 2.04 |
+| NOAA GEFS（集合平均，至 35 天） | 1.21 | 1.59 | 1.86 | 1.97 | 2.00 | – |
+| NOAA CFSv2（成员 1） | 1.31 | 2.01 | 2.52 | 2.57 | 2.65 | 2.82 |
+| ERA5 距平持续 | 1.83 | 2.16 | 2.19 | 2.39 | 2.52 | 2.58 |
+| 气候态 | 1.89 | 1.91 | 1.97 | 2.04 | 2.10 | 2.22 |
+
+| z500 ACC（周平均距平） | 第1周 | 第2周 | 第3周 | 第4周 | 第5周 | 第6周 |
+|---|---:|---:|---:|---:|---:|---:|
+| **CAS-Canglong R5.1**（200 成员） | 0.96 | 0.66 | **0.37** | **0.28** | **0.25** | **0.19** |
+| **CAS-Canglong V6**（4 成员）† | 0.27 | 0.14 | 0.17 | 0.06 | 0.04 | 0.03 |
+| ECMWF 延伸期，偏差订正 ‡ | **0.98** | **0.73** | 0.29 | 0.18 | 0.17 | 0.15 |
+| ECMWF 延伸期，原始（集合平均） | 0.97 | **0.73** | 0.31 | 0.19 | 0.19 | **0.19** |
+| NOAA GEFS（集合平均，至 35 天） | 0.97 | 0.69 | 0.29 | 0.09 | 0.12 | – |
+| NOAA CFSv2（成员 1） | 0.94 | 0.38 | 0.02 | 0.08 | 0.00 | -0.02 |
+| ERA5 距平持续 | 0.26 | 0.08 | 0.23 | 0.03 | -0.07 | -0.05 |
+
+| tp ACC（周平均距平） | 第1周 | 第2周 | 第3周 | 第4周 | 第5周 | 第6周 |
+|---|---:|---:|---:|---:|---:|---:|
+| **CAS-Canglong R5.1**（200 成员） | 0.70 | 0.44 | **0.28** | **0.23** | 0.21 | 0.18 |
+| **CAS-Canglong V6**（4 成员）† | 0.24 | 0.13 | 0.11 | 0.11 | 0.17 | 0.15 |
+| ECMWF 延伸期，偏差订正 ‡ | **0.75** | **0.48** | **0.28** | **0.23** | **0.23** | **0.19** |
+| ECMWF 延伸期，原始（集合平均） | 0.74 | 0.46 | 0.27 | 0.22 | 0.22 | **0.19** |
+| NOAA GEFS（集合平均，至 35 天） | 0.71 | 0.44 | **0.28** | 0.20 | 0.19 | – |
+| NOAA CFSv2（成员 1） | 0.53 | 0.21 | 0.12 | 0.11 | 0.09 | 0.07 |
+| ERA5 距平持续 | 0.19 | 0.12 | 0.06 | 0.08 | 0.05 | 0.07 |
+
+† 2020 年 10 月对 V6 不是完全独立的检验：没有用 2020 年及以后的数据训练，但其上一代模型的检查点按 2020–2023 年挑选。R5.1 的训练和调整只用到 2019 年为止的数据。‡ `ifs-ext` 返回原始预报；这一行扣除了 ECMWF 自身 2000–2019 年回报的平均误差（[`scripts/score_ifs_corrected.py`](scripts/score_ifs_corrected.py)）。
+
+结果说明：
+
+* **R5.1 第 1–2 周**：三个变量都落后于订正后的 ECMWF（t2m ACC 第 1 周 0.88 对 0.90，第 2 周 0.66 对 0.73）。
+* **R5.1 第 3–6 周**：z500 ACC 每周在 9 次起报中有 6–8 次高于 ECMWF；t2m 和降水与之大致相当。R5.1 的 t2m 明显优于*原始* ECMWF，主要来自偏差：R5.1 自带偏差订正，原始预报没有。
+* **V6** 的误差远大于 R5.1 和业务集合预报，t2m 不如距平持续。它从两个周平均场起报，看不到最近一天的状态；当初选用它是因为中国周降水的分布，本次全球对比不衡量这一点。全球周平均预报请用 R5.1。
+* 第 3 周起，最好的 RMSE 也只略低于气候态。GEFS 和 CFSv2 未做偏差订正。
+
+这是示例，不是排名：同一个月内 9 次相互重叠的起报，样本很小。两个 CAS-Canglong 模型都从 ERA5 起报，又对 ERA5 评分；ECMWF 和 NOAA 从各自的分析场起报。完整数据：[`s2s_2020-10_scores.csv`](results/examples/s2s_2020-10_scores.csv)、[逐次起报](results/examples/s2s_2020-10_scores_per_init.csv)、[ECMWF 订正](results/examples/s2s_2020-10_scores_ifs_corrected.csv)。
+
+图中是未订正的 ECMWF 预报；t2m 请对照上表的订正行。
 
 <img src="docs/img/s2s_2020-10_scores.png" width="100%">
 <img src="docs/img/s2s_2020-10-01_week3_t2m.png" width="100%">
@@ -134,6 +181,8 @@ cmp = wp.compare(["ifs-ext", "gefs", "cfsv2", "persistence", "climatology"], "t2
 | [`ifs-ext`](https://www.ecmwf.int/en/forecasts/documentation-and-support/extended-range) ECMWF extended range (ens. mean) | NWP | ✅ hosted | wb2-ext | 1.5° | 46 d, weekly means | 2016–2022, Mon/Thu inits (WB2) | WB2 terms |
 | [`cfsv2`](https://registry.opendata.aws/noaa-cfs/) NOAA CFSv2 | NWP | ✅ hosted | cfs | 1° | ≤9 months | 2020 → now (NOAA S3), member 1 | public domain |
 | [`canglong`](https://github.com/GISWLH/CAS-Canglong) CAS-Canglong (atmosphere) | AI | ✅ hosted | canglong | 1° | 6 weeks, weekly means | latest live run (canglong.earth) | see canglong.earth |
+| [`canglong-v6`](https://huggingface.co/LonghaoWang/CAS-Canglong-V6) CAS-Canglong V6 (4 members) | AI | ✅ hosted | canglong-hf | 0.25° (hosted 1.5°) | 6 weeks, weekly means | Oct 2020 hindcasts (HF); any date on a GPU with an ERA5 state | weights MIT |
+| [`canglong-r5.1`](https://huggingface.co/LonghaoWang/CAS-Canglong-R5.1) CAS-Canglong R5.1 (200 members) | AI | ✅ hosted | canglong-hf | 1.5° (0.25° with R5.1-SR) | 42 d, daily steps, weekly means | Oct 2020 hindcasts (HF); any date on a GPU with an ERA5 state | weights MIT |
 | [`climatology`](https://weatherbench2.readthedocs.io) ERA5 climatology | baseline | ✅ hosted | baseline | 1.5° | any | any date (1990–2017 clim.) | Copernicus |
 | [`persistence`](https://weatherbench2.readthedocs.io) ERA5 anomaly persistence | baseline | ✅ hosted | baseline | 1.5° | any | 1959 – 2023-01 (ERA5 in WB2) | Copernicus |
 | [`ucast`](https://arxiv.org/abs/2604.09041) U-CAST | AI | 🟡 GPU | Earth2Studio `UCast` | 1.5° | 12 h steps | any date | see model card |
@@ -145,9 +194,9 @@ cmp = wp.compare(["ifs-ext", "gefs", "cfsv2", "persistence", "climatology"], "t2
 
 | Method | Role | Availability |
 |---|---|---|
-| [`pbc`](https://doi.org/10.1038/s41586-026-11126-x) | calibration | fit historical CDFs, climatology and observable lags first |
-| [`genfocal`](https://doi.org/10.1038/s42256-026-01308-7) | downscaling | two-stage lite; official JAX weights require upstream runtime |
-| [`translocation`](https://doi.org/10.1126/sciadv.ady9406) | diagnostic | supply a differentiable pretrained backbone for scientific use |
+| [`pbc`](https://doi.org/10.1038/s41586-026-11126-x) | calibration | official author scripts; fit historical data (no universal weights) |
+| [`genfocal`](https://doi.org/10.1038/s42256-026-01308-7) | downscaling | official pinned JAX/Flax and published ReFlow + EMA checkpoints |
+| [`translocation`](https://doi.org/10.1126/sciadv.ady9406) | diagnostic | official pretrained GraphCast + author-referenced ERF diagnostics |
 <!-- MODELS:END -->
 
 ## ⚠️ 局限
@@ -155,7 +204,7 @@ cmp = wp.compare(["ifs-ext", "gefs", "cfsv2", "persistence", "climatology"], "t2
 * 各存档覆盖不同：WeatherBench 2 预报为 1.5°、多为 2018–2022；ECMWF Open Data 仅保留约 4 天；GEFSv12 自 2020-09-23 起、00Z 可到 35 天；CFSv2（成员 1）未做偏差订正，S2S 距平含模式气候漂移（如高原地区）。
 * 其他原生网格的模型先平滑到 WB2 1.5° 网格再评分，模型间公平，但与 WB2 的守恒插值不完全相同。
 * GPU 路线已用 Earth2Studio 的 `Persistence` 模型在 CPU 上端到端测试；大模型需要 CUDA GPU，部分权重为非商用许可。
-* `canglong` 只提供 canglong.earth 上最新的一次运行（无存档），暂时无法对 ERA5 评分；且未做漂移订正：2026-10-08 起报的一次运行中，60°N 以北面积平均 2 m 气温比 ERA5 1990–2017 周气候态第 1 周高 5 K、第 6 周高 14 K，而 60°S–60°N 保持在 ±1 K 以内。其高纬 `wp.anomaly()` 应视为模式漂移。
+* `canglong` 只提供 canglong.earth 上最新的一次运行（无存档），暂时无法对 ERA5 评分（`canglong-v6`、`canglong-r5.1` 有可评分的回报）；且未做漂移订正：2026-10-08 起报的一次运行中，60°N 以北面积平均 2 m 气温比 ERA5 1990–2017 周气候态第 1 周高 5 K、第 6 周高 14 K，而 60°S–60°N 保持在 ±1 K 以内。其高纬 `wp.anomaly()` 应视为模式漂移。
 
 ## 📚 引用与许可
 

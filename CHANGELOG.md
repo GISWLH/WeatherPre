@@ -1,8 +1,17 @@
 # Changelog
 
-## Unreleased (2026-10-18)
+## 0.4.0 (2026-12-31)
 
-* New hosted S2S model **`canglong`** (aliases `cas-canglong`, `canglong-s2s`): weekly means for weeks 1–6 of the latest
+* **CAS-Canglong V6 and R5.1** are part of WeatherPre: inference code in `weatherpre.canglong` (`CanglongV6`,
+  `CanglongR51`), weights on Hugging Face ([V6](https://huggingface.co/LonghaoWang/CAS-Canglong-V6),
+  [R5.1](https://huggingface.co/LonghaoWang/CAS-Canglong-R5.1)). R5.1 includes the texture model T7b and the
+  **R5.1-SR super-resolution** (1.5° → 0.25°, 41 fields, cell means conserved). Install with `pip install "weatherpre[canglong]"`.
+* New hosted models `canglong-v6` and `canglong-r5.1`: October 2020 hindcasts, no GPU needed. Both are in the S2S comparison.
+* The S2S comparison now also lists the ECMWF extended range **after bias correction with its own 2000-2019 reforecasts**
+  (`scripts/score_ifs_corrected.py`). The `ifs-ext` route itself still returns the raw forecast.
+* GPUs without native bf16 (such as the T4) run both models in float32.
+
+* Hosted S2S model **`canglong`** (aliases `cas-canglong`, `canglong-s2s`): weekly means for weeks 1–6 of the latest
   CAS-Canglong atmospheric run published on [canglong.earth](https://canglong.earth) (z500, t850, t2m, msl, tp at 1°).
   Latest run only; not drift-corrected (see Honest limits). Offline tests in `tests/test_canglong_offline.py`.
 

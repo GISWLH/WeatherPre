@@ -15,7 +15,7 @@ class Model:
     label: str
     kind: str                             # "AI" | "NWP" | "baseline"
     scales: tuple[str, ...]               # subset of (WEATHER, S2S)
-    routes: tuple[str, ...]               # wb2 | opendata | noaa | gefs | cfs | wb2-ext | baseline | canglong | hf | e2s
+    routes: tuple[str, ...]               # wb2 | opendata | noaa | gefs | cfs | wb2-ext | baseline | canglong | canglong-hf | hf | e2s
     grid: str
     lead: str
     period: str                           # where hosted data exists
@@ -83,6 +83,12 @@ MODELS: dict[str, Model] = {m.name: m for m in [
     Model("canglong", "CAS-Canglong (atmosphere)", "AI", _S, ("canglong",), "1°", "6 weeks, weekly means",
           "latest live run (canglong.earth)", "see canglong.earth", "https://github.com/GISWLH/CAS-Canglong",
           aliases=("cas-canglong", "canglong-s2s")),
+    Model("canglong-v6", "CAS-Canglong V6 (4 members)", "AI", _S, ("canglong-hf",), "0.25° (hosted 1.5°)", "6 weeks, weekly means",
+          "Oct 2020 hindcasts (HF); any date on a GPU with an ERA5 state", "weights MIT",
+          "https://huggingface.co/LonghaoWang/CAS-Canglong-V6", aliases=("cas-canglong-v6",)),
+    Model("canglong-r5.1", "CAS-Canglong R5.1 (200 members)", "AI", _S, ("canglong-hf",), "1.5° (0.25° with R5.1-SR)", "42 d, daily steps, weekly means",
+          "Oct 2020 hindcasts (HF); any date on a GPU with an ERA5 state", "weights MIT",
+          "https://huggingface.co/LonghaoWang/CAS-Canglong-R5.1", aliases=("canglong-r51", "cas-canglong-r5.1")),
     # ---------------- GPU: HF ZeroGPU / Earth2Studio ----------------
     Model("aurora", "Aurora", "AI", _W, ("hf", "e2s"), "0.25°", "any (chunked)", "any date (ERA5 / IFS ICs)", "MIT",
           "https://doi.org/10.1038/s41586-025-09005-y", e2s="Aurora"),
