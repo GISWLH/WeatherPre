@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.4 (2027-01-01)
+
+* **CAS-Canglong V6 is withdrawn**: `canglong-v6` and `weatherpre.canglong.CanglongV6` are gone. Use `canglong-r5.1`.
+* The test of the official research routes no longer needs the optional `weatherai` package.
+
 ## 0.4.3 (2027-01-01)
 
 * The README comparison figure now covers days 1-15, five variables (with precipitation) and 11 starts instead of one start, two
@@ -21,9 +26,8 @@
 
 ## 0.4.0 (2026-12-31)
 
-* **CAS-Canglong V6 and R5.1** are part of WeatherPre: inference code in `weatherpre.canglong` (`CanglongV6`,
-  `CanglongR51`), weights on Hugging Face ([V6](https://huggingface.co/LonghaoWang/CAS-Canglong-V6),
-  [R5.1](https://huggingface.co/LonghaoWang/CAS-Canglong-R5.1)). R5.1 includes the texture model T7b and the
+* **CAS-Canglong R5.1** (and V6, withdrawn in 0.4.4) is part of WeatherPre: inference code in `weatherpre.canglong`
+  (`CanglongR51`), weights on Hugging Face ([R5.1](https://huggingface.co/LonghaoWang/CAS-Canglong-R5.1)). R5.1 includes the texture model T7b and the
   **R5.1-SR super-resolution** (1.5° → 0.25°, 41 fields, cell means conserved). Install with `pip install "weatherpre[canglong]"`.
 * New hosted models `canglong-v6` and `canglong-r5.1`: October 2020 hindcasts, no GPU needed. Both are in the S2S comparison.
 * The S2S comparison now also lists the ECMWF extended range **after bias correction with its own 2000-2019 reforecasts**

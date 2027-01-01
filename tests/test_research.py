@@ -1,3 +1,6 @@
+import importlib.util
+import sys
+import types
 import numpy as np
 import pytest
 import xarray as xr
@@ -38,7 +41,19 @@ def test_lite_research_factories():
     assert wp.load_research("gray-swan", lite=True).backbone is not None
 
 
+def _stand_in():
+    """The classes load_research looks up, for machines without the optional weatherai package (such as CI)."""
+    class Official:
+        def __init__(self, *, work_dir): pass
+        @classmethod
+        def from_pretrained(cls, **kwargs): return cls(work_dir=None)
+    def lite(**kwargs): raise AssertionError("fell back to the lite version")
+    names = ("PBC", "GenFocal", "Translocation")
+    return types.SimpleNamespace(**{n: type(n, (Official,), {}) for n in names}, **{n + "_lite": lite for n in names})
+
+
 def test_default_dispatch_is_official_without_fallback(monkeypatch):
+    if importlib.util.find_spec("weatherai") is None: monkeypatch.setitem(sys.modules, "weatherai", _stand_in())
     import weatherai
     import weatherpre as wp
     def unavailable(**kwargs):

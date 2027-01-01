@@ -1,4 +1,4 @@
-"""CAS-Canglong V6 / R5.1: hosted hindcasts (offline, faked) and the inference code (small checks that need no weights)."""
+"""CAS-Canglong R5.1: hosted hindcasts (offline, faked) and the inference code (small checks that need no weights)."""
 import datetime as dt, json
 import numpy as np, pytest, xarray as xr
 from weatherpre import api, catalog as C, leads as L
@@ -22,7 +22,7 @@ def hub(monkeypatch, tmp_path):
         f = tmp_path / "src.nc"; _nc({v: k for k, v in H.REPOS.items()}[repo], dt.datetime.fromisoformat(name[:10]), f); return f.read_bytes()
     monkeypatch.setattr(H, "_get", get); return calls
 
-@pytest.mark.parametrize("model", ["canglong-v6", "canglong-r5.1"])
+@pytest.mark.parametrize("model", ["canglong-r5.1"])
 def test_hosted_hindcast(model, hub, tmp_path):
     assert C.get(model).hosted and api.resolve(model, "2020-10-01", W6)[0] == "canglong-hf"
     u = api.forecast(model, "t2m,tp", "week2-4", init="2020-10-05", cache=tmp_path / "c", verbose=False)
@@ -32,8 +32,8 @@ def test_hosted_hindcast(model, hub, tmp_path):
 
 def test_unpublished_start_points_to_the_model_code(hub, tmp_path):
     for init in ("2021-01-04", "latest", "2020-10-01T12"):
-        with pytest.raises(api.BackendUnavailable, match="CanglongV6"):
-            api.forecast("canglong-v6", "t2m", "6w", init=init, cache=tmp_path, verbose=False)
+        with pytest.raises(api.BackendUnavailable, match="CanglongR51"):
+            api.forecast("canglong-r5.1", "t2m", "6w", init=init, cache=tmp_path, verbose=False)
 
 def test_aliases_do_not_shadow_the_live_model():
     assert C.canonical("cas-canglong") == "canglong" and C.canonical("canglong-r51") == "canglong-r5.1"
@@ -55,11 +55,9 @@ def test_member_choice_is_balanced():
 
 def test_calendar_and_networks():
     torch = pytest.importorskip("torch")
-    from weatherpre.canglong.v6.model import SURFACE, UPPER, week_index
     from weatherpre.canglong.r51.core import NAMES, day
     from weatherpre.canglong.r51.net import DayNet
-    assert len(SURFACE) == 26 and len(UPPER) == 10 and len(NAMES) == 41 and day("1979-01-02") == 1
-    assert week_index(dt.date(2020, 10, 8), 1) == 40 and week_index(dt.date(2020, 12, 31), 1) == 0      # turns over with the year
+    assert len(NAMES) == 41 and day("1979-01-02") == 1
     n = DayNet(C=41, extra=47, d0=16, d1=16, d2=64, n1=1, n2=1, nz=4, drop=0., path=0.).eval()
     with torch.no_grad(): y = n(torch.zeros(1, 2 * 41 + 47, 120, 240), torch.zeros(1, 4), torch.zeros(1, 4))
     assert y.shape == (1, 41, 120, 240)
@@ -69,7 +67,3 @@ def test_published_hindcasts():
     for m in H.REPOS:
         u = api.forecast(m, "t2m,z500,tp", "6w", init="2020-10-01", verbose=False)
         assert u.sizes == {"week": 6, "latitude": 121, "longitude": 240} and 270 < float(u.t2m.mean()) < 295
-
-def test_unlisted_model_runs_by_name_only():
-    assert "canglong-v6" in C.MODELS and "canglong-v6" not in set(C.table().model)
-    assert "canglong-v6" not in {m.name for m in C.for_scale(C.S2S)} and "canglong-r5.1" in {m.name for m in C.for_scale(C.S2S)}

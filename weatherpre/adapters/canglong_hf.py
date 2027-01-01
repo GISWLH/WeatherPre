@@ -1,13 +1,13 @@
-"""CAS-Canglong V6 and R5.1 hindcasts, published next to the weights on Hugging Face as small 1.5 deg netCDF files in the S2S schema.
+"""CAS-Canglong R5.1 hindcasts, published next to the weights on Hugging Face as small 1.5 deg netCDF files in the S2S schema.
 
-`hindcast/index.json` in each repository lists the available starts. Other dates need a GPU and an ERA5 state: see
-`weatherpre.canglong` (CanglongV6, CanglongR51)."""
+`hindcast/index.json` in the repository lists the available starts. Other dates need a GPU and an ERA5 state: see
+`weatherpre.canglong` (CanglongR51)."""
 from __future__ import annotations
 import datetime as dt, json, urllib.request, warnings
 from pathlib import Path
 import xarray as xr
 
-REPOS = {"canglong-v6": "LonghaoWang/CAS-Canglong-V6", "canglong-r5.1": "LonghaoWang/CAS-Canglong-R5.1"}
+REPOS = {"canglong-r5.1": "LonghaoWang/CAS-Canglong-R5.1"}
 URL = "https://huggingface.co/{repo}/resolve/main/hindcast/{name}"
 
 def _get(repo: str, name: str) -> bytes:
@@ -37,9 +37,8 @@ def forecast(model: str, init, weeks, variables, cache: Path) -> xr.Dataset:
     from ..api import BackendUnavailable
     have = starts(model); day = "latest" if init == "latest" else f"{init:%Y-%m-%d}"
     if day not in have or (init != "latest" and init.hour):
-        cls = {"canglong-v6": "CanglongV6", "canglong-r5.1": "CanglongR51"}[model]
         raise BackendUnavailable(f"{model}: hosted hindcasts exist for {len(have)} starts ({have[0]} .. {have[-1]}, 00Z), not for {day}. "
-                                 f"Run other dates with weatherpre.canglong.{cls} on a GPU (https://huggingface.co/{REPOS[model]}).")
+                                 f"Run other dates with weatherpre.canglong.CanglongR51 on a GPU (https://huggingface.co/{REPOS[model]}).")
     f = Path(cache) / model / f"{day}.nc"
     if not f.exists():
         f.parent.mkdir(parents=True, exist_ok=True); p = f.with_suffix(".part"); p.write_bytes(_get(REPOS[model], f.name)); p.replace(f)
