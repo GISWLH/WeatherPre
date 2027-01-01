@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.2 (2027-01-01)
+
+* CAS-Canglong V6 is no longer part of the comparisons, figures, READMEs or model list. `canglong-v6` still runs by name.
+
 ## 0.4.1 (2027-01-01)
 
 * `wp.compare(..., mean="daily")` (CLI: `--mean daily`) scores **daily means** (00/06/12/18 UTC) for horizons of 1 to 15 days, so

@@ -72,7 +72,7 @@ if "quickstart" in stage:     # the same four hosted models every 12 h (instanta
     c.plot_maps(str(IMG / "quickstart_z500_maps.png"), "z500", 120)
     print(c); print(c.ranking())
 if "s2s" in stage:            # S2S: every Monday/Thursday init of October 2020, weeks 1-6, vs ERA5 weekly means
-    S2S_MODELS = ["canglong-r5.1", "canglong-v6", "ifs-ext", "gefs", "cfsv2", "persistence", "climatology"]
+    S2S_MODELS = ["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "climatology"]
     def run_s2s():
         c = wp.compare(S2S_MODELS, "t2m,z500,tp", "6w", init="2020-10-01..2020-10-29")
         c.forecasts = {m: d.load() for m, d in c.forecasts.items()}; return c

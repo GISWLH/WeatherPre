@@ -69,3 +69,7 @@ def test_published_hindcasts():
     for m in H.REPOS:
         u = api.forecast(m, "t2m,z500,tp", "6w", init="2020-10-01", verbose=False)
         assert u.sizes == {"week": 6, "latitude": 121, "longitude": 240} and 270 < float(u.t2m.mean()) < 295
+
+def test_unlisted_model_runs_by_name_only():
+    assert "canglong-v6" in C.MODELS and "canglong-v6" not in set(C.table().model)
+    assert "canglong-v6" not in {m.name for m in C.for_scale(C.S2S)} and "canglong-r5.1" in {m.name for m in C.for_scale(C.S2S)}

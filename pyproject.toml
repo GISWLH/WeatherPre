@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "weatherpre"
-version = "0.4.1"
+version = "0.4.2"
 description = "One-call weather (<=15 d) and S2S (>15 d) forecasts from frontier AI + NWP models, with built-in accuracy comparison"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -24,7 +24,7 @@ dependencies = ["numpy", "pandas", "xarray", "zarr", "gcsfs", "netCDF4", "matplo
 [project.optional-dependencies]
 research = ["weatherai @ git+https://github.com/GISWLH/WeatherAI"]
 hf = ["gradio_client", "huggingface_hub"]              # Aurora on the HF ZeroGPU Space
-canglong = ["torch>=2.4", "safetensors", "huggingface_hub"]  # run CAS-Canglong V6 / R5.1 yourself
+canglong = ["torch>=2.4", "safetensors", "huggingface_hub"]  # run CAS-Canglong R5.1 yourself
 gpu = ["earth2studio>=0.19"]                           # + the per-model extra, e.g. earth2studio[fcn3]
 dev = ["pytest", "ruff"]
 

@@ -24,6 +24,7 @@ class Model:
     e2s: str = ""                         # earth2studio.models.px class name (GPU route)
     aliases: tuple[str, ...] = field(default_factory=tuple)
     role: str = "forecast"                 # forecast | calibration | downscaling | diagnostic
+    listed: bool = True                    # False: still runs by name, but left out of tables and counts
 
     @property
     def hosted(self) -> bool:             # runs on any laptop (no GPU)
@@ -85,7 +86,7 @@ MODELS: dict[str, Model] = {m.name: m for m in [
           aliases=("cas-canglong", "canglong-s2s")),
     Model("canglong-v6", "CAS-Canglong V6 (4 members)", "AI", _S, ("canglong-hf",), "0.25° (hosted 1.5°)", "6 weeks, weekly means",
           "Oct 2020 hindcasts (HF); any date on a GPU with an ERA5 state", "weights MIT",
-          "https://huggingface.co/LonghaoWang/CAS-Canglong-V6", aliases=("cas-canglong-v6",)),
+          "https://huggingface.co/LonghaoWang/CAS-Canglong-V6", aliases=("cas-canglong-v6",), listed=False),
     Model("canglong-r5.1", "CAS-Canglong R5.1 (200 members)", "AI", _S, ("canglong-hf",), "1.5° (0.25° with R5.1-SR)", "42 d, daily steps, weekly means",
           "Oct 2020 hindcasts (HF); any date on a GPU with an ERA5 state", "weights MIT",
           "https://huggingface.co/LonghaoWang/CAS-Canglong-R5.1", aliases=("canglong-r51", "cas-canglong-r5.1")),
@@ -136,12 +137,12 @@ def canonical(name: str) -> str:
     return ALIASES.get(n, n)
 
 def for_scale(scale: str, hosted_only=False) -> list[Model]:
-    return [m for m in MODELS.values() if scale in m.scales and (m.hosted or not hosted_only)]
+    return [m for m in MODELS.values() if m.listed and scale in m.scales and (m.hosted or not hosted_only)]
 
 def table(scale: str | None = None):
     """pandas DataFrame of the catalog (optionally one scale)."""
     import pandas as pd
     rows = [dict(model=m.name, label=m.label, kind=m.kind, role=m.role, scales="+".join(m.scales), status=m.status,
                  route=",".join(m.routes) or "-", grid=m.grid, lead=m.lead, period=m.period, licence=m.licence)
-            for m in MODELS.values() if scale is None or scale in m.scales]
+            for m in MODELS.values() if m.listed and (scale is None or scale in m.scales)]
     return pd.DataFrame(rows)
