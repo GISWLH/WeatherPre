@@ -96,6 +96,27 @@ class CanglongR51:
             res.update(ids=ids, members41=raw[ids].numpy(), weeks=list(weeks), texture=self._texture(wk, dy, ids, d0, seed, list(weeks), verbose))
         return res
 
+    @torch.no_grad()
+    def daily(self, state, start, days=15, members=50, models=None, seed=None, verbose=False):
+        """Ensemble mean of the daily means of start+1 .. start+days: array (days, 13 fields, 120, 240), same members as `run`.
+        Raw model output: the bias maps of `run` hold for weekly means and are not applied."""
+        MD, c, dev, OUT = list(models or self.models), self.core, self.device, self.fields; x0 = torch.as_tensor(np.asarray(state))
+        if members % 2 or not 1 <= days <= 42: raise ValueError("members must be even and days within 1..42")
+        if x0.shape != (2, 41, 120, 240) or not torch.isfinite(x0).all(): raise ValueError("state must be finite with shape (2, 41, 120, 240)")
+        d0 = day(start); seed = seed if seed is not None else 1000 + (d0 - day(str(start)[:4] + "-01-07")) // 7
+        oi = [IX[n] for n in OUT]; sd = c.sd[oi][:, None, None]; s = torch.zeros(days, len(OUT), 120, 240, dtype=torch.float64, device=dev)
+        for m in MD:
+            D, ts = self._net(m, DayNet); g = torch.Generator(dev).manual_seed(seed)
+            n = torch.randn((members // 2, 42, D.nz), device=dev, generator=g); n = torch.stack([n, -n], 1).reshape(members, 42, D.nz)
+            for z in n.split(25):
+                h = x0[None].to(dev).float().expand(len(z), -1, -1, -1, -1); pr, x = h[:, 0], h[:, 1]
+                for t in range(days):
+                    pr, x = x, c.step(D, x, pr, np.repeat(d0, len(z)) + t, z[:, t], ts)
+                    f = x[:, oi] * sd + c.clim(np.array([d0 + t + 1]))[:, oi]; f[:, 1] = f[:, 1].clamp_min(0); f[:, 2] = -f[:, 2]; s[t] += f.double().sum(0)
+            del D
+            if verbose: print(f"[canglong-r5.1] {m}: {members} members, {days} days", flush=True)
+        return (s / (len(MD) * members)).float().cpu().numpy()
+
     def _texture(self, wk, dy, ids, d0, seed, weeks, verbose):
         c, dev, T = self.core, self.device, self.cfg["texture"]; s = self.inputs; K = T["cutoff_wave"]
         X = Conditions(c, s["texture_mean"], s["texture_sd"], s["texture_static"]); G, rs = self._net("T7b", TexNet); G = EDM(G); rs = rs.reshape(1, 2, 1, 1)
@@ -129,6 +150,23 @@ class CanglongR51:
         """Ensemble mean for init 00Z in the WeatherPre S2S schema; `state` holds the daily means of init-2 and init-1 days."""
         init = dt.date.fromisoformat(str(init)[:10])
         return self.to_dataset(self.run(state, str(init - dt.timedelta(days=1)), members, verbose=verbose), init)
+
+    def forecast_daily(self, state, init, days=15, members=50, verbose=False):
+        """Ensemble mean of the daily means of days 1..N for init 00Z, in the schema of `weatherpre.daily`; `state` as in `forecast`."""
+        init = dt.date.fromisoformat(str(init)[:10])
+        return self.daily_dataset(self.daily(state, str(init - dt.timedelta(days=1)), days, members, verbose=verbose), init, self.fields, members * len(self.models))
+
+    @staticmethod
+    def daily_dataset(a, init, fields, n):
+        import xarray as xr
+        from ...daily import finish
+        co = dict(lead=24 * np.arange(1, len(a) + 1), latitude=90 - 1.5 * np.arange(121), longitude=1.5 * np.arange(240)); out = {}
+        for v, (k, u, name) in {"z500": (9.80665, "m", "500 hPa geopotential height"), "t850": (1, "K", "850 hPa temperature"), "t2m": (1, "K", "2 m temperature"),
+                                "msl": (100, "hPa", "mean sea-level pressure")}.items():
+            if v not in fields: continue
+            x = a[:, list(fields).index(v)] / k; x = np.concatenate([x, np.broadcast_to(x[:, -1:].mean(-1, keepdims=True), x[:, -1:].shape)], 1)     # 90S row = ring mean at 88.5S
+            out[v] = xr.DataArray(x.astype("f4"), dims=("lead", "latitude", "longitude"), coords=co, attrs=dict(units=u, long_name=name + ", daily mean"))
+        return finish(xr.Dataset(out), np.datetime64(str(init)[:10], "ns"), "canglong-r5.1", "canglong-hf", f"CAS-Canglong R5.1, mean of {n} members, 1.5deg, no bias correction")
 
     def to_dataset(self, r, init, field="mean"):
         import xarray as xr

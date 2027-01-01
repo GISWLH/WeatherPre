@@ -39,6 +39,7 @@ def _main(argv=None):
     p.add_argument("models", help="comma list or 'auto'"); p.add_argument("variable", nargs="?", default="z500,t2m")
     p.add_argument("lead", nargs="?", default="7d"); p.add_argument("--init", default="latest", help="date, 'latest' or START..END")
     p.add_argument("--out", default="results/compare"); p.add_argument("--no-plot", action="store_true")
+    p.add_argument("--mean", choices=["daily"], help="compare daily means (needed for canglong-r5.1 up to 15 days)")
 
     # legacy commands (kept working, not advertised)
     p = sub.add_parser("horizon"); p.add_argument("init", nargs="?", default="latest")
@@ -80,7 +81,7 @@ def _main(argv=None):
     if a.cmd == "compare":
         from .comparison import compare
         out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
-        c = compare(a.models, a.variable, a.lead, init=a.init)
+        c = compare(a.models, a.variable, a.lead, init=a.init, mean=a.mean)
         print(c); print("\nranking:\n", c.ranking().round(3).to_string())
         tag = f"{c.scale}_{c.inits[0] if c.inits else a.init}".replace(":", "-")
         if len(c.scores):

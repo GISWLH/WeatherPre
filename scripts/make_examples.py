@@ -1,5 +1,5 @@
 """Regenerates every README image/table from real runs.   python scripts/make_examples.py <stage> ...
-stages: aifs_latest | aurora | hours | week | days15 | latest_models"""
+stages: aifs_latest | aurora | hours | week | days15 | latest_models | hero | quickstart | s2s"""
 import sys, warnings, pathlib, pickle, numpy as np, xarray as xr
 warnings.filterwarnings("ignore")
 import weatherpre as wp
@@ -60,10 +60,15 @@ if "latest_models" in stage:
     for v in ("z500", "t2m"):
         maps.plot_models(fc, v, 120, None, str(IMG / f"latest_week_{v}_models.png"), f"Latest cycle: +120 h from {str(init)[:13].replace('T', ' ')}Z",
                          subtitle=f"{maps.STYLE[v]['label']}  ·  valid times are in the future: no verification yet, compare the models by eye")
-if "quickstart" in stage:     # README hero: one call, four models, scored against ERA5
+if "hero" in stage:           # README hero: daily means, because R5.1 steps by the day
+    M = ["canglong-r5.1", "graphcast", "pangu", "gefs", "ifs-hres"]
+    c = cached("hero", lambda: wp.compare(M, "z500,t2m", "7d", init=INIT, mean="daily"))
+    c.summary().round(3).to_csv(RES / f"{INIT}_quickstart_daily_scores.csv", index=False)
+    c.plot(str(IMG / "quickstart_scores.png"), title=f"Daily means, days 1-7, forecasts from {INIT} 00Z, scored against ERA5")
+    print(c); print(c.ranking()); print("skipped:", c.skipped)
+if "quickstart" in stage:     # the same four hosted models every 12 h (instantaneous fields)
     c = cached("quickstart", lambda: wp.compare(["graphcast", "pangu", "gefs", "ifs-hres"], "z500,t2m", "7d", init=INIT))
     c.summary().round(3).to_csv(RES / f"{INIT}_quickstart_scores.csv", index=False)
-    c.plot(str(IMG / "quickstart_scores.png"), title=f"wp.compare(['graphcast', 'pangu', 'gefs', 'ifs-hres'], 'z500,t2m', '7d', init='{INIT}')")
     c.plot_maps(str(IMG / "quickstart_z500_maps.png"), "z500", 120)
     print(c); print(c.ranking())
 if "s2s" in stage:            # S2S: every Monday/Thursday init of October 2020, weeks 1-6, vs ERA5 weekly means

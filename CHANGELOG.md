@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.1 (2027-01-01)
+
+* `wp.compare(..., mean="daily")` (CLI: `--mean daily`) scores **daily means** (00/06/12/18 UTC) for horizons of 1 to 15 days, so
+  that daily-step models can be compared with 6-hourly ones.
+* **CAS-Canglong R5.1 is in the README comparison figure**, which now shows daily means for days 1-7. Its daily forecast
+  from 2020-10-03 is on Hugging Face; other dates: `CanglongR51.forecast_daily` on a GPU.
+* R5.1 has its own colour (black); the old one was too close to Pangu-Weather.
+
 ## 0.4.0 (2026-12-31)
 
 * **CAS-Canglong V6 and R5.1** are part of WeatherPre: inference code in `weatherpre.canglong` (`CanglongV6`,

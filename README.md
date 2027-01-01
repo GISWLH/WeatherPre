@@ -25,7 +25,8 @@ Weather (≤ 15 days) and sub-seasonal-to-seasonal (> 15 days) forecasts from 31
 import weatherpre as wp
 
 ds  = wp.forecast("graphcast", "z500", "7d", init="2020-10-03")            # model, variable, horizon -> xarray
-cmp = wp.compare(["graphcast", "pangu", "gefs", "ifs"], "z500,t2m", "7d", init="2020-10-03")
+cmp = wp.compare(["canglong-r5.1", "graphcast", "pangu", "gefs", "ifs-hres"], "z500,t2m", "7d",
+                 init="2020-10-03", mean="daily")                           # daily means, as in the figure
 cmp.ranking()                                                               # who wins, scored vs ERA5
 ```
 
@@ -86,7 +87,7 @@ weatherpre compare ifs-ext,gefs,cfsv2,climatology t2m 6w --init 2020-10-01   # t
 
 | `lead=` | scale | what you get |
 |---|---|---|
-| `"48h"` · `"7d"` · `"15d"` | weather | `dims (lead, latitude, longitude)`; leads every 6 h to 48 h, 12 h to 7 d, 24 h to 15 d |
+| `"48h"` · `"7d"` · `"15d"` | weather | `dims (lead, latitude, longitude)`; leads every 6 h to 48 h, 12 h to 7 d, 24 h to 15 d. `compare(..., mean="daily")` scores daily means (00/06/12/18 UTC) instead |
 | `24` · `[6, 12, 24]` · `"24,48,72"` | weather | exactly these lead hours |
 | `"6w"` · `"45d"` · `"2m"` · `"s2s"` | S2S | `dims (week, latitude, longitude)`, weeks 1..N, weekly means (`tp` in mm/day) |
 | `"week3-4"` · `"w3"` | S2S | only those weeks |
@@ -160,14 +161,17 @@ The figure shows the raw ECMWF forecast; compare the t2m panels with the correct
 <img src="docs/img/s2s_2020-10-01_week3_t2m.png" width="100%">
 <!-- S2S:END -->
 
-**Weather scale, 2020-10-03 00Z, next 7 days** (`wp.compare(["graphcast","pangu","gefs","ifs-hres"], "z500,t2m", "7d", init="2020-10-03")`, vs ERA5, 1.5°):
+**Weather scale, 2020-10-03 00Z, next 7 days, daily means** (`wp.compare(["canglong-r5.1","graphcast","pangu","gefs","ifs-hres"], "z500,t2m", "7d", init="2020-10-03", mean="daily")`, vs ERA5, 1.5°; the figure at the top of this page):
 
-| mean rank | model | z500 RMSE +72 h [m] | z500 RMSE +168 h [m] | t2m RMSE +168 h [K] |
-|---:|---|---:|---:|---:|
-| 1.3 | GraphCast | 12.9 | 44.0 | **1.54** |
-| 1.8 | Pangu-Weather | **12.7** | **42.7** | 1.59 |
-| 3.2 | IFS HRES | 16.2 | 47.4 | 1.84 |
-| 3.8 | GEFS ens. mean (0.5° → 1.5°) | 19.7 | 43.8 | 2.04 |
+| mean rank | model | z500 RMSE day 3 [m] | z500 RMSE day 7 [m] | t2m RMSE day 3 [K] | t2m RMSE day 7 [K] |
+|---:|---|---:|---:|---:|---:|
+| 1.3 | GraphCast | 7.6 | 35.5 | **0.52** | **1.19** |
+| 1.7 | Pangu-Weather | **7.3** | **34.0** | 0.62 | 1.29 |
+| 3.4 | IFS HRES | 9.4 | 41.6 | 0.77 | 1.42 |
+| 4.3 | **CAS-Canglong R5.1** (200 members) | 18.9 | 44.6 | 0.80 | 1.39 |
+| 4.4 | GEFS ens. mean (0.5° → 1.5°) | 13.8 | 38.4 | 1.43 | 1.72 |
+
+**R5.1 is a sub-seasonal model and does not lead at these ranges.** Its z500 errors are the largest of the five on every day; for t2m it is close to IFS HRES, behind GraphCast and Pangu. It starts from the daily means of the two days before the start, so it does not see the 00Z analysis. R5.1 only gives daily means, so all models are averaged over 00, 06, 12 and 18 UTC. No model is bias-corrected, and this is a single start. [All scores](results/examples/2020-10-03_quickstart_daily_scores.csv) · [the four hosted models every 12 h](results/examples/2020-10-03_quickstart_scores.csv).
 
 More (next 48 h / week / 15 days with 7 models, the latest live cycle, maps): **[docs/EXAMPLES.md](docs/EXAMPLES.md)**.
 

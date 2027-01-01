@@ -5,7 +5,7 @@ assembled from hosted data and upstream inference frameworks, with built-in accu
     ds  = wp.forecast("graphcast", "z500", "7d", init="2020-10-03")
     cmp = wp.compare(["ifs-ext", "gefs", "climatology"], "t2m", "6w", init="2020-10-01")
 """
-__version__ = "0.4.0"
+__version__ = "0.4.1"
 
 _API = ("forecast", "models", "best_models", "BackendUnavailable", "PRESETS", "variables", "resolve")
 

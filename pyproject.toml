@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "weatherpre"
-version = "0.4.0"
+version = "0.4.1"
 description = "One-call weather (<=15 d) and S2S (>15 d) forecasts from frontier AI + NWP models, with built-in accuracy comparison"
 readme = "README.md"
 requires-python = ">=3.11"

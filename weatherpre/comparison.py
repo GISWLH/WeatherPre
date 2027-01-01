@@ -28,6 +28,7 @@ class Comparison:
     truth: str | None
     skipped: dict = field(default_factory=dict)
     consensus: pd.DataFrame | None = None
+    mean: str | None = None               # "daily": scores of daily means
 
     @property
     def lead_col(self): return "week" if self.scale == C.S2S else "lead_h"
@@ -68,7 +69,7 @@ class Comparison:
 
     def plot(self, out="scores.png", title=None):
         from .maps import plot_skill
-        return plot_skill(self.summary(), out, self.scale, self.variables, title or self._title())
+        return plot_skill(self.summary(), out, self.scale, self.variables, title or self._title(), mean=self.mean)
 
     def _first_init(self):
         """Scores of the init whose forecasts are kept (the maps show that init)."""
@@ -93,7 +94,7 @@ class Comparison:
     def _title(self):
         i = self.inits
         when = f"init {i[0]}" if len(i) == 1 else f"{len(i)} inits {i[0]} … {i[-1]}" if i else ""
-        return f"{'S2S weekly means' if self.scale == C.S2S else 'Weather'} · {when}"
+        return f"{'S2S weekly means' if self.scale == C.S2S else 'Daily means' if self.mean else 'Weather'} · {when}"
 
     def __repr__(self):
         lines = [f"Comparison({self.scale}, {', '.join(self.variables)}, {self.leads}, truth={self.truth})"]
@@ -164,10 +165,15 @@ def _s2s(models, vs, lv, init, truth, cache, verbose, extra):
         "none (ERA5 weekly truth in WeatherBench 2 ends 2023-01; future weeks cannot be scored)"
     return fc, sc, tr, skipped, None
 
+def _daily(models, vs, lv, init, truth, cache, verbose, extra):
+    from . import daily
+    return *daily.compare(models, vs, lv, init, cache, verbose, extra), None
+
 def compare(models="auto", variable=None, lead="7d", init="latest", *, truth="auto", cache=None, verbose=True,
-            extra=None, **legacy) -> Comparison:
+            extra=None, mean=None, **legacy) -> Comparison:
     """Run several models for the same init/horizon and score them. `models`: list, comma string or 'auto'.
-    `init`: one date, 'latest', a list, or 'START..END' (several inits, scores averaged)."""
+    `init`: one date, 'latest', a list, or 'START..END' (several inits, scores averaged).
+    `mean="daily"` (weather scale, 00Z inits up to 2021) compares daily means, which also admits daily-step models (canglong-r5.1)."""
     if legacy.get("preset"): lead = legacy.pop("preset")
     if legacy: raise TypeError(f"unexpected arguments {list(legacy)}")
     if isinstance(models, str) and models != "auto": models = [m.strip() for m in models.split(",") if m.strip()]
@@ -175,7 +181,9 @@ def compare(models="auto", variable=None, lead="7d", init="latest", *, truth="au
     lv = L.parse(lead)
     vs = api.variables(variable)
     inits = _init_list(init, lv.scale, models if models != "auto" else [])
-    run = _s2s if lv.scale == C.S2S else _weather
+    if mean not in (None, "daily") or (mean and (lv.scale == C.S2S or models == "auto" or lv.max_hours < 24)):
+        raise ValueError("mean='daily' needs a list of models and a horizon of 1 to 15 days; S2S leads are weekly means already")
+    run = _s2s if lv.scale == C.S2S else _daily if mean else _weather
     fc0, scores, truths, skipped, cons = None, [], set(), {}, None
     for i, t in enumerate(inits):
         if verbose and len(inits) > 1: print(f"[weatherpre] init {i + 1}/{len(inits)}: {t}")
@@ -189,4 +197,4 @@ def compare(models="auto", variable=None, lead="7d", init="latest", *, truth="au
         skipped.update({(f"{k} @ {str(t)[:10]}" if len(inits) > 1 else k): v for k, v in sk.items()})
     if fc0 is None: raise api.BackendUnavailable(f"nothing ran: {skipped}")
     sc = pd.concat(scores, ignore_index=True) if scores else pd.DataFrame(columns=["init", "model", "variable", "rmse", "acc"])
-    return Comparison(lv.scale, vs, lv, fc0, sc, "; ".join(sorted(truths)) or None, skipped, cons)
+    return Comparison(lv.scale, vs, lv, fc0, sc, "; ".join(sorted(truths)) or None, skipped, cons, mean)

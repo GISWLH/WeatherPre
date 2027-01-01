@@ -22,7 +22,7 @@ MODEL_COLORS = {"graphcast": "#2a78d6", "pangu": "#eb6834", "fuxi": "#1baf7a", "
                 "ifs-ext": "#e34948", "cfsv2": "#4a3aa7", "persistence": "#8a8984", "climatology": "#b8b7b2",
                 "fcn3": "#76b900", "aifs2": "#1f5fa8", "aurora-1.5": "#2f9e44", "atlas": "#5c940d", "ucast": "#c2255c",
                 "fuxi-s2s": "#1baf7a", "dlesym": "#0b7285", "ace2": "#e67700", "weathernext2": "#eda100",
-                "canglong": "#1b998b", "canglong-v6": "#1b998b", "canglong-r5.1": "#e8590c"}
+                "canglong": "#1b998b", "canglong-v6": "#1b998b", "canglong-r5.1": "#111111"}
 NWP = {"ifs-hres", "ifs-ens", "gfs", "gefs", "ifs-ext", "cfsv2"}
 BASELINE = {"persistence", "climatology"}
 LABELS = {"ifs-hres": "IFS HRES", "hres": "IFS HRES", "ifs-ens": "IFS ENS mean", "graphcast": "GraphCast", "pangu": "Pangu-Weather",
@@ -239,7 +239,7 @@ def plot_scores(table, out, title="", fields=("z500", "t850", "t2m"), subtitle=N
     return out
 
 
-def plot_skill(summary, out, scale="weather", variables=("z500", "t2m"), title="", subtitle=None):
+def plot_skill(summary, out, scale="weather", variables=("z500", "t2m"), title="", subtitle=None, mean=None):
     """Tidy summary (model, variable, lead_h|week, rmse, acc) -> rows = metrics, columns = variables.
     Solid = AI, dashed = NWP, dotted = baseline."""
     x = "week" if scale == "s2s" else "lead_h"
@@ -259,7 +259,7 @@ def plot_skill(summary, out, scale="weather", variables=("z500", "t2m"), title="
                 handles[m] = ln
             unit = f" [{RMSE_UNIT.get(v, '')}]" if met == "rmse" else ""
             ax.set_title(f"{v} {met.upper()}{unit}", loc="left", fontsize=9.5, fontweight="bold", color=INK)
-            ax.set_xlabel("week" if x == "week" else "lead time [days]", fontsize=8.5)
+            ax.set_xlabel("week" if x == "week" else "forecast day" if mean else "lead time [days]", fontsize=8.5)
             if x == "week": ax.set_xticks(sorted(set(summary[x])))
             ax.grid(axis="y", color=RULE, lw=0.6); ax.set_axisbelow(True)
             if met == "rmse": ax.set_ylim(bottom=0)
@@ -270,7 +270,7 @@ def plot_skill(summary, out, scale="weather", variables=("z500", "t2m"), title="
     fig.legend(handles.values(), [_name(m) for m in handles], loc="upper left", bbox_to_anchor=(0.06, 1 - 0.62 / H),
                ncol=min(len(handles), 7), frameon=False, fontsize=8.5, handlelength=2.2, columnspacing=1.2)
     fig.text(0.07, 1 - 0.12 / H, title, fontsize=12.5, fontweight="bold", color=INK, va="top")
-    fig.text(0.07, 1 - 0.40 / H, subtitle or ("area-weighted RMSE / ACC (WeatherBench-X) · RMSE lower is better, ACC higher is better · "
+    fig.text(0.07, 1 - 0.40 / H, subtitle or (("daily means, " if mean else "") + "area-weighted RMSE / ACC (WeatherBench-X) · RMSE lower is better, ACC higher is better · "
              "solid = AI, dashed = NWP, dotted = baseline"), fontsize=8.3, color=INK2, va="top")
     fig.savefig(out, dpi=150); plt.close(fig)
     return out
