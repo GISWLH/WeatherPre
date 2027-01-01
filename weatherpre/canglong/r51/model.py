@@ -162,7 +162,7 @@ class CanglongR51:
         from ...daily import finish
         co = dict(lead=24 * np.arange(1, len(a) + 1), latitude=90 - 1.5 * np.arange(121), longitude=1.5 * np.arange(240)); out = {}
         for v, (k, u, name) in {"z500": (9.80665, "m", "500 hPa geopotential height"), "t850": (1, "K", "850 hPa temperature"), "t2m": (1, "K", "2 m temperature"),
-                                "msl": (100, "hPa", "mean sea-level pressure")}.items():
+                                "msl": (100, "hPa", "mean sea-level pressure"), "tp": (1, "mm/day", "precipitation")}.items():
             if v not in fields: continue
             x = a[:, list(fields).index(v)] / k; x = np.concatenate([x, np.broadcast_to(x[:, -1:].mean(-1, keepdims=True), x[:, -1:].shape)], 1)     # 90S row = ring mean at 88.5S
             out[v] = xr.DataArray(x.astype("f4"), dims=("lead", "latitude", "longitude"), coords=co, attrs=dict(units=u, long_name=name + ", daily mean"))

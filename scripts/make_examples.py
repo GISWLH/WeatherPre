@@ -60,12 +60,14 @@ if "latest_models" in stage:
     for v in ("z500", "t2m"):
         maps.plot_models(fc, v, 120, None, str(IMG / f"latest_week_{v}_models.png"), f"Latest cycle: +120 h from {str(init)[:13].replace('T', ' ')}Z",
                          subtitle=f"{maps.STYLE[v]['label']}  ·  valid times are in the future: no verification yet, compare the models by eye")
-if "hero" in stage:           # README hero: daily means, because R5.1 steps by the day
-    M = ["canglong-r5.1", "graphcast", "pangu", "gefs", "ifs-hres"]
-    c = cached("hero", lambda: wp.compare(M, "z500,t2m", "7d", init=INIT, mean="daily"))
-    c.summary().round(3).to_csv(RES / f"{INIT}_quickstart_daily_scores.csv", index=False)
-    c.plot(str(IMG / "quickstart_scores.png"), title=f"Daily means, days 1-7, forecasts from {INIT} 00Z, scored against ERA5")
-    print(c); print(c.ranking()); print("skipped:", c.skipped)
+if "hero" in stage:           # README hero: daily means of days 1-15, every Monday; dates fixed before scoring (FuXi's archive ends 2020-12-16)
+    M = ["canglong-r5.1", "graphcast", "pangu", "fuxi", "ifs-hres", "ifs-ens", "gefs"]; I = [str(np.datetime64("2020-10-05") + np.timedelta64(7 * k, "D")) for k in range(11)]
+    c = cached("hero", lambda: wp.compare(M, "t2m,t850,tp,z500,msl", "15d", init=I, mean="daily"))
+    c.summary().round(4).to_csv(RES / "2020-10_12_daily_scores.csv", index=False)
+    maps.plot_daily(c.summary(), str(IMG / "quickstart_scores.png"), title="Daily means, days 1–15: average of 11 forecasts, every Monday from 5 October to 14 December 2020",
+                    subtitle="Scored against ERA5 at 1.5°. R5.1, IFS ENS and GEFS are ensemble means, the others single forecasts; dashed = physics-based. "
+                             "Public GraphCast, Pangu and IFS HRES archives end at day 10; Pangu has no precipitation.")
+    print(c); print("skipped:", c.skipped)
 if "quickstart" in stage:     # the same four hosted models every 12 h (instantaneous fields)
     c = cached("quickstart", lambda: wp.compare(["graphcast", "pangu", "gefs", "ifs-hres"], "z500,t2m", "7d", init=INIT))
     c.summary().round(3).to_csv(RES / f"{INIT}_quickstart_scores.csv", index=False)

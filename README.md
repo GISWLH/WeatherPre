@@ -17,7 +17,7 @@ Weather (≤ 15 days) and sub-seasonal-to-seasonal (> 15 days) forecasts from 30
 
 [English](README.md) · [中文](README_zh.md) · [Examples](docs/EXAMPLES.md) · [Survey](docs/SURVEY.md) · [GPU routes](docs/GPU.md) · [Contributing](CONTRIBUTING.md)
 
-<img src="docs/img/quickstart_scores.png" width="88%">
+<img src="docs/img/quickstart_scores.png" width="100%">
 
 </div>
 
@@ -25,8 +25,8 @@ Weather (≤ 15 days) and sub-seasonal-to-seasonal (> 15 days) forecasts from 30
 import weatherpre as wp
 
 ds  = wp.forecast("graphcast", "z500", "7d", init="2020-10-03")            # model, variable, horizon -> xarray
-cmp = wp.compare(["canglong-r5.1", "graphcast", "pangu", "gefs", "ifs-hres"], "z500,t2m", "7d",
-                 init="2020-10-03", mean="daily")                           # daily means, as in the figure
+cmp = wp.compare(["canglong-r5.1", "fuxi", "ifs-ens", "gefs"], "t2m,tp", "15d",
+                 init="2020-10-05", mean="daily")                           # daily means, one of the starts in the figure
 cmp.ranking()                                                               # who wins, scored vs ERA5
 ```
 
@@ -156,17 +156,23 @@ The figure shows the raw ECMWF forecast; compare the t2m panels with the correct
 <img src="docs/img/s2s_2020-10-01_week3_t2m.png" width="100%">
 <!-- S2S:END -->
 
-**Weather scale, 2020-10-03 00Z, next 7 days, daily means** (`wp.compare(["canglong-r5.1","graphcast","pangu","gefs","ifs-hres"], "z500,t2m", "7d", init="2020-10-03", mean="daily")`, vs ERA5, 1.5°; the figure at the top of this page):
+**Weather scale, days 1–15, daily means, 11 starts** (every Monday, 5 October to 14 December 2020; `wp.compare(["canglong-r5.1","graphcast","pangu","fuxi","ifs-hres","ifs-ens","gefs"], "t2m,t850,tp,z500,msl", "15d", init=[...11 Mondays], mean="daily")`, vs ERA5, 1.5°; the figure at the top of this page):
 
-| mean rank | model | z500 RMSE day 3 [m] | z500 RMSE day 7 [m] | t2m RMSE day 3 [K] | t2m RMSE day 7 [K] |
-|---:|---|---:|---:|---:|---:|
-| 1.3 | GraphCast | 7.6 | 35.5 | **0.52** | **1.19** |
-| 1.7 | Pangu-Weather | **7.3** | **34.0** | 0.62 | 1.29 |
-| 3.4 | IFS HRES | 9.4 | 41.6 | 0.77 | 1.42 |
-| 4.3 | **CAS-Canglong R5.1** (200 members) | 18.9 | 44.6 | 0.80 | 1.39 |
-| 4.4 | GEFS ens. mean (0.5° → 1.5°) | 13.8 | 38.4 | 1.43 | 1.72 |
+| RMSE | rain day 3 [mm/day] | day 10 | day 15 | t2m day 3 [K] | day 10 | day 15 | z500 day 3 [m] | day 10 | day 15 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **CAS-Canglong R5.1** (200 members) | 4.31 | 5.72 | 5.67 | 0.83 | 1.92 | **2.24** | 18.1 | 63.0 | 74.3 |
+| IFS ENS mean | 3.93 | **5.66** | **5.66** | 0.80 | **1.78** | 2.27 | 8.1 | **53.9** | 73.0 |
+| FuXi | 3.73 | 5.83 | 5.84 | 0.60 | 1.85 | 2.35 | **7.5** | 54.8 | **71.5** |
+| GEFS mean | 4.30 | 5.88 | 5.85 | 1.30 | 2.04 | 2.37 | 13.7 | 59.4 | 74.1 |
+| GraphCast | **3.49** | 6.12 | – | **0.57** | 2.06 | – | **7.5** | 60.6 | – |
+| Pangu-Weather | – | – | – | 0.69 | 2.27 | – | 8.0 | 67.5 | – |
+| IFS HRES | 4.35 | 7.00 | – | 0.83 | 2.20 | – | 8.1 | 68.6 | – |
 
-**R5.1 is a sub-seasonal model and does not lead at these ranges.** Its z500 errors are the largest of the five on every day; for t2m it is close to IFS HRES, behind GraphCast and Pangu. It starts from the daily means of the two days before the start, so it does not see the 00Z analysis. R5.1 only gives daily means, so all models are averaged over 00, 06, 12 and 18 UTC. No model is bias-corrected, and this is a single start. [All scores](results/examples/2020-10-03_quickstart_daily_scores.csv) · [the four hosted models every 12 h](results/examples/2020-10-03_quickstart_scores.csv).
+* **Rain is where R5.1 is strongest.** From day 8 its RMSE is second only to the IFS ENS mean. Averaged over days 11–15 it beats FuXi and GEFS in all 11 starts and is level with IFS ENS (ahead in 5 of 11).
+* **Temperature catches up in week 2.** For t2m, R5.1 ranks second on days 13–14 and first on day 15, by small margins.
+* **R5.1 does not lead in week 1**, and its z500 and sea-level pressure errors stay behind FuXi and IFS ENS up to day 15. It is built for weeks and starts from the daily means of the two days before the start, so it does not see the 00Z analysis.
+
+Ensemble means (R5.1, IFS ENS, GEFS) have smaller errors at long leads than single forecasts, partly because averaging smooths them. All models are averaged over 00, 06, 12 and 18 UTC (rain: 24 h totals); none is bias-corrected. The dates were fixed before scoring; FuXi's archive ends in mid-December, so the last two planned starts (21 and 28 December) are only in the per-start file, and leave these conclusions unchanged. [mean scores](results/examples/2020-10_12_daily_scores.csv) · [every start](results/examples/2020-10_12_daily_scores_per_init.csv) · [12-hourly scores of one start, 2020-10-03](results/examples/2020-10-03_quickstart_scores.csv).
 
 More (next 48 h / week / 15 days with 7 models, the latest live cycle, maps): **[docs/EXAMPLES.md](docs/EXAMPLES.md)**.
 

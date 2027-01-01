@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.3 (2027-01-01)
+
+* The README comparison figure now covers days 1-15, five variables (with precipitation) and 11 starts instead of one start, two
+  variables and 7 days; FuXi and the IFS ENS mean are added (`weatherpre.maps.plot_daily`).
+* `wp.compare(..., mean="daily")` scores daily precipitation totals (`tp`).
+* R5.1 daily means of 13 Monday starts, 2020-10-05 to 2020-12-28, 15 days each, are on Hugging Face.
+
 ## 0.4.2 (2027-01-01)
 
 * CAS-Canglong V6 is no longer part of the comparisons, figures, READMEs or model list. `canglong-v6` still runs by name.

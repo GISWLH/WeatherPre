@@ -35,7 +35,7 @@ def test_r51_dataset():
     pytest.importorskip("torch")
     from weatherpre.canglong import CanglongR51
     f = ["t2m", "tp", "olr", "z500"]; a = np.full((3, 4, 120, 240), 9.80665 * 5500, "f4"); d = CanglongR51.daily_dataset(a, "2020-10-03", f, 200)
-    assert d.z500.shape == (3, 121, 240) and list(d.lead.values) == [24, 48, 72] and "tp" not in d
+    assert d.z500.shape == (3, 121, 240) and list(d.lead.values) == [24, 48, 72] and d.tp.attrs["units"] == "mm/day"
     np.testing.assert_allclose(d.z500, 5500, rtol=1e-6)
 
 def test_hosted_daily_file(monkeypatch, tmp_path):
@@ -47,3 +47,34 @@ def test_hosted_daily_file(monkeypatch, tmp_path):
     u = daily.forecast("canglong-r5.1", ["t2m"], [1, 2], "2020-10-03", cache=tmp_path, verbose=False)
     assert list(u.lead.values) == [24, 48] and u.attrs["mean"] == "daily"
     with pytest.raises(api.BackendUnavailable, match="2020-10-03"): daily.forecast("canglong-r5.1", ["t2m"], [1], "2020-10-04", cache=tmp_path, verbose=False)
+
+def test_rain_totals():
+    """Accumulated rain -> 24 h totals; the last day needs the lead at its end."""
+    u = _u(range(0, 54, 6)); u["tp"] = u.t2m * 0 + xr.DataArray(np.arange(9) ** 2.0, dims="lead", coords={"lead": u.lead})
+    d = daily.from_leads(u, [1, 2]); np.testing.assert_allclose(d.tp[:, 0, 0], [16, 64 - 16]); assert d.tp.attrs["units"] == "mm/day"
+    assert "tp" not in daily.from_leads(u.sel(lead=slice(0, 42)), [1, 2])
+
+def test_gefs_rain_is_fetched_on_its_own(monkeypatch):
+    """GEFS has no rain at lead 0; asking for it must not lose the first or the last day."""
+    from weatherpre import api
+    def fake(m, v, init, lead_hours, **k):
+        u = _u(lead_hours)
+        if list(v) == ["tp"]: assert 0 not in lead_hours; return (u.t2m * 0 + u.lead / 6.0).to_dataset(name="tp")
+        assert "tp" not in v; return u
+    monkeypatch.setattr(api, "forecast", fake); monkeypatch.setattr(api, "resolve", lambda *a: ("gefs", "gefs", None))
+    d = daily.forecast("gefs", ["t2m", "tp"], range(1, 4), "2020-10-05", verbose=False)
+    assert list(d.lead.values) == [24, 48, 72] and np.isfinite(d.t2m).all(); np.testing.assert_allclose(d.tp[:, 0, 0], 4)
+
+def test_archive_rain_units(monkeypatch):
+    """WeatherBench 2 keeps rain in metres, but FuXi in mm."""
+    t = np.datetime64("2020-10-05", "ns"); td = (np.arange(1, 9) * 6).astype("timedelta64[h]").astype("timedelta64[ns]")
+    a = lambda n, x: xr.Dataset({n: (("time", "prediction_timedelta", "longitude", "latitude"), np.full((1, 8, 4, 3), x))}, dict(time=[t], prediction_timedelta=td, longitude=range(4), latitude=range(3)))
+    monkeypatch.setattr(daily, "gcs_open", lambda p: a("total_precipitation_24hr_from_6hr", 2.5) if "fuxi" in p else a("total_precipitation_24hr", 0.0025))
+    for m in ("fuxi", "graphcast"): r = daily._wb2_rain(m, t, [1, 2, 3]); np.testing.assert_allclose(r, 2.5); assert list(r.lead.values) == [24, 48]
+
+def test_plot_daily(tmp_path):
+    import pandas as pd
+    from weatherpre import maps
+    d = np.arange(1, 16); m = {"canglong-r5.1": 1.0, "fuxi": 1.2, "pangu": 1.1}
+    s = pd.concat([pd.DataFrame({"model": k, "variable": v, "lead_h": 24 * d, "rmse": a * d, "acc": 1 - a * d / 40}) for k, a in m.items() for v in ("t2m", "tp") if (k, v) != ("pangu", "tp")])
+    s = s[(s.model != "pangu") | (s.lead_h <= 240)]; f = tmp_path / "x.png"; maps.plot_daily(s, str(f), title="t"); assert f.stat().st_size > 20000

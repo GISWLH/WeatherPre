@@ -275,6 +275,39 @@ def plot_skill(summary, out, scale="weather", variables=("z500", "t2m"), title="
     fig.savefig(out, dpi=150); plt.close(fig)
     return out
 
+LONG = {"z500": "500 hPa height", "t850": "850 hPa temperature", "t2m": "2 m temperature", "msl": "Sea-level pressure", "tp": "Precipitation"}
+
+SHADE = ("#e9cf95", "#f8efdc")
+
+def plot_daily(summary, out, focus="canglong-r5.1", variables=("t2m", "t850", "tp", "z500", "msl"), title="", subtitle=None):
+    """Daily-mean scores: RMSE above, ACC below, one column per variable. Shading = days on which `focus` ranks first
+    (darker) or second among the models that have a score on that day."""
+    variables = [v for v in variables if v in set(summary.variable)]; n = len(variables); W, H = 2.75 * n + 0.55, 6.1
+    fig, axs = plt.subplots(2, n, figsize=(W, H), squeeze=False, sharex=True); models = [m for m in dict.fromkeys(summary.model) if m != focus] + [focus]; handles = {}
+    fig.subplots_adjust(left=0.42 / W, right=1 - 0.12 / W, top=1 - 1.5 / H, bottom=0.5 / H, wspace=0.2, hspace=0.3)
+    for i, met in enumerate(("rmse", "acc")):
+        for j, v in enumerate(variables):
+            ax = axs[i][j]; t = summary[summary.variable == v].assign(day=lambda d: d.lead_h // 24).pivot(index="day", columns="model", values=met)
+            rank = t.rank(axis=1, ascending=met == "rmse")[focus]
+            for d, q in rank.items():
+                if q <= 2: ax.axvspan(d - .5, d + .5, color=SHADE[q > 1], lw=0, zorder=0)
+            for k, m in enumerate(models):
+                if m not in t or not t[m].notna().any(): continue
+                y = t[m].dropna(); f = m == focus
+                handles[m], = ax.plot(y.index, y, color="#a58fc4" if m == "gefs" else _color(m, k), lw=2.6 if f else 1.5, ls=_dash(m), zorder=4 if f else 3, solid_capstyle="round")
+            ax.set_xlim(.5, t.index.max() + .5); ax.set_xticks([d for d in (1, 5, 10, 15) if d <= t.index.max()]); ax.set_ylim(bottom=0); ax.grid(axis="y", color=RULE, lw=0.6); ax.set_axisbelow(True)
+            if i == 0: ax.text(0, 1.13, LONG.get(v, v), transform=ax.transAxes, fontsize=10.5, fontweight="bold", color=INK, va="bottom")
+            ax.text(0, 1.03, f"RMSE [{RMSE_UNIT.get(v, '') or 'mm/day'}]" if met == "rmse" else "ACC", transform=ax.transAxes, fontsize=8.5, color=INK2, va="bottom")
+            if i == 1: ax.set_xlabel("forecast day", fontsize=8.5)
+            ax.tick_params(length=0, labelsize=8.5, labelbottom=True)
+            for sp in ("top", "right", "left"): ax.spines[sp].set_visible(False)
+    x = 0.42 / W; order = [focus] + [m for m in models if m != focus and m in handles]; h = [handles[m] for m in order if m in handles]; lab = [_name(m) for m in order if m in handles]
+    h += [matplotlib.patches.Patch(color=c) for c in SHADE]; lab += [f"{_name(focus).split()[-1]} first", "second"]
+    fig.legend(h, lab, loc="upper left", bbox_to_anchor=(x - 0.006, 1 - 0.66 / H), ncol=len(h), frameon=False, fontsize=9, handlelength=2.2, columnspacing=1.3, borderaxespad=0)
+    fig.text(x, 1 - 0.12 / H, title, fontsize=13, fontweight="bold", color=INK, va="top"); fig.text(x, 1 - 0.4 / H, subtitle or "", fontsize=9, color=INK2, va="top")
+    fig.savefig(out, dpi=150); plt.close(fig)
+    return out
+
 def plot_s2s(dsets: dict, var="t2m", week=3, out="s2s.png", truth=True, scores=None, title=None):
     """Weekly-mean anomaly maps, one panel per model (+ ERA5 when the week is in the past)."""
     from . import s2s

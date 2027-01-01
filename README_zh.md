@@ -13,7 +13,7 @@
 
 [English](README.md) · [中文](README_zh.md) · [示例](docs/EXAMPLES.md) · [调研](docs/SURVEY.md) · [GPU 路线](docs/GPU.md) · [贡献指南](CONTRIBUTING.md)
 
-<img src="docs/img/quickstart_scores.png" width="88%">
+<img src="docs/img/quickstart_scores.png" width="100%">
 
 </div>
 
@@ -21,8 +21,8 @@
 import weatherpre as wp
 
 ds  = wp.forecast("graphcast", "z500", "7d", init="2020-10-03")            # 模型、变量、预报期 -> xarray
-cmp = wp.compare(["canglong-r5.1", "graphcast", "pangu", "gefs", "ifs-hres"], "z500,t2m", "7d",
-                 init="2020-10-03", mean="daily")                           # 日平均，与上图一致
+cmp = wp.compare(["canglong-r5.1", "fuxi", "ifs-ens", "gefs"], "t2m,tp", "15d",
+                 init="2020-10-05", mean="daily")                           # 日平均，图中的一次起报
 cmp.ranking()                                                               # 对 ERA5 评分并排名
 ```
 
@@ -133,17 +133,23 @@ R5.1 的训练和调整只用到 2019 年为止的数据。† `ifs-ext` 返回�
 <img src="docs/img/s2s_2020-10-01_week3_t2m.png" width="100%">
 <!-- S2S:END -->
 
-**天气尺度：2020-10-03 00Z 起报，未来 7 天，日平均**（`wp.compare(["canglong-r5.1","graphcast","pangu","gefs","ifs-hres"], "z500,t2m", "7d", init="2020-10-03", mean="daily")`，对 ERA5，1.5°；即本页顶部的图）：
+**天气尺度，第 1–15 天，日平均，11 次起报**（2020 年 10 月 5 日至 12 月 14 日每周一；`wp.compare(["canglong-r5.1","graphcast","pangu","fuxi","ifs-hres","ifs-ens","gefs"], "t2m,t850,tp,z500,msl", "15d", init=[...11 Mondays], mean="daily")`，对照 ERA5，1.5°；即页首的图）：
 
-| 平均名次 | 模型 | z500 RMSE 第 3 天 [m] | z500 RMSE 第 7 天 [m] | t2m RMSE 第 3 天 [K] | t2m RMSE 第 7 天 [K] |
-|---:|---|---:|---:|---:|---:|
-| 1.3 | GraphCast | 7.6 | 35.5 | **0.52** | **1.19** |
-| 1.7 | Pangu-Weather | **7.3** | **34.0** | 0.62 | 1.29 |
-| 3.4 | IFS HRES | 9.4 | 41.6 | 0.77 | 1.42 |
-| 4.3 | **CAS-Canglong R5.1** (200 成员) | 18.9 | 44.6 | 0.80 | 1.39 |
-| 4.4 | GEFS 集合平均（0.5° → 1.5°） | 13.8 | 38.4 | 1.43 | 1.72 |
+| RMSE | 降水 第 3 天 [mm/day] | 第 10 天 | 第 15 天 | t2m 第 3 天 [K] | 第 10 天 | 第 15 天 | z500 第 3 天 [m] | 第 10 天 | 第 15 天 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **CAS-Canglong R5.1**（200 成员） | 4.31 | 5.72 | 5.67 | 0.83 | 1.92 | **2.24** | 18.1 | 63.0 | 74.3 |
+| IFS ENS 平均 | 3.93 | **5.66** | **5.66** | 0.80 | **1.78** | 2.27 | 8.1 | **53.9** | 73.0 |
+| FuXi | 3.73 | 5.83 | 5.84 | 0.60 | 1.85 | 2.35 | **7.5** | 54.8 | **71.5** |
+| GEFS 平均 | 4.30 | 5.88 | 5.85 | 1.30 | 2.04 | 2.37 | 13.7 | 59.4 | 74.1 |
+| GraphCast | **3.49** | 6.12 | – | **0.57** | 2.06 | – | **7.5** | 60.6 | – |
+| Pangu-Weather | – | – | – | 0.69 | 2.27 | – | 8.0 | 67.5 | – |
+| IFS HRES | 4.35 | 7.00 | – | 0.83 | 2.20 | – | 8.1 | 68.6 | – |
 
-**R5.1 是次季节模型，在这个时效并不领先。** 它的 z500 误差每天都是五个模型中最大的；t2m 接近 IFS HRES，落后于 GraphCast 和 Pangu。它从起报前两天的日平均场起报，没有用到 00Z 分析场。R5.1 只输出日平均，所以所有模型都取 00、06、12、18 UTC 的平均。各模型都未做偏差订正，且只有一次起报。[全部分数](results/examples/2020-10-03_quickstart_daily_scores.csv) · [四个托管模型的 12 小时分数](results/examples/2020-10-03_quickstart_scores.csv)。
+* **降水是 R5.1 最强的一项。** 从第 8 天起，RMSE 仅次于 IFS ENS 平均。按第 11–15 天平均，11 次起报全部好于 FuXi 和 GEFS，与 IFS ENS 持平（11 次中 5 次领先）。
+* **气温在第二周追上来。** t2m 在第 13–14 天排第二，第 15 天排第一，领先幅度不大。
+* **第一周 R5.1 并不领先**；z500 和海平面气压到第 15 天仍落后于 FuXi 和 IFS ENS。它面向周尺度，从起报前两天的日平均场起报，没有用到 00Z 分析场。
+
+集合平均（R5.1、IFS ENS、GEFS）在较长时效的误差小于单次预报，部分原因是平均带来的平滑。所有模型都取 00、06、12、18 UTC 的平均（降水为 24 小时总量），都未做偏差订正。起报日在评分之前就已确定；FuXi 存档到 12 月中旬为止，所以原计划的最后两次起报（12 月 21 日和 28 日）只列在逐次分数文件中，加上它们结论不变。[平均分数](results/examples/2020-10_12_daily_scores.csv) · [每个起报日](results/examples/2020-10_12_daily_scores_per_init.csv) · [2020-10-03 单次起报的 12 小时分数](results/examples/2020-10-03_quickstart_scores.csv)。
 
 更多（2020-10-03 起报的未来 48 小时 / 一周 / 15 天、最新实时循环）：[docs/EXAMPLES.md](docs/EXAMPLES.md)。
 
