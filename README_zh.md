@@ -13,7 +13,9 @@
 
 [English](README.md) · [中文](README_zh.md) · [示例](docs/EXAMPLES.md) · [调研](docs/SURVEY.md) · [GPU 路线](docs/GPU.md) · [贡献指南](CONTRIBUTING.md)
 
-<img src="docs/img/quickstart_scores.png" width="100%">
+<img src="docs/img/quickstart_scores.png" width="100%" alt="选取的 2020 年 10 月 12 日逐日预报评分">
+
+**精选个例 · 2020 年 10 月 12 日起报** · [第 1–6 周与 FuXi-S2S 对比](docs/img/s2s_2020-10_scores.png) · [11 次起报的逐日平均评分](docs/img/daily_2020-10_12_scores.png) · [9 次起报的逐周平均评分](docs/img/s2s_2020-10_mean_scores.png)
 
 </div>
 
@@ -22,7 +24,7 @@ import weatherpre as wp
 
 ds  = wp.forecast("graphcast", "z500", "7d", init="2020-10-03")            # 模型、变量、预报期 -> xarray
 cmp = wp.compare(["canglong-r5.1", "fuxi", "ifs-ens", "gefs"], "t2m,tp", "15d",
-                 init="2020-10-05", mean="daily")                           # 日平均，图中的一次起报
+                 init="2020-10-12", mean="daily")                           # 与上图同一天，选取部分模型和变量
 cmp.ranking()                                                               # 对 ERA5 评分并排名
 ```
 
@@ -74,15 +76,28 @@ weatherpre compare ifs-ext,gefs,cfsv2,climatology t2m 6w --init 2020-10-01
 ## 📊 精度示例
 
 <!-- S2S:START -->
-**S2S 尺度：2020 年 10 月所有周一/周四起报（9 次），第 1–6 周，周平均对 ERA5**：
+**第 1–6 周的周平均预报与 ERA5 对比** · 2020 年 10 月每周一和周四，共 9 次起报
+
+**10 月 12 日起报**的 2 米气温，R5.1 连续 6 周 RMSE 最低。合计气温、500 hPa 位势高度和降水，18 项周 RMSE 中有 12 项排第一。
+
+页首的逐日图和下面的周图用同一个起报日。我们在评分后，从两组样本共有的 4 个周一中选择。10 月 12 日和 19 日的 18 项周 RMSE 平均名次均为 1.50。再比较 5 个变量、15 天的逐日平均名次，12 日为 3.65，19 日为 3.80，因此选 12 日。每项只排该时效有预报的模式，距平持续、气候态及另行订正的 ECMWF 不参排。
+
+<img src="docs/img/s2s_2020-10_scores.png" width="100%" alt="选定起报日的周平均误差和距平相关，含 FuXi-S2S">
+
+单看 9 次周预报，[10 月 8 日](docs/img/s2s_2020-10_best_weekly.png)的平均名次最好（1.33）。这天是周四，逐日样本只覆盖周一。
+
+**全部 9 次起报** · 下表和后面的平均分数图覆盖 10 月全部样本。可直接读取的预报用以下命令计算。
 
 ```python
 cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "climatology"], "t2m,z500,tp", "6w", init="2020-10-01..2020-10-29")
 ```
 
+[FuXi-S2S](https://zenodo.org/records/15718402) 由 [ONNX 回报脚本](scripts/fuxi_s2s_hindcast.py) 单独运行。每次 00 UTC 起报使用前两天的 ERA5 日平均场，先对 51 个成员取集合平均，再对 6 周的周平均场评分。逐日图使用另一套中期 FuXi 存档。用 `python scripts/comparison_figures.py` 可直接从公开分数重画这些图。
+
 | t2m ACC（周平均距平） | 第1周 | 第2周 | 第3周 | 第4周 | 第5周 | 第6周 |
 |---|---:|---:|---:|---:|---:|---:|
 | **CAS-Canglong R5.1**（200 成员） | 0.88 | 0.66 | **0.51** | **0.47** | **0.50** | **0.47** |
+| FuXi-S2S（51 成员） | 0.87 | 0.61 | 0.44 | 0.38 | 0.41 | 0.40 |
 | ECMWF 延伸期，偏差订正 † | **0.90** | **0.73** | 0.49 | 0.45 | **0.50** | 0.44 |
 | ECMWF 延伸期，原始（集合平均） | 0.84 | 0.64 | 0.41 | 0.36 | 0.41 | 0.41 |
 | NOAA GEFS（集合平均，至 35 天） | 0.77 | 0.58 | 0.42 | 0.40 | 0.44 | – |
@@ -92,6 +107,7 @@ cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "c
 | t2m RMSE [K] | 第1周 | 第2周 | 第3周 | 第4周 | 第5周 | 第6周 |
 |---|---:|---:|---:|---:|---:|---:|
 | **CAS-Canglong R5.1**（200 成员） | 0.71 | 1.35 | **1.62** | **1.74** | **1.78** | **1.91** |
+| FuXi-S2S（51 成员） | 0.75 | 1.57 | 1.82 | 1.96 | 1.93 | 2.01 |
 | ECMWF 延伸期，偏差订正 † | **0.58** | **1.21** | 1.66 | 1.78 | **1.78** | 1.96 |
 | ECMWF 延伸期，原始（集合平均） | 0.89 | 1.41 | 1.81 | 1.95 | 1.94 | 2.04 |
 | NOAA GEFS（集合平均，至 35 天） | 1.21 | 1.59 | 1.86 | 1.97 | 2.00 | – |
@@ -102,6 +118,7 @@ cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "c
 | z500 ACC（周平均距平） | 第1周 | 第2周 | 第3周 | 第4周 | 第5周 | 第6周 |
 |---|---:|---:|---:|---:|---:|---:|
 | **CAS-Canglong R5.1**（200 成员） | 0.96 | 0.66 | **0.37** | **0.28** | **0.25** | **0.19** |
+| FuXi-S2S（51 成员） | 0.94 | 0.61 | 0.31 | 0.22 | 0.21 | 0.16 |
 | ECMWF 延伸期，偏差订正 † | **0.98** | **0.73** | 0.29 | 0.18 | 0.17 | 0.15 |
 | ECMWF 延伸期，原始（集合平均） | 0.97 | **0.73** | 0.31 | 0.19 | 0.19 | **0.19** |
 | NOAA GEFS（集合平均，至 35 天） | 0.97 | 0.69 | 0.29 | 0.09 | 0.12 | – |
@@ -111,6 +128,7 @@ cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "c
 | tp ACC（周平均距平） | 第1周 | 第2周 | 第3周 | 第4周 | 第5周 | 第6周 |
 |---|---:|---:|---:|---:|---:|---:|
 | **CAS-Canglong R5.1**（200 成员） | 0.70 | 0.44 | **0.28** | **0.23** | 0.21 | 0.18 |
+| FuXi-S2S（51 成员） | 0.69 | 0.41 | 0.22 | 0.21 | 0.21 | 0.17 |
 | ECMWF 延伸期，偏差订正 † | **0.75** | **0.48** | **0.28** | **0.23** | **0.23** | **0.19** |
 | ECMWF 延伸期，原始（集合平均） | 0.74 | 0.46 | 0.27 | 0.22 | 0.22 | **0.19** |
 | NOAA GEFS（集合平均，至 35 天） | 0.71 | 0.44 | **0.28** | 0.20 | 0.19 | – |
@@ -119,21 +137,25 @@ cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "c
 
 R5.1 的训练和调整只用到 2019 年为止的数据。† `ifs-ext` 返回原始预报；这一行扣除了 ECMWF 自身 2000–2019 年回报的平均误差（[`scripts/score_ifs_corrected.py`](scripts/score_ifs_corrected.py)）。
 
-结果说明：
+**R5.1 与 FuXi-S2S** · 汇总 9 次起报后，3 个变量、6 周共 18 项中，R5.1 的 RMSE 全部更低，ACC 有 17 项更高。FuXi-S2S 的第 5 周降水 ACC 略高（0.211 对 0.208）。两者集合规模不同，R5.1 的结果包含模型自带的偏差订正。
 
 * **R5.1 第 1–2 周**：三个变量都落后于订正后的 ECMWF（t2m ACC 第 1 周 0.88 对 0.90，第 2 周 0.66 对 0.73）。
 * **R5.1 第 3–6 周**：z500 ACC 每周在 9 次起报中有 6–8 次高于 ECMWF；t2m 和降水与之大致相当。R5.1 的 t2m 明显优于*原始* ECMWF，主要来自偏差：R5.1 自带偏差订正，原始预报没有。
 * 第 3 周起，最好的 RMSE 也只略低于气候态。GEFS 和 CFSv2 未做偏差订正。
 
-这是示例，不是排名：同一个月内 9 次相互重叠的起报，样本很小。R5.1 从 ERA5 起报，又对 ERA5 评分；ECMWF 和 NOAA 从各自的分析场起报。完整数据：[`s2s_2020-10_scores.csv`](results/examples/s2s_2020-10_scores.csv)、[逐次起报](results/examples/s2s_2020-10_scores_per_init.csv)、[ECMWF 订正](results/examples/s2s_2020-10_scores_ifs_corrected.csv)。
+9 次预报的时段相互重叠，起报日期只覆盖一个月。R5.1 与 FuXi-S2S 均从 ERA5 起报，又用 ERA5 验证。ECMWF 和 NOAA 从各自的分析场起报。周尺度 RMSE 先对各次起报的均方误差取平均，再开方。ACC 直接平均。[平均分数](results/examples/s2s_2020-10_scores.csv) · [逐次起报](results/examples/s2s_2020-10_scores_per_init.csv) · [ECMWF 订正](results/examples/s2s_2020-10_scores_ifs_corrected.csv)
 
-图中是未订正的 ECMWF 预报；t2m 请对照上表的订正行。
+两张周评分图均采用未订正的 ECMWF 预报。下方的气温地图单独展示 10 月 1 日起报的例子。
 
-<img src="docs/img/s2s_2020-10_scores.png" width="100%">
+<img src="docs/img/s2s_2020-10_mean_scores.png" width="100%" alt="9 次起报的周平均预报评分">
 <img src="docs/img/s2s_2020-10-01_week3_t2m.png" width="100%">
 <!-- S2S:END -->
 
-**天气尺度，第 1–15 天，日平均，11 次起报**（2020 年 10 月 5 日至 12 月 14 日每周一；`wp.compare(["canglong-r5.1","graphcast","pangu","fuxi","ifs-hres","ifs-ens","gefs"], "t2m,t850,tp,z500,msl", "15d", init=[...11 Mondays], mean="daily")`，对照 ERA5，1.5°；即页首的图）：
+**第 1–15 天的日平均预报与 ERA5 对比，1.5° 网格** · 2020 年 10 月 5 日至 12 月 14 日每周一
+
+下图和表格按天分别平均全部 11 次起报的 RMSE 和 ACC。页首图展示单次选出的预报。
+
+<img src="docs/img/daily_2020-10_12_scores.png" width="100%" alt="11 次起报的逐日预报平均评分">
 
 | RMSE | 降水 第 3 天 [mm/day] | 第 10 天 | 第 15 天 | t2m 第 3 天 [K] | 第 10 天 | 第 15 天 | z500 第 3 天 [m] | 第 10 天 | 第 15 天 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|

@@ -6,6 +6,6 @@ authors:
     given-names: Longhao
 repository-code: "https://github.com/GISWLH/WeatherPre"
 license: Apache-2.0
-version: 0.4.4
-date-released: 2026-10-05
+version: 0.4.5
+date-released: 2027-01-01
 keywords: [weather forecasting, subseasonal-to-seasonal, machine learning, WeatherBench, Earth2Studio]

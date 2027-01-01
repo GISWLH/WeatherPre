@@ -28,7 +28,7 @@ BASELINE = {"persistence", "climatology"}
 LABELS = {"ifs-hres": "IFS HRES", "hres": "IFS HRES", "ifs-ens": "IFS ENS mean", "graphcast": "GraphCast", "pangu": "Pangu-Weather",
           "fuxi": "FuXi", "gencast": "GenCast mean", "neuralgcm": "NeuralGCM", "aurora": "Aurora",
           "aifs-single": "AIFS", "aigfs": "AIGFS", "gfs": "GFS", "era5": "ERA5", "gefs": "GEFS mean",
-          "ifs-ext": "ECMWF ext. range", "cfsv2": "CFSv2", "persistence": "Persistence", "climatology": "Climatology",
+          "ifs-ext": "ECMWF ext. range", "fuxi-s2s": "FuXi-S2S", "cfsv2": "CFSv2", "persistence": "Persistence", "climatology": "Climatology",
           "canglong": "CAS-Canglong", "canglong-r5.1": "CAS-Canglong R5.1"}
 
 def _cmap(colors, name):
@@ -277,28 +277,31 @@ def plot_skill(summary, out, scale="weather", variables=("z500", "t2m"), title="
 
 LONG = {"z500": "500 hPa height", "t850": "850 hPa temperature", "t2m": "2 m temperature", "msl": "Sea-level pressure", "tp": "Precipitation"}
 
-SHADE = ("#e9cf95", "#f8efdc")
+SHADE = ("#f0d9a6", "#faf3e4")
 
 def plot_daily(summary, out, focus="canglong-r5.1", variables=("t2m", "t850", "tp", "z500", "msl"), title="", subtitle=None):
-    """Daily-mean scores: RMSE above, ACC below, one column per variable. Shading = days on which `focus` ranks first
-    (darker) or second among the models that have a score on that day."""
-    variables = [v for v in variables if v in set(summary.variable)]; n = len(variables); W, H = 2.75 * n + 0.55, 6.1
+    """Daily-mean (column lead_h) or weekly-mean (column week) scores: RMSE above, ACC below, one column per variable.
+    Shading marks first and second among available forecast models, excluding persistence and climatology."""
+    weekly = "week" in summary
+    variables = [v for v in variables if v in set(summary.variable)]; n = len(variables); W, H = (4.5 if weekly else 2.75) * n + 0.55, 6.1
     fig, axs = plt.subplots(2, n, figsize=(W, H), squeeze=False, sharex=True); models = [m for m in dict.fromkeys(summary.model) if m != focus] + [focus]; handles = {}
     fig.subplots_adjust(left=0.42 / W, right=1 - 0.12 / W, top=1 - 1.5 / H, bottom=0.5 / H, wspace=0.2, hspace=0.3)
     for i, met in enumerate(("rmse", "acc")):
         for j, v in enumerate(variables):
-            ax = axs[i][j]; t = summary[summary.variable == v].assign(day=lambda d: d.lead_h // 24).pivot(index="day", columns="model", values=met)
-            rank = t.rank(axis=1, ascending=met == "rmse")[focus]
+            ax = axs[i][j]; t = summary[summary.variable == v].assign(day=lambda d: d.week if weekly else d.lead_h // 24).pivot(index="day", columns="model", values=met)
+            competitors = t.drop(columns=list(BASELINE - {focus}), errors="ignore")
+            rank = competitors.rank(axis=1, ascending=met == "rmse")[focus]
             for d, q in rank.items():
                 if q <= 2: ax.axvspan(d - .5, d + .5, color=SHADE[q > 1], lw=0, zorder=0)
             for k, m in enumerate(models):
                 if m not in t or not t[m].notna().any(): continue
                 y = t[m].dropna(); f = m == focus
                 handles[m], = ax.plot(y.index, y, color="#a58fc4" if m == "gefs" else _color(m, k), lw=2.6 if f else 1.5, ls=_dash(m), zorder=4 if f else 3, solid_capstyle="round")
-            ax.set_xlim(.5, t.index.max() + .5); ax.set_xticks([d for d in (1, 5, 10, 15) if d <= t.index.max()]); ax.set_ylim(bottom=0); ax.grid(axis="y", color=RULE, lw=0.6); ax.set_axisbelow(True)
+            ax.set_xlim(.5, t.index.max() + .5); ax.set_xticks([d for d in (range(1, 9) if weekly else (1, 5, 10, 15)) if d <= t.index.max()])
+            lo = np.nanmin(t.values); ax.set_ylim(bottom=0 if lo >= 0 else lo - .05); ax.grid(axis="y", color=RULE, lw=0.6); ax.set_axisbelow(True)
             if i == 0: ax.text(0, 1.13, LONG.get(v, v), transform=ax.transAxes, fontsize=10.5, fontweight="bold", color=INK, va="bottom")
             ax.text(0, 1.03, f"RMSE [{RMSE_UNIT.get(v, '') or 'mm/day'}]" if met == "rmse" else "ACC", transform=ax.transAxes, fontsize=8.5, color=INK2, va="bottom")
-            if i == 1: ax.set_xlabel("forecast day", fontsize=8.5)
+            if i == 1: ax.set_xlabel("forecast week" if weekly else "forecast day", fontsize=8.5)
             ax.tick_params(length=0, labelsize=8.5, labelbottom=True)
             for sp in ("top", "right", "left"): ax.spines[sp].set_visible(False)
     x = 0.42 / W; order = [focus] + [m for m in models if m != focus and m in handles]; h = [handles[m] for m in order if m in handles]; lab = [_name(m) for m in order if m in handles]

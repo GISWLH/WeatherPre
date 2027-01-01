@@ -17,7 +17,9 @@ Weather (≤ 15 days) and sub-seasonal-to-seasonal (> 15 days) forecasts from 30
 
 [English](README.md) · [中文](README_zh.md) · [Examples](docs/EXAMPLES.md) · [Survey](docs/SURVEY.md) · [GPU routes](docs/GPU.md) · [Contributing](CONTRIBUTING.md)
 
-<img src="docs/img/quickstart_scores.png" width="100%">
+<img src="docs/img/quickstart_scores.png" width="100%" alt="Daily forecast scores for the selected start on 12 October 2020">
+
+**Selected forecast · 12 October 2020** · [Weeks 1–6 with FuXi-S2S](docs/img/s2s_2020-10_scores.png) · [11-start daily average](docs/img/daily_2020-10_12_scores.png) · [9-start weekly average](docs/img/s2s_2020-10_mean_scores.png)
 
 </div>
 
@@ -26,7 +28,7 @@ import weatherpre as wp
 
 ds  = wp.forecast("graphcast", "z500", "7d", init="2020-10-03")            # model, variable, horizon -> xarray
 cmp = wp.compare(["canglong-r5.1", "fuxi", "ifs-ens", "gefs"], "t2m,tp", "15d",
-                 init="2020-10-05", mean="daily")                           # daily means, one of the starts in the figure
+                 init="2020-10-12", mean="daily")                           # a subset of the models and fields above
 cmp.ranking()                                                               # who wins, scored vs ERA5
 ```
 
@@ -97,15 +99,28 @@ Variables: `z500` [m], `t850` [K], `t2m` [K], `msl` [hPa], `tp` [mm, accumulated
 ## 📊 Accuracy at a glance
 
 <!-- S2S:START -->
-**S2S scale: weeks 1–6, every Monday/Thursday init of October 2020 (9 inits), weekly means vs ERA5** — one call:
+**Weeks 1–6 against ERA5** · Nine starts on Mondays and Thursdays in October 2020
+
+On **12 October**, R5.1 had the lowest 2 m temperature RMSE in all six weeks. It led in 12 of the 18 weekly comparisons across temperature, 500 hPa height and precipitation.
+
+We selected this case after scoring the four Mondays shared by the two samples. The mean of R5.1’s 18 weekly RMSE ranks was 1.50 for both 12 and 19 October. The mean rank over 15 days and five variables broke the tie (3.65 vs 3.80). Each comparison ranks the forecast models available at that lead. Persistence, climatology and the separately corrected ECMWF series are excluded.
+
+<img src="docs/img/s2s_2020-10_scores.png" width="100%" alt="Weekly errors and anomaly correlations for the selected start, including FuXi-S2S">
+
+Across all nine weekly starts, [8 October](docs/img/s2s_2020-10_best_weekly.png) had the best mean rank (1.33). It was a Thursday, outside the daily sample.
+
+**All nine starts** · The tables and the next score plot cover the full October sample. Run the hosted models with
 
 ```python
 cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "climatology"], "t2m,z500,tp", "6w", init="2020-10-01..2020-10-29")
 ```
 
+We ran [FuXi-S2S](https://zenodo.org/records/15718402) separately with [a CUDA hindcast script](scripts/fuxi_s2s_hindcast.py). Each 00 UTC start uses ERA5 means from the preceding two days. We averaged the 51 members before scoring the six weekly means. The daily chart uses the separate medium-range FuXi archive. To redraw the plots from the published scores, run `python scripts/comparison_figures.py`.
+
 | t2m ACC (weekly mean anomaly) | wk 1 | wk 2 | wk 3 | wk 4 | wk 5 | wk 6 |
 |---|---:|---:|---:|---:|---:|---:|
 | **CAS-Canglong R5.1** (200 members) | 0.88 | 0.66 | **0.51** | **0.47** | **0.50** | **0.47** |
+| FuXi-S2S (51 members) | 0.87 | 0.61 | 0.44 | 0.38 | 0.41 | 0.40 |
 | ECMWF extended range, bias-corrected † | **0.90** | **0.73** | 0.49 | 0.45 | **0.50** | 0.44 |
 | ECMWF extended range, raw (ens. mean) | 0.84 | 0.64 | 0.41 | 0.36 | 0.41 | 0.41 |
 | NOAA GEFS (ens. mean, to 35 d) | 0.77 | 0.58 | 0.42 | 0.40 | 0.44 | – |
@@ -115,6 +130,7 @@ cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "c
 | t2m RMSE [K] | wk 1 | wk 2 | wk 3 | wk 4 | wk 5 | wk 6 |
 |---|---:|---:|---:|---:|---:|---:|
 | **CAS-Canglong R5.1** (200 members) | 0.71 | 1.35 | **1.62** | **1.74** | **1.78** | **1.91** |
+| FuXi-S2S (51 members) | 0.75 | 1.57 | 1.82 | 1.96 | 1.93 | 2.01 |
 | ECMWF extended range, bias-corrected † | **0.58** | **1.21** | 1.66 | 1.78 | **1.78** | 1.96 |
 | ECMWF extended range, raw (ens. mean) | 0.89 | 1.41 | 1.81 | 1.95 | 1.94 | 2.04 |
 | NOAA GEFS (ens. mean, to 35 d) | 1.21 | 1.59 | 1.86 | 1.97 | 2.00 | – |
@@ -125,6 +141,7 @@ cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "c
 | z500 ACC (weekly mean anomaly) | wk 1 | wk 2 | wk 3 | wk 4 | wk 5 | wk 6 |
 |---|---:|---:|---:|---:|---:|---:|
 | **CAS-Canglong R5.1** (200 members) | 0.96 | 0.66 | **0.37** | **0.28** | **0.25** | **0.19** |
+| FuXi-S2S (51 members) | 0.94 | 0.61 | 0.31 | 0.22 | 0.21 | 0.16 |
 | ECMWF extended range, bias-corrected † | **0.98** | **0.73** | 0.29 | 0.18 | 0.17 | 0.15 |
 | ECMWF extended range, raw (ens. mean) | 0.97 | **0.73** | 0.31 | 0.19 | 0.19 | **0.19** |
 | NOAA GEFS (ens. mean, to 35 d) | 0.97 | 0.69 | 0.29 | 0.09 | 0.12 | – |
@@ -134,6 +151,7 @@ cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "c
 | tp ACC (weekly mean anomaly) | wk 1 | wk 2 | wk 3 | wk 4 | wk 5 | wk 6 |
 |---|---:|---:|---:|---:|---:|---:|
 | **CAS-Canglong R5.1** (200 members) | 0.70 | 0.44 | **0.28** | **0.23** | 0.21 | 0.18 |
+| FuXi-S2S (51 members) | 0.69 | 0.41 | 0.22 | 0.21 | 0.21 | 0.17 |
 | ECMWF extended range, bias-corrected † | **0.75** | **0.48** | **0.28** | **0.23** | **0.23** | **0.19** |
 | ECMWF extended range, raw (ens. mean) | 0.74 | 0.46 | 0.27 | 0.22 | 0.22 | **0.19** |
 | NOAA GEFS (ens. mean, to 35 d) | 0.71 | 0.44 | **0.28** | 0.20 | 0.19 | – |
@@ -142,21 +160,25 @@ cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "c
 
 R5.1 was trained and tuned on data up to 2019. † `ifs-ext` returns the raw forecast. This row removes the mean error of ECMWF's own 2000–2019 reforecasts ([`scripts/score_ifs_corrected.py`](scripts/score_ifs_corrected.py)).
 
-What the numbers say:
+**R5.1 and FuXi-S2S** · Across nine starts, R5.1 had lower RMSE in 18 of 18 variable–week pairs and higher ACC in 17. FuXi-S2S had slightly higher week-5 precipitation ACC (0.211 vs 0.208). These scores compare different ensemble sizes and include R5.1’s built-in bias correction.
 
 * **R5.1, weeks 1–2:** behind the bias-corrected ECMWF forecast for all three variables (t2m ACC 0.88 against 0.90, then 0.66 against 0.73).
 * **R5.1, weeks 3–6:** z500 ACC is higher than ECMWF's in 6 to 8 of 9 starts per week. For t2m and precipitation the two are about level. Its clear t2m lead over the *raw* ECMWF forecast is mostly bias: R5.1 has a built-in bias correction, the raw forecast has none.
 * From week 3 on, even the best RMSE values are only slightly below climatology. GEFS and CFSv2 are not bias-corrected.
 
-Read this as an example, not a ranking: nine overlapping starts in one month are a small sample. R5.1 starts from ERA5, which is also the reference; ECMWF and NOAA start from their own analyses. All numbers: [`s2s_2020-10_scores.csv`](results/examples/s2s_2020-10_scores.csv), [per init](results/examples/s2s_2020-10_scores_per_init.csv), [ECMWF corrected](results/examples/s2s_2020-10_scores_ifs_corrected.csv).
+The nine overlapping forecasts cover a single month. R5.1 and FuXi-S2S start from ERA5, which also supplies the verification data. ECMWF and NOAA use their own analyses. Weekly RMSE is the square root of the mean squared error across starts. ACC is averaged across starts. [Mean scores](results/examples/s2s_2020-10_scores.csv) · [Every start](results/examples/s2s_2020-10_scores_per_init.csv) · [ECMWF corrected](results/examples/s2s_2020-10_scores_ifs_corrected.csv)
 
-The figure shows the raw ECMWF forecast; compare the t2m panels with the corrected row above.
+Both weekly score plots show the raw ECMWF forecast. The temperature map illustrates a separate start on 1 October.
 
-<img src="docs/img/s2s_2020-10_scores.png" width="100%">
+<img src="docs/img/s2s_2020-10_mean_scores.png" width="100%" alt="Average weekly scores for nine starts">
 <img src="docs/img/s2s_2020-10-01_week3_t2m.png" width="100%">
 <!-- S2S:END -->
 
-**Weather scale, days 1–15, daily means, 11 starts** (every Monday, 5 October to 14 December 2020; `wp.compare(["canglong-r5.1","graphcast","pangu","fuxi","ifs-hres","ifs-ens","gefs"], "t2m,t850,tp,z500,msl", "15d", init=[...11 Mondays], mean="daily")`, vs ERA5, 1.5°; the figure at the top of this page):
+**Days 1–15 against ERA5 at 1.5°** · Every Monday from 5 October to 14 December 2020
+
+The plot and table below average the daily RMSE and ACC scores over all 11 starts. The featured plot at the top shows one selected forecast.
+
+<img src="docs/img/daily_2020-10_12_scores.png" width="100%" alt="Average daily scores for eleven starts">
 
 | RMSE | rain day 3 [mm/day] | day 10 | day 15 | t2m day 3 [K] | day 10 | day 15 | z500 day 3 [m] | day 10 | day 15 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|

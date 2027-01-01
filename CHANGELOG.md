@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.5 (2027-01-01)
+
+* Added FuXi-S2S scores for nine October 2020 starts and a CUDA script to rerun the hindcasts.
+* The two featured plots use one date selected by R5.1's six-week RMSE rank. The nine-start weekly
+  and eleven-start daily averages remain available. Run `python scripts/comparison_figures.py` to redraw the plots.
+* `weatherpre.maps.plot_daily` now accepts a weekly score table and displays negative anomaly correlations.
+
 ## 0.4.4 (2027-01-01)
 
 * **CAS-Canglong V6 is withdrawn**: `canglong-v6` and `weatherpre.canglong.CanglongV6` are gone. Use `canglong-r5.1`.

@@ -78,3 +78,5 @@ def test_plot_daily(tmp_path):
     d = np.arange(1, 16); m = {"canglong-r5.1": 1.0, "fuxi": 1.2, "pangu": 1.1}
     s = pd.concat([pd.DataFrame({"model": k, "variable": v, "lead_h": 24 * d, "rmse": a * d, "acc": 1 - a * d / 40}) for k, a in m.items() for v in ("t2m", "tp") if (k, v) != ("pangu", "tp")])
     s = s[(s.model != "pangu") | (s.lead_h <= 240)]; f = tmp_path / "x.png"; maps.plot_daily(s, str(f), title="t"); assert f.stat().st_size > 20000
+    w = s[s.lead_h <= 144].assign(week=lambda d: d.lead_h // 24, acc=lambda d: d.acc - .9).drop(columns="lead_h"); g = tmp_path / "w.png"   # weekly table, negative ACC
+    maps.plot_daily(w, str(g), title="t"); assert g.stat().st_size > 20000
