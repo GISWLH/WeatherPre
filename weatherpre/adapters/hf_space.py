@@ -13,7 +13,8 @@ def aurora(t, leads):
         from . import ecmwf_opendata
         t = ecmwf_opendata.latest_init("ifs-hres", 0)
     source, variant = ("era5", "pretrained") if t <= ERA5_LAST else ("ifs", "finetuned")
-    c = Client(SPACE, token=os.environ.get("HF_TOKEN") or get_token())
+    # A sleeping ZeroGPU Space can take over a minute to serve its Gradio config.
+    c = Client(SPACE, token=os.environ.get("HF_TOKEN") or get_token(), httpx_kwargs={"timeout": 180})
     parts, first = [], True
     while True:                      # one GPU chunk per call (ZeroGPU proxy token is per request); state is kept on the Space
         for attempt in range(4):     # a ZeroGPU task can be aborted: the Space keeps the rollout state, so just continue
