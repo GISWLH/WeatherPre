@@ -281,3 +281,27 @@ python -m weatherpre.stations --aurora
 ```
 
 [评分 CSV](results/stations/scores.csv) · [样本覆盖](results/stations/coverage.csv) · [逐次配对](results/stations/samples.csv) · [站点坐标](results/stations/stations.csv) · [起报与缺档](results/stations/cycles.csv)
+
+### 七大洲站点检验
+
+同一观测窗口按洲独立配对，共 **293 站**进入至少一项评分。站点按地理格网和报文可用性选取，未使用模型误差筛站。表中站数统计各洲全部要素和时效的并集。北美洲用 NOAA USCRN 逐时实测补充降水。
+
+| 大洲 | 配对站 | 日尺度 | 周尺度 |
+| --- | ---: | --- | --- |
+| 非洲 | 32 | [D1–D15](results/continents/africa-D.png) | [W1–W6](results/continents/africa-W.png) |
+| 南极洲 | 23 | [D1–D15](results/continents/antarctica-D.png) | [W1–W6](results/continents/antarctica-W.png) |
+| 亚洲 | 80 | [D1–D15](results/continents/asia-D.png) | [W1–W6](results/continents/asia-W.png) |
+| 欧洲 | 36 | [D1–D15](results/continents/europe-D.png) | [W1–W6](results/continents/europe-W.png) |
+| 北美洲 | 62 | [D1–D15](results/continents/north-america-D.png) | [W1–W6](results/continents/north-america-W.png) |
+| 大洋洲 | 36 | [D1–D15](results/continents/oceania-D.png) | [W1–W6](results/continents/oceania-W.png) |
+| 南美洲 | 24 | [D1–D15](results/continents/south-america-D.png) | [W1–W6](results/continents/south-america-W.png) |
+
+周降水 W1、W2 主组在非洲和南极洲各仅 1 站，北美洲有 18 站。W6 降水只剩气候态。部分较短或缺档的资料在独立组配对，详见覆盖表。
+
+**Canglong R5.1** 的公开历史回报始于 2020 年，使用名义起报后才发布的 ERA5。线上 **R5.1-SR** 版本的 200 成员均值于 2026-12-29 15:34 UTC 发布，当时 W1 已开始。已归档 W2–W6 的 327 站气温和降水预报。当前没有发布后才开始、且实况已完整覆盖的周窗口，最早待检验窗口 W2 于 2027-01-07 00 UTC 结束。
+
+```bash
+python -m weatherpre.stations --continents --aurora --archive-r51-sr
+```
+
+[评分](results/continents/scores.csv) · [覆盖](results/continents/coverage.csv) · [配对样本](results/continents/samples.csv) · [站点](results/continents/stations.csv) · [R5.1-SR 发布记录](results/continents/r51-sr.csv) · [站点预报](results/continents/r51-sr-stations.csv)

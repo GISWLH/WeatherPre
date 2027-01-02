@@ -37,15 +37,21 @@ def panel(ax, rows, scale, var, leads):
     return lines
 
 
-def plot(folder, scale):
+def plot(folder, scale, continent=None):
     scores = pd.read_csv(folder / "scores.csv")
     coverage = pd.read_csv(folder / "coverage.csv", parse_dates=["valid_start", "valid_end"])
     scores = scores[scores.scale == scale]
     coverage = coverage[(coverage.scale == scale) & coverage.group.isin(["main", "aurora"])]
+    if continent:
+        scores = scores[scores.continent == continent]
+        coverage = coverage[coverage.continent == continent]
+    if coverage.empty:
+        return
     first, last = coverage.valid_start.min(), coverage.valid_end.max()
     fig = plt.figure(figsize=(12, 10))
     grid = fig.add_gridspec(3, 4, top=0.87, left=0.085, right=0.98, bottom=0.05, hspace=0.32, wspace=0.65)
-    fig.suptitle(f"{first:%Y-%m-%d %H} – {last:%Y-%m-%d %H} UTC", y=0.985, fontsize=14)
+    title = f"{continent} · " if continent else ""
+    fig.suptitle(f"{title}{first:%Y-%m-%d %H} – {last:%Y-%m-%d %H} UTC", y=0.985, fontsize=14)
     lines = {}
     for i, var in enumerate(LABELS):
         rows = scores[scores.variable == var]
@@ -64,5 +70,6 @@ def plot(folder, scale):
         ncol=4,
         fontsize=11,
     )
-    fig.savefig(folder / f"{scale}.png", dpi=250)
+    prefix = continent.lower().replace(" ", "-") + "-" if continent else ""
+    fig.savefig(folder / f"{prefix}{scale}.png", dpi=250)
     plt.close(fig)

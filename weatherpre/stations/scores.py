@@ -116,3 +116,17 @@ def tables(groups):
                 result = score(paired.obs.to_numpy(), paired[name].to_numpy(), threshold)
                 rows.append(dict(**key, model=name, metric={"T": "MAE_C", "V": "MAE_m_s", "P": "TS"}[var], **counts, **result))
     return {"scores": pd.DataFrame(rows), "coverage": pd.DataFrame(coverage), "samples": pd.DataFrame(samples)}
+
+
+def by_continent(groups, sites):
+    """Recompute intersections inside each region, never pool regional scores."""
+    regional = defaultdict(dict)
+    for key, frame in groups.items():
+        for label, sub in frame.groupby(frame.station.map(sites.continent)):
+            regional[label][key] = sub
+    combined = defaultdict(list)
+    for label, subset in sorted(regional.items()):
+        for name, data in tables(subset).items():
+            data.insert(0, "continent", label)
+            combined[name].append(data)
+    return {name: pd.concat(parts, ignore_index=True) for name, parts in combined.items()}

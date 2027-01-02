@@ -333,3 +333,38 @@ python -m weatherpre.stations --aurora
 ```
 
 [Scores CSV](results/stations/scores.csv) · [Coverage](results/stations/coverage.csv) · [Matched samples](results/stations/samples.csv) · [Station coordinates](results/stations/stations.csv) · [Cycles and gaps](results/stations/cycles.csv)
+
+### Station verification across seven continents
+
+Separate continental intersections within the same observation window yield
+**293 stations** with at least one score. Site selection used geographic
+cells and reporting availability before scoring. Station counts are unions
+across variables and leads within each region. NOAA USCRN hourly gauges
+supplement North American precipitation.
+
+| Region | Paired sites | Daily | Weekly |
+| --- | ---: | --- | --- |
+| Africa | 32 | [D1–D15](results/continents/africa-D.png) | [W1–W6](results/continents/africa-W.png) |
+| Antarctica | 23 | [D1–D15](results/continents/antarctica-D.png) | [W1–W6](results/continents/antarctica-W.png) |
+| Asia | 80 | [D1–D15](results/continents/asia-D.png) | [W1–W6](results/continents/asia-W.png) |
+| Europe | 36 | [D1–D15](results/continents/europe-D.png) | [W1–W6](results/continents/europe-W.png) |
+| North America | 62 | [D1–D15](results/continents/north-america-D.png) | [W1–W6](results/continents/north-america-W.png) |
+| Oceania | 36 | [D1–D15](results/continents/oceania-D.png) | [W1–W6](results/continents/oceania-W.png) |
+| South America | 24 | [D1–D15](results/continents/south-america-D.png) | [W1–W6](results/continents/south-america-W.png) |
+
+The main weekly rain groups at W1 and W2 each use one site in Africa, one in
+Antarctica and 18 in North America. W6 rain has only climatology. The coverage
+CSV records separate groups for some shorter or sparsely archived products.
+
+The published **Canglong R5.1** hindcasts are from 2020 and use ERA5 inputs
+released after nominal initialization. The live 200-member **R5.1-SR** mean
+was published at 15:34 UTC on December 29, 2026, after W1 had started. The
+archive holds W2–W6 temperature and precipitation forecasts matched to 327
+sites. No full week beginning after publication was verifiable at the
+cutoff. The first such window, W2, ends at 00 UTC on January 7, 2027.
+
+```bash
+python -m weatherpre.stations --continents --aurora --archive-r51-sr
+```
+
+[Scores](results/continents/scores.csv) · [Coverage](results/continents/coverage.csv) · [Matched samples](results/continents/samples.csv) · [Sites](results/continents/stations.csv) · [R5.1-SR release log](results/continents/r51-sr.csv) · [Station forecasts](results/continents/r51-sr-stations.csv)

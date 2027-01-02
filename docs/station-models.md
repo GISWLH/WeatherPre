@@ -20,7 +20,7 @@ cap. A step size alone gives no verified maximum. See the [actual matched sample
 |graphcast / pangu|T V P / T V|00/12|10 d|WB2 2019–21 / 2018–22|
 |fuxi / gencast / ifs-ens|T V P|WB2 stored cycles|15 d|WB2 2020 / 2020 / 2018–22, latter two ensemble means|
 |neuralgcm / neuralgcm-ens|—|WB2 stored cycles|15 d|WB2 2020 has no target surface fields|
-|canglong-r5.1|T P|fixed dates|42 d|HF hindcasts Oct 2020, 200 members|
+|canglong-r5.1|T P|fixed dates|15 d hosted, 42 d locally|14 HF hindcasts Oct–Dec 2020, 200 members|
 |weathernext|unverified|restricted|15 d|allow-list|
 
 ## Weekly · 周尺度
@@ -35,7 +35,7 @@ cap. A step size alone gives no verified maximum. See the [actual matched sample
 |persistence|T P|00|≥6|WB2 previous-week ERA5 anomaly ends Jan 2023|
 |ifs-ext|T P|Mon/Thu 00|6|WB2 2016–22 weekly ensemble means labelled by window start|
 |canglong|T P|release dependent|6|Latest release only. Dec 24–30 W1, Dec 31–Jan 6 W2. [Published Dec 29](https://canglong.earth/forecast-releases/canglong-20261224-20270203-20261229T153100Z/manifest.json) using delayed ERA5T through Dec 23, unavailable at nominal Dec 24 origin|
-|canglong-r5.1|T P|fixed dates|6|HF Oct 2020 only, reruns require timely ERA5 states|
+|canglong-r5.1|T P|fixed dates|6|9 HF starts in Oct 2020, reruns require timely initial states|
 |graphcast, pangu / fuxi, gencast, ifs-ens|daily fields above|stored cycles|1 / 2|Historical only|
 |aurora|T|IFS cycles|unverified|Requires 28 steps per week and cached runs|
 
@@ -77,6 +77,65 @@ public archives alone. Add `--as-of 2027-01-02T06Z` for the first observation ce
 This bounds valid time, including when files are subsequently revised. Exact replay
 depends on preserving the local data and the two-day Aurora cache after the IFS
 inputs expire. The optional `--output` selects a different result directory.
+
+### Continent panels · 分洲抽样
+
+```sh
+python -m weatherpre.stations --continents --aurora --archive-r51-sr --as-of 2027-01-02T06Z
+```
+
+Omit `--as-of` for a rolling update. The [fixed panel](../weatherpre/stations/panel.py)
+contains 340 GHCNh IDs selected before scoring from the 2026 inventory.
+Within each region, keep one site per occupied 10° × 10° cell among the
+countries sampled, using annual files above 400,000 bytes. Prioritize IDs
+with M in position three, then larger files and ascending ID. The regions
+follow reporting countries, splitting Russia at 60°E, assigning sites south
+of 60°S to Antarctica and low-latitude US Pacific islands to Oceania.
+The sample favors frequent reports. Coverage varies with element, lead and
+region. All intersections and scores are recomputed within each continent.
+The sampling weights do not represent land area or population.
+
+IEM fills recent reports for ICAO IDs in this panel. North America had no
+usable 24 h precipitation reports in the sampled GHCNh files. The fixed
+supplement adds 19 USCRN gauges, including one overlapping WBAN identifier.
+Each right-closed 24 h sum requires 24 distinct hourly P_CALC values ≥0 mm.
+Missing or negative entries invalidate the sum. [NOAA hourly documentation](https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/README.txt)
+
+The continental weekly schedule uses the daily calendar below, excluding
+the extra 72 h, and adds the first complete rain week in each region
+regardless of amount. This bounds downloads where gauges supply four
+rolling totals per day. Only 00 UTC cycles are retained beyond W2.
+The [regional results](../results/continents) use the same CSV fields as the
+China run with a continent column on scores, samples, sites and coverage.
+The shared cycle log applies to all regions. Gaps in the plots include
+zero-denominator TS and leads without eligible observations.
+
+### CAS-Canglong R5.1 and R5.1-SR · 起报与发布
+
+The 1.5° R5.1 historical forecasts use ERA5 daily means through the day
+before nominal initialization. The published dates fall outside the current
+verification period and the ERA5 inputs were released after nominal origin.
+[Hindcast dates](https://huggingface.co/LonghaoWang/CAS-Canglong-R5.1/blob/main/hindcast/index.json) · [Model and inputs](https://huggingface.co/LonghaoWang/CAS-Canglong-R5.1)
+
+`--archive-r51-sr` saves the latest 1° R5.1-SR weekly temperature and
+precipitation from canglong.earth in `data/station/canglong` on each run.
+Preserve this directory across updates to retain superseded releases.
+The [release inventory](../results/continents/r51-sr.csv) records the
+publication instant and the exclusive UTC end of each native week.
+The December 24 run used delayed ERA5T for December 22–23. It was published
+December 29, after W1 began. Only weeks beginning at or after publication
+enter the [station forecast table](../results/continents/r51-sr-stations.csv).
+
+The [separate as-issued scores](../results/continents/r51-sr-scores.csv)
+require the full week inside the observation period. Use all 28 temperature
+reports at 00/06/12/18 UTC on the seven calendar dates because a native
+weekly mean cannot be resampled to missing slots. Sum seven complete daily
+rain amounts ending at 00 UTC and multiply the forecast rate in mm/day by
+seven. The 200-member mean includes the product's native corrections.
+Weekly wind components cannot provide a mean of instantaneous wind speeds.
+Lead labels refer to the product's nominal start. These scores are separate
+from the nominal-cycle comparison. There were zero eligible weeks at the
+first cutoff, with W2 ending January 7 at 00 UTC.
 
 ### Station reports · 实况
 

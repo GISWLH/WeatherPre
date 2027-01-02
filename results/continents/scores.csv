@@ -1,0 +1,2626 @@
+continent,scale,lead,variable,group,model,metric,pairs,stations,origins,score,threshold_mm,hits,misses,false_alarms
+Africa,D,1,P,main,climatology,TS,2,1,2,0.5,0.1,1,0,1
+Africa,D,1,P,main,gfs,TS,2,1,2,0,0.1,0,1,0
+Africa,D,1,P,main,aigfs,TS,2,1,2,0,0.1,0,1,0
+Africa,D,1,P,main,gefs,TS,2,1,2,0,0.1,0,1,0
+Africa,D,1,P,main,ifs-hres,TS,2,1,2,0,0.1,0,1,0
+Africa,D,1,P,main,aifs-single,TS,2,1,2,0,0.1,0,1,0
+Africa,D,1,T,main,climatology,MAE_C,345,30,16,1.8383437,,,,
+Africa,D,1,T,main,gfs,MAE_C,345,30,16,1.33289073,,,,
+Africa,D,1,T,main,aigfs,MAE_C,345,30,16,1.2567133,,,,
+Africa,D,1,T,main,gefs,MAE_C,345,30,16,1.32754855,,,,
+Africa,D,1,T,main,ifs-hres,MAE_C,345,30,16,1.23321973,,,,
+Africa,D,1,T,main,aifs-single,MAE_C,345,30,16,1.03532096,,,,
+Africa,D,1,T,main,cfsv2,MAE_C,345,30,16,1.56926041,,,,
+Africa,D,1,V,main,climatology,MAE_m_s,119,11,16,1.41312956,,,,
+Africa,D,1,V,main,gfs,MAE_m_s,119,11,16,0.937715128,,,,
+Africa,D,1,V,main,aigfs,MAE_m_s,119,11,16,0.855542802,,,,
+Africa,D,1,V,main,gefs,MAE_m_s,119,11,16,0.779399288,,,,
+Africa,D,1,V,main,ifs-hres,MAE_m_s,119,11,16,0.800795398,,,,
+Africa,D,1,V,main,aifs-single,MAE_m_s,119,11,16,0.812055829,,,,
+Africa,D,1,V,main,cfsv2,MAE_m_s,119,11,16,1.01197993,,,,
+Africa,D,2,P,main,climatology,TS,3,2,3,0.333333333,0.1,1,0,2
+Africa,D,2,P,main,gfs,TS,3,2,3,0,0.1,0,1,0
+Africa,D,2,P,main,aigfs,TS,3,2,3,0,0.1,0,1,0
+Africa,D,2,P,main,gefs,TS,3,2,3,0,0.1,0,1,0
+Africa,D,2,P,main,ifs-hres,TS,3,2,3,0,0.1,0,1,0
+Africa,D,2,P,main,aifs-single,TS,3,2,3,0,0.1,0,1,0
+Africa,D,2,T,main,climatology,MAE_C,359,31,17,1.81210513,,,,
+Africa,D,2,T,main,gfs,MAE_C,359,31,17,1.3247524,,,,
+Africa,D,2,T,main,aigfs,MAE_C,359,31,17,1.2366421,,,,
+Africa,D,2,T,main,gefs,MAE_C,359,31,17,1.30499981,,,,
+Africa,D,2,T,main,ifs-hres,MAE_C,359,31,17,1.27424632,,,,
+Africa,D,2,T,main,aifs-single,MAE_C,359,31,17,1.03788723,,,,
+Africa,D,2,T,main,cfsv2,MAE_C,359,31,17,1.61471034,,,,
+Africa,D,2,T,aurora,climatology,MAE_C,5,5,1,3.21811712,,,,
+Africa,D,2,T,aurora,gfs,MAE_C,5,5,1,1.60647031,,,,
+Africa,D,2,T,aurora,aigfs,MAE_C,5,5,1,1.54310371,,,,
+Africa,D,2,T,aurora,gefs,MAE_C,5,5,1,1.61565119,,,,
+Africa,D,2,T,aurora,ifs-hres,MAE_C,5,5,1,2.03574077,,,,
+Africa,D,2,T,aurora,aifs-single,MAE_C,5,5,1,1.79560278,,,,
+Africa,D,2,T,aurora,cfsv2,MAE_C,5,5,1,2.33753445,,,,
+Africa,D,2,T,aurora,aurora,MAE_C,5,5,1,1.91529206,,,,
+Africa,D,2,V,main,climatology,MAE_m_s,127,13,17,1.26724173,,,,
+Africa,D,2,V,main,gfs,MAE_m_s,127,13,17,0.915277878,,,,
+Africa,D,2,V,main,aigfs,MAE_m_s,127,13,17,0.86382032,,,,
+Africa,D,2,V,main,gefs,MAE_m_s,127,13,17,0.735444279,,,,
+Africa,D,2,V,main,ifs-hres,MAE_m_s,127,13,17,0.878793709,,,,
+Africa,D,2,V,main,aifs-single,MAE_m_s,127,13,17,0.841146392,,,,
+Africa,D,2,V,main,cfsv2,MAE_m_s,127,13,17,1.02451743,,,,
+Africa,D,3,P,main,climatology,TS,3,2,3,0.333333333,0.1,1,0,2
+Africa,D,3,P,main,gfs,TS,3,2,3,0,0.1,0,1,0
+Africa,D,3,P,main,aigfs,TS,3,2,3,0,0.1,0,1,0
+Africa,D,3,P,main,gefs,TS,3,2,3,0,0.1,0,1,0
+Africa,D,3,P,main,ifs-hres,TS,3,2,3,0,0.1,0,1,1
+Africa,D,3,P,main,aifs-single,TS,3,2,3,0,0.1,0,1,0
+Africa,D,3,T,main,climatology,MAE_C,344,31,15,1.89639131,,,,
+Africa,D,3,T,main,gfs,MAE_C,344,31,15,1.33221754,,,,
+Africa,D,3,T,main,aigfs,MAE_C,344,31,15,1.24138324,,,,
+Africa,D,3,T,main,gefs,MAE_C,344,31,15,1.29358902,,,,
+Africa,D,3,T,main,ifs-hres,MAE_C,344,31,15,1.25943172,,,,
+Africa,D,3,T,main,aifs-single,MAE_C,344,31,15,1.0451835,,,,
+Africa,D,3,T,main,cfsv2,MAE_C,344,31,15,1.60033745,,,,
+Africa,D,3,V,main,climatology,MAE_m_s,117,12,15,1.22194757,,,,
+Africa,D,3,V,main,gfs,MAE_m_s,117,12,15,0.857876252,,,,
+Africa,D,3,V,main,aigfs,MAE_m_s,117,12,15,0.794410697,,,,
+Africa,D,3,V,main,gefs,MAE_m_s,117,12,15,0.787714247,,,,
+Africa,D,3,V,main,ifs-hres,MAE_m_s,117,12,15,0.846668476,,,,
+Africa,D,3,V,main,aifs-single,MAE_m_s,117,12,15,0.795210133,,,,
+Africa,D,3,V,main,cfsv2,MAE_m_s,117,12,15,1.25544706,,,,
+Africa,D,4,P,main,climatology,TS,4,3,4,0,0.1,0,0,3
+Africa,D,4,P,main,gfs,TS,4,3,4,,0.1,0,0,0
+Africa,D,4,P,main,aigfs,TS,4,3,4,,0.1,0,0,0
+Africa,D,4,P,main,gefs,TS,4,3,4,,0.1,0,0,0
+Africa,D,4,P,main,ifs-hres,TS,4,3,4,,0.1,0,0,0
+Africa,D,4,P,main,aifs-single,TS,4,3,4,,0.1,0,0,0
+Africa,D,4,T,main,climatology,MAE_C,346,30,14,1.90993486,,,,
+Africa,D,4,T,main,gfs,MAE_C,346,30,14,1.39488383,,,,
+Africa,D,4,T,main,aigfs,MAE_C,346,30,14,1.22647656,,,,
+Africa,D,4,T,main,gefs,MAE_C,346,30,14,1.31742184,,,,
+Africa,D,4,T,main,ifs-hres,MAE_C,346,30,14,1.27281287,,,,
+Africa,D,4,T,main,aifs-single,MAE_C,346,30,14,1.06198839,,,,
+Africa,D,4,T,main,cfsv2,MAE_C,346,30,14,1.65841728,,,,
+Africa,D,4,V,main,climatology,MAE_m_s,110,12,14,1.47008956,,,,
+Africa,D,4,V,main,gfs,MAE_m_s,110,12,14,1.18175552,,,,
+Africa,D,4,V,main,aigfs,MAE_m_s,110,12,14,0.984328887,,,,
+Africa,D,4,V,main,gefs,MAE_m_s,110,12,14,0.988781845,,,,
+Africa,D,4,V,main,ifs-hres,MAE_m_s,110,12,14,0.919319867,,,,
+Africa,D,4,V,main,aifs-single,MAE_m_s,110,12,14,0.857498106,,,,
+Africa,D,4,V,main,cfsv2,MAE_m_s,110,12,14,1.19749247,,,,
+Africa,D,5,P,main,climatology,TS,2,1,2,0,0.1,0,0,2
+Africa,D,5,P,main,gfs,TS,2,1,2,,0.1,0,0,0
+Africa,D,5,P,main,aigfs,TS,2,1,2,,0.1,0,0,0
+Africa,D,5,P,main,gefs,TS,2,1,2,,0.1,0,0,0
+Africa,D,5,P,main,ifs-hres,TS,2,1,2,,0.1,0,0,0
+Africa,D,5,P,main,aifs-single,TS,2,1,2,,0.1,0,0,0
+Africa,D,5,T,main,climatology,MAE_C,371,32,14,1.89433446,,,,
+Africa,D,5,T,main,gfs,MAE_C,371,32,14,1.34255338,,,,
+Africa,D,5,T,main,aigfs,MAE_C,371,32,14,1.28894014,,,,
+Africa,D,5,T,main,gefs,MAE_C,371,32,14,1.33359542,,,,
+Africa,D,5,T,main,ifs-hres,MAE_C,371,32,14,1.31446488,,,,
+Africa,D,5,T,main,aifs-single,MAE_C,371,32,14,1.11183633,,,,
+Africa,D,5,T,main,cfsv2,MAE_C,371,32,14,1.69739576,,,,
+Africa,D,5,V,main,climatology,MAE_m_s,116,12,14,1.27542505,,,,
+Africa,D,5,V,main,gfs,MAE_m_s,116,12,14,1.07604941,,,,
+Africa,D,5,V,main,aigfs,MAE_m_s,116,12,14,0.911798456,,,,
+Africa,D,5,V,main,gefs,MAE_m_s,116,12,14,0.941200112,,,,
+Africa,D,5,V,main,ifs-hres,MAE_m_s,116,12,14,0.916049453,,,,
+Africa,D,5,V,main,aifs-single,MAE_m_s,116,12,14,0.938620111,,,,
+Africa,D,5,V,main,cfsv2,MAE_m_s,116,12,14,1.32336624,,,,
+Africa,D,6,P,main,climatology,TS,6,4,4,0.25,0.1,1,0,3
+Africa,D,6,P,main,gfs,TS,6,4,4,1,0.1,1,0,0
+Africa,D,6,P,main,aigfs,TS,6,4,4,1,0.1,1,0,0
+Africa,D,6,P,main,gefs,TS,6,4,4,1,0.1,1,0,0
+Africa,D,6,P,main,ifs-hres,TS,6,4,4,1,0.1,1,0,0
+Africa,D,6,P,main,aifs-single,TS,6,4,4,1,0.1,1,0,0
+Africa,D,6,T,main,climatology,MAE_C,338,31,14,1.8586751,,,,
+Africa,D,6,T,main,gfs,MAE_C,338,31,14,1.47006295,,,,
+Africa,D,6,T,main,aigfs,MAE_C,338,31,14,1.31276808,,,,
+Africa,D,6,T,main,gefs,MAE_C,338,31,14,1.33647548,,,,
+Africa,D,6,T,main,ifs-hres,MAE_C,338,31,14,1.39438061,,,,
+Africa,D,6,T,main,aifs-single,MAE_C,338,31,14,1.10133593,,,,
+Africa,D,6,T,main,cfsv2,MAE_C,338,31,14,1.70049796,,,,
+Africa,D,6,V,main,climatology,MAE_m_s,108,12,14,1.18344893,,,,
+Africa,D,6,V,main,gfs,MAE_m_s,108,12,14,1.07313269,,,,
+Africa,D,6,V,main,aigfs,MAE_m_s,108,12,14,0.894489642,,,,
+Africa,D,6,V,main,gefs,MAE_m_s,108,12,14,0.897354599,,,,
+Africa,D,6,V,main,ifs-hres,MAE_m_s,108,12,14,0.894404728,,,,
+Africa,D,6,V,main,aifs-single,MAE_m_s,108,12,14,0.838810066,,,,
+Africa,D,6,V,main,cfsv2,MAE_m_s,108,12,14,1.32592529,,,,
+Africa,D,7,P,main,climatology,TS,4,3,3,0,0.1,0,0,2
+Africa,D,7,P,main,gfs,TS,4,3,3,,0.1,0,0,0
+Africa,D,7,P,main,aigfs,TS,4,3,3,,0.1,0,0,0
+Africa,D,7,P,main,gefs,TS,4,3,3,,0.1,0,0,0
+Africa,D,7,P,main,aifs-single,TS,4,3,3,,0.1,0,0,0
+Africa,D,7,T,main,climatology,MAE_C,227,30,10,1.80881766,,,,
+Africa,D,7,T,main,gfs,MAE_C,227,30,10,1.66924759,,,,
+Africa,D,7,T,main,aigfs,MAE_C,227,30,10,1.408733,,,,
+Africa,D,7,T,main,gefs,MAE_C,227,30,10,1.42721271,,,,
+Africa,D,7,T,main,ifs-hres,MAE_C,227,30,10,1.55394613,,,,
+Africa,D,7,T,main,aifs-single,MAE_C,227,30,10,1.21696261,,,,
+Africa,D,7,T,main,cfsv2,MAE_C,227,30,10,1.86313076,,,,
+Africa,D,7,V,main,climatology,MAE_m_s,74,11,10,1.57477368,,,,
+Africa,D,7,V,main,gfs,MAE_m_s,74,11,10,1.19161081,,,,
+Africa,D,7,V,main,aigfs,MAE_m_s,74,11,10,1.12012926,,,,
+Africa,D,7,V,main,gefs,MAE_m_s,74,11,10,1.10286537,,,,
+Africa,D,7,V,main,ifs-hres,MAE_m_s,74,11,10,0.966562443,,,,
+Africa,D,7,V,main,aifs-single,MAE_m_s,74,11,10,1.00492815,,,,
+Africa,D,7,V,main,cfsv2,MAE_m_s,74,11,10,1.4085219,,,,
+Africa,D,8,P,main,climatology,TS,2,1,2,0,0.1,0,0,2
+Africa,D,8,P,main,gfs,TS,2,1,2,,0.1,0,0,0
+Africa,D,8,P,main,aigfs,TS,2,1,2,,0.1,0,0,0
+Africa,D,8,P,main,gefs,TS,2,1,2,,0.1,0,0,0
+Africa,D,8,P,main,aifs-single,TS,2,1,2,,0.1,0,0,0
+Africa,D,8,T,main,climatology,MAE_C,237,30,9,1.77064524,,,,
+Africa,D,8,T,main,gfs,MAE_C,237,30,9,1.67823479,,,,
+Africa,D,8,T,main,aigfs,MAE_C,237,30,9,1.35069804,,,,
+Africa,D,8,T,main,gefs,MAE_C,237,30,9,1.41320375,,,,
+Africa,D,8,T,main,ifs-hres,MAE_C,237,30,9,1.58907128,,,,
+Africa,D,8,T,main,aifs-single,MAE_C,237,30,9,1.21944389,,,,
+Africa,D,8,T,main,cfsv2,MAE_C,237,30,9,1.88527335,,,,
+Africa,D,8,V,main,climatology,MAE_m_s,74,12,9,1.28824972,,,,
+Africa,D,8,V,main,gfs,MAE_m_s,74,12,9,1.30278635,,,,
+Africa,D,8,V,main,aigfs,MAE_m_s,74,12,9,1.07824868,,,,
+Africa,D,8,V,main,gefs,MAE_m_s,74,12,9,1.15921833,,,,
+Africa,D,8,V,main,ifs-hres,MAE_m_s,74,12,9,1.11428951,,,,
+Africa,D,8,V,main,aifs-single,MAE_m_s,74,12,9,0.973503472,,,,
+Africa,D,8,V,main,cfsv2,MAE_m_s,74,12,9,1.30480779,,,,
+Africa,D,9,P,main,climatology,TS,2,1,2,0,0.1,0,0,2
+Africa,D,9,P,main,gfs,TS,2,1,2,,0.1,0,0,0
+Africa,D,9,P,main,aigfs,TS,2,1,2,,0.1,0,0,0
+Africa,D,9,P,main,gefs,TS,2,1,2,0,0.1,0,0,2
+Africa,D,9,P,main,aifs-single,TS,2,1,2,,0.1,0,0,0
+Africa,D,9,T,main,climatology,MAE_C,266,32,11,1.96139285,,,,
+Africa,D,9,T,main,gfs,MAE_C,266,32,11,1.88622497,,,,
+Africa,D,9,T,main,aigfs,MAE_C,266,32,11,1.65752566,,,,
+Africa,D,9,T,main,gefs,MAE_C,266,32,11,1.57717892,,,,
+Africa,D,9,T,main,ifs-hres,MAE_C,266,32,11,1.75712354,,,,
+Africa,D,9,T,main,aifs-single,MAE_C,266,32,11,1.45601147,,,,
+Africa,D,9,T,main,cfsv2,MAE_C,266,32,11,1.97755004,,,,
+Africa,D,9,V,main,climatology,MAE_m_s,90,12,11,1.20824409,,,,
+Africa,D,9,V,main,gfs,MAE_m_s,90,12,11,1.34590369,,,,
+Africa,D,9,V,main,aigfs,MAE_m_s,90,12,11,1.20701205,,,,
+Africa,D,9,V,main,gefs,MAE_m_s,90,12,11,1.21198727,,,,
+Africa,D,9,V,main,ifs-hres,MAE_m_s,90,12,11,1.15467683,,,,
+Africa,D,9,V,main,aifs-single,MAE_m_s,90,12,11,0.998944472,,,,
+Africa,D,9,V,main,cfsv2,MAE_m_s,90,12,11,1.50842749,,,,
+Africa,D,10,P,main,climatology,TS,2,1,2,0,0.1,0,0,2
+Africa,D,10,P,main,gfs,TS,2,1,2,,0.1,0,0,0
+Africa,D,10,P,main,aigfs,TS,2,1,2,,0.1,0,0,0
+Africa,D,10,P,main,gefs,TS,2,1,2,0,0.1,0,0,2
+Africa,D,10,P,main,aifs-single,TS,2,1,2,,0.1,0,0,0
+Africa,D,10,T,main,climatology,MAE_C,258,30,10,1.93125674,,,,
+Africa,D,10,T,main,gfs,MAE_C,258,30,10,1.96030431,,,,
+Africa,D,10,T,main,aigfs,MAE_C,258,30,10,1.65803343,,,,
+Africa,D,10,T,main,gefs,MAE_C,258,30,10,1.6075171,,,,
+Africa,D,10,T,main,ifs-hres,MAE_C,258,30,10,1.76469871,,,,
+Africa,D,10,T,main,aifs-single,MAE_C,258,30,10,1.49120944,,,,
+Africa,D,10,T,main,cfsv2,MAE_C,258,30,10,2.10936365,,,,
+Africa,D,10,V,main,climatology,MAE_m_s,82,11,10,1.4856938,,,,
+Africa,D,10,V,main,gfs,MAE_m_s,82,11,10,1.28898956,,,,
+Africa,D,10,V,main,aigfs,MAE_m_s,82,11,10,1.34664387,,,,
+Africa,D,10,V,main,gefs,MAE_m_s,82,11,10,1.25032973,,,,
+Africa,D,10,V,main,ifs-hres,MAE_m_s,82,11,10,1.22896293,,,,
+Africa,D,10,V,main,aifs-single,MAE_m_s,82,11,10,1.21940563,,,,
+Africa,D,10,V,main,cfsv2,MAE_m_s,82,11,10,1.54329275,,,,
+Africa,D,11,P,main,climatology,TS,2,2,2,0,0.1,0,0,2
+Africa,D,11,P,main,gfs,TS,2,2,2,,0.1,0,0,0
+Africa,D,11,P,main,aigfs,TS,2,2,2,,0.1,0,0,0
+Africa,D,11,P,main,gefs,TS,2,2,2,,0.1,0,0,0
+Africa,D,11,P,main,aifs-single,TS,2,2,2,,0.1,0,0,0
+Africa,D,11,T,main,climatology,MAE_C,266,31,10,1.8136387,,,,
+Africa,D,11,T,main,gfs,MAE_C,266,31,10,1.78435992,,,,
+Africa,D,11,T,main,aigfs,MAE_C,266,31,10,1.68155131,,,,
+Africa,D,11,T,main,gefs,MAE_C,266,31,10,1.61444728,,,,
+Africa,D,11,T,main,ifs-hres,MAE_C,266,31,10,1.65188235,,,,
+Africa,D,11,T,main,aifs-single,MAE_C,266,31,10,1.5083511,,,,
+Africa,D,11,T,main,cfsv2,MAE_C,266,31,10,2.12244157,,,,
+Africa,D,11,V,main,climatology,MAE_m_s,85,12,10,1.22582012,,,,
+Africa,D,11,V,main,gfs,MAE_m_s,85,12,10,1.30591574,,,,
+Africa,D,11,V,main,aigfs,MAE_m_s,85,12,10,1.30235455,,,,
+Africa,D,11,V,main,gefs,MAE_m_s,85,12,10,1.29819158,,,,
+Africa,D,11,V,main,ifs-hres,MAE_m_s,85,12,10,1.11636628,,,,
+Africa,D,11,V,main,aifs-single,MAE_m_s,85,12,10,1.0730393,,,,
+Africa,D,11,V,main,cfsv2,MAE_m_s,85,12,10,1.58922599,,,,
+Africa,D,12,P,main,climatology,TS,2,2,2,0.5,0.1,1,0,1
+Africa,D,12,P,main,gfs,TS,2,2,2,0,0.1,0,1,1
+Africa,D,12,P,main,aigfs,TS,2,2,2,0,0.1,0,1,0
+Africa,D,12,P,main,gefs,TS,2,2,2,0.5,0.1,1,0,1
+Africa,D,12,P,main,aifs-single,TS,2,2,2,0,0.1,0,1,0
+Africa,D,12,T,main,climatology,MAE_C,259,30,11,1.87847713,,,,
+Africa,D,12,T,main,gfs,MAE_C,259,30,11,2.09252181,,,,
+Africa,D,12,T,main,aigfs,MAE_C,259,30,11,1.85010078,,,,
+Africa,D,12,T,main,gefs,MAE_C,259,30,11,1.71749609,,,,
+Africa,D,12,T,main,ifs-hres,MAE_C,259,30,11,1.82796908,,,,
+Africa,D,12,T,main,aifs-single,MAE_C,259,30,11,1.62749411,,,,
+Africa,D,12,T,main,cfsv2,MAE_C,259,30,11,2.12647656,,,,
+Africa,D,12,V,main,climatology,MAE_m_s,86,12,11,1.30144054,,,,
+Africa,D,12,V,main,gfs,MAE_m_s,86,12,11,1.24205106,,,,
+Africa,D,12,V,main,aigfs,MAE_m_s,86,12,11,1.21377615,,,,
+Africa,D,12,V,main,gefs,MAE_m_s,86,12,11,1.17910745,,,,
+Africa,D,12,V,main,ifs-hres,MAE_m_s,86,12,11,1.12688227,,,,
+Africa,D,12,V,main,aifs-single,MAE_m_s,86,12,11,1.21274553,,,,
+Africa,D,12,V,main,cfsv2,MAE_m_s,86,12,11,1.69204365,,,,
+Africa,D,13,P,main,climatology,TS,2,2,2,0,0.1,0,0,2
+Africa,D,13,P,main,gfs,TS,2,2,2,0,0.1,0,0,1
+Africa,D,13,P,main,aigfs,TS,2,2,2,,0.1,0,0,0
+Africa,D,13,P,main,gefs,TS,2,2,2,0,0.1,0,0,2
+Africa,D,13,P,main,aifs-single,TS,2,2,2,0,0.1,0,0,1
+Africa,D,13,T,main,climatology,MAE_C,250,30,10,1.89308399,,,,
+Africa,D,13,T,main,gfs,MAE_C,250,30,10,2.07498,,,,
+Africa,D,13,T,main,aigfs,MAE_C,250,30,10,1.85333194,,,,
+Africa,D,13,T,main,gefs,MAE_C,250,30,10,1.69641898,,,,
+Africa,D,13,T,main,ifs-hres,MAE_C,250,30,10,1.79280699,,,,
+Africa,D,13,T,main,aifs-single,MAE_C,250,30,10,1.58314866,,,,
+Africa,D,13,T,main,cfsv2,MAE_C,250,30,10,2.14201182,,,,
+Africa,D,13,V,main,climatology,MAE_m_s,75,11,10,1.5497007,,,,
+Africa,D,13,V,main,gfs,MAE_m_s,75,11,10,1.41794073,,,,
+Africa,D,13,V,main,aigfs,MAE_m_s,75,11,10,1.32304378,,,,
+Africa,D,13,V,main,gefs,MAE_m_s,75,11,10,1.39621654,,,,
+Africa,D,13,V,main,ifs-hres,MAE_m_s,75,11,10,1.42291527,,,,
+Africa,D,13,V,main,aifs-single,MAE_m_s,75,11,10,1.33862973,,,,
+Africa,D,13,V,main,cfsv2,MAE_m_s,75,11,10,1.78651557,,,,
+Africa,D,14,P,main,climatology,TS,2,2,2,0,0.1,0,0,2
+Africa,D,14,P,main,gfs,TS,2,2,2,0,0.1,0,0,2
+Africa,D,14,P,main,aigfs,TS,2,2,2,0,0.1,0,0,1
+Africa,D,14,P,main,gefs,TS,2,2,2,0,0.1,0,0,2
+Africa,D,14,P,main,aifs-single,TS,2,2,2,0,0.1,0,0,1
+Africa,D,14,T,main,climatology,MAE_C,253,30,10,1.79655952,,,,
+Africa,D,14,T,main,gfs,MAE_C,253,30,10,1.96645888,,,,
+Africa,D,14,T,main,aigfs,MAE_C,253,30,10,1.94936159,,,,
+Africa,D,14,T,main,gefs,MAE_C,253,30,10,1.68025653,,,,
+Africa,D,14,T,main,ifs-hres,MAE_C,253,30,10,1.93123194,,,,
+Africa,D,14,T,main,aifs-single,MAE_C,253,30,10,1.72050087,,,,
+Africa,D,14,T,main,cfsv2,MAE_C,253,30,10,2.26645979,,,,
+Africa,D,14,V,main,climatology,MAE_m_s,80,12,10,1.28668446,,,,
+Africa,D,14,V,main,gfs,MAE_m_s,80,12,10,1.42077566,,,,
+Africa,D,14,V,main,aigfs,MAE_m_s,80,12,10,1.72657991,,,,
+Africa,D,14,V,main,gefs,MAE_m_s,80,12,10,1.22058559,,,,
+Africa,D,14,V,main,ifs-hres,MAE_m_s,80,12,10,1.34939385,,,,
+Africa,D,14,V,main,aifs-single,MAE_m_s,80,12,10,1.3581043,,,,
+Africa,D,14,V,main,cfsv2,MAE_m_s,80,12,10,1.55968051,,,,
+Africa,D,15,P,main,climatology,TS,1,1,1,1,0.1,1,0,0
+Africa,D,15,P,main,gfs,TS,1,1,1,0,0.1,0,1,0
+Africa,D,15,P,main,aigfs,TS,1,1,1,0,0.1,0,1,0
+Africa,D,15,P,main,gefs,TS,1,1,1,1,0.1,1,0,0
+Africa,D,15,P,main,aifs-single,TS,1,1,1,0,0.1,0,1,0
+Africa,D,15,T,main,climatology,MAE_C,259,31,11,1.9387498,,,,
+Africa,D,15,T,main,gfs,MAE_C,259,31,11,2.2353667,,,,
+Africa,D,15,T,main,aigfs,MAE_C,259,31,11,2.07371641,,,,
+Africa,D,15,T,main,gefs,MAE_C,259,31,11,1.76570815,,,,
+Africa,D,15,T,main,ifs-hres,MAE_C,259,31,11,2.10388322,,,,
+Africa,D,15,T,main,aifs-single,MAE_C,259,31,11,1.84332463,,,,
+Africa,D,15,T,main,cfsv2,MAE_C,259,31,11,2.30848335,,,,
+Africa,D,15,V,main,climatology,MAE_m_s,89,12,11,1.25352151,,,,
+Africa,D,15,V,main,gfs,MAE_m_s,89,12,11,1.34556394,,,,
+Africa,D,15,V,main,aigfs,MAE_m_s,89,12,11,1.6857835,,,,
+Africa,D,15,V,main,gefs,MAE_m_s,89,12,11,1.18851001,,,,
+Africa,D,15,V,main,ifs-hres,MAE_m_s,89,12,11,1.31985628,,,,
+Africa,D,15,V,main,aifs-single,MAE_m_s,89,12,11,1.23037668,,,,
+Africa,D,15,V,main,cfsv2,MAE_m_s,89,12,11,1.73735274,,,,
+Africa,W,1,P,main,climatology,TS,3,1,3,1,0.1,3,0,0
+Africa,W,1,P,main,gfs,TS,3,1,3,0,0.1,0,3,0
+Africa,W,1,P,main,aigfs,TS,3,1,3,0,0.1,0,3,0
+Africa,W,1,P,main,gefs,TS,3,1,3,0,0.1,0,3,0
+Africa,W,1,P,main,aifs-single,TS,3,1,3,0,0.1,0,3,0
+Africa,W,1,T,main,climatology,MAE_C,209,27,9,1.41652009,,,,
+Africa,W,1,T,main,gfs,MAE_C,209,27,9,1.13159559,,,,
+Africa,W,1,T,main,aigfs,MAE_C,209,27,9,1.00309549,,,,
+Africa,W,1,T,main,gefs,MAE_C,209,27,9,1.0161741,,,,
+Africa,W,1,T,main,ifs-hres,MAE_C,209,27,9,1.00013217,,,,
+Africa,W,1,T,main,aifs-single,MAE_C,209,27,9,0.740851777,,,,
+Africa,W,1,T,main,cfsv2,MAE_C,209,27,9,1.15938707,,,,
+Africa,W,1,V,main,climatology,MAE_m_s,52,6,9,1.35795261,,,,
+Africa,W,1,V,main,gfs,MAE_m_s,52,6,9,0.753943298,,,,
+Africa,W,1,V,main,aigfs,MAE_m_s,52,6,9,0.726397237,,,,
+Africa,W,1,V,main,gefs,MAE_m_s,52,6,9,0.66900099,,,,
+Africa,W,1,V,main,ifs-hres,MAE_m_s,52,6,9,0.676611838,,,,
+Africa,W,1,V,main,aifs-single,MAE_m_s,52,6,9,0.670099725,,,,
+Africa,W,1,V,main,cfsv2,MAE_m_s,52,6,9,1.18298516,,,,
+Africa,W,2,P,main,climatology,TS,1,1,1,0,0.1,0,0,1
+Africa,W,2,P,main,gfs,TS,1,1,1,0,0.1,0,0,1
+Africa,W,2,P,main,aigfs,TS,1,1,1,0,0.1,0,0,1
+Africa,W,2,P,main,gefs,TS,1,1,1,0,0.1,0,0,1
+Africa,W,2,P,main,aifs-single,TS,1,1,1,,0.1,0,0,0
+Africa,W,2,T,main,climatology,MAE_C,232,27,10,1.43625847,,,,
+Africa,W,2,T,main,gfs,MAE_C,232,27,10,1.39535241,,,,
+Africa,W,2,T,main,aigfs,MAE_C,232,27,10,1.26287699,,,,
+Africa,W,2,T,main,gefs,MAE_C,232,27,10,1.13093691,,,,
+Africa,W,2,T,main,ifs-hres,MAE_C,232,27,10,1.27520875,,,,
+Africa,W,2,T,main,aifs-single,MAE_C,232,27,10,1.0404513,,,,
+Africa,W,2,T,main,cfsv2,MAE_C,232,27,10,1.54803735,,,,
+Africa,W,2,V,main,climatology,MAE_m_s,61,7,10,1.3064146,,,,
+Africa,W,2,V,main,gfs,MAE_m_s,61,7,10,0.920326266,,,,
+Africa,W,2,V,main,aigfs,MAE_m_s,61,7,10,0.947793573,,,,
+Africa,W,2,V,main,gefs,MAE_m_s,61,7,10,1.01426564,,,,
+Africa,W,2,V,main,ifs-hres,MAE_m_s,61,7,10,0.803593239,,,,
+Africa,W,2,V,main,aifs-single,MAE_m_s,61,7,10,0.785399618,,,,
+Africa,W,2,V,main,cfsv2,MAE_m_s,61,7,10,1.52661739,,,,
+Africa,W,3,T,main,climatology,MAE_C,173,28,8,1.41641493,,,,
+Africa,W,3,T,main,gefs,MAE_C,173,28,8,1.34368342,,,,
+Africa,W,3,T,main,cfsv2,MAE_C,173,28,8,1.71839553,,,,
+Africa,W,3,V,main,climatology,MAE_m_s,48,8,8,1.27564066,,,,
+Africa,W,3,V,main,gefs,MAE_m_s,48,8,8,0.952853309,,,,
+Africa,W,3,V,main,cfsv2,MAE_m_s,48,8,8,1.50489977,,,,
+Africa,W,4,T,main,climatology,MAE_C,196,27,8,1.41058839,,,,
+Africa,W,4,T,main,gefs,MAE_C,196,27,8,1.39952855,,,,
+Africa,W,4,T,main,cfsv2,MAE_C,196,27,8,1.97011512,,,,
+Africa,W,4,V,main,climatology,MAE_m_s,49,7,8,1.33953653,,,,
+Africa,W,4,V,main,gefs,MAE_m_s,49,7,8,0.891748585,,,,
+Africa,W,4,V,main,cfsv2,MAE_m_s,49,7,8,1.4336086,,,,
+Africa,W,5,T,main,climatology,MAE_C,214,27,9,1.42937039,,,,
+Africa,W,5,T,main,gefs,MAE_C,214,27,9,1.46118507,,,,
+Africa,W,5,T,main,cfsv2,MAE_C,214,27,9,2.35111516,,,,
+Africa,W,5,V,main,climatology,MAE_m_s,55,7,9,1.29811823,,,,
+Africa,W,5,V,main,gefs,MAE_m_s,55,7,9,0.979584135,,,,
+Africa,W,5,V,main,cfsv2,MAE_m_s,55,7,9,1.8970559,,,,
+Africa,W,6,T,main,climatology,MAE_C,173,28,8,1.41641493,,,,
+Africa,W,6,T,main,cfsv2,MAE_C,173,28,8,2.16123266,,,,
+Africa,W,6,V,main,climatology,MAE_m_s,48,8,8,1.27564066,,,,
+Africa,W,6,V,main,cfsv2,MAE_m_s,48,8,8,1.29632584,,,,
+Antarctica,D,1,P,main,climatology,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,1,P,main,gfs,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,1,P,main,aigfs,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,1,P,main,gefs,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,1,P,main,ifs-hres,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,1,P,main,aifs-single,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,1,T,main,climatology,MAE_C,241,22,13,4.2816467,,,,
+Antarctica,D,1,T,main,gfs,MAE_C,241,22,13,2.96198404,,,,
+Antarctica,D,1,T,main,aigfs,MAE_C,241,22,13,2.93681528,,,,
+Antarctica,D,1,T,main,gefs,MAE_C,241,22,13,3.12456431,,,,
+Antarctica,D,1,T,main,ifs-hres,MAE_C,241,22,13,2.44406166,,,,
+Antarctica,D,1,T,main,aifs-single,MAE_C,241,22,13,2.61656711,,,,
+Antarctica,D,1,T,main,cfsv2,MAE_C,241,22,13,3.86112327,,,,
+Antarctica,D,1,V,main,climatology,MAE_m_s,52,8,12,2.19206062,,,,
+Antarctica,D,1,V,main,gfs,MAE_m_s,52,8,12,1.87585827,,,,
+Antarctica,D,1,V,main,aigfs,MAE_m_s,52,8,12,1.9088398,,,,
+Antarctica,D,1,V,main,gefs,MAE_m_s,52,8,12,2.06762414,,,,
+Antarctica,D,1,V,main,ifs-hres,MAE_m_s,52,8,12,1.8624771,,,,
+Antarctica,D,1,V,main,aifs-single,MAE_m_s,52,8,12,1.96545783,,,,
+Antarctica,D,1,V,main,cfsv2,MAE_m_s,52,8,12,2.36230172,,,,
+Antarctica,D,2,P,main,climatology,TS,3,2,3,0.333333333,0.1,1,0,2
+Antarctica,D,2,P,main,gfs,TS,3,2,3,0.333333333,0.1,1,0,2
+Antarctica,D,2,P,main,aigfs,TS,3,2,3,0.333333333,0.1,1,0,2
+Antarctica,D,2,P,main,gefs,TS,3,2,3,0.5,0.1,1,0,1
+Antarctica,D,2,P,main,ifs-hres,TS,3,2,3,0.333333333,0.1,1,0,2
+Antarctica,D,2,P,main,aifs-single,TS,3,2,3,0.333333333,0.1,1,0,2
+Antarctica,D,2,T,main,climatology,MAE_C,242,23,13,4.27882393,,,,
+Antarctica,D,2,T,main,gfs,MAE_C,242,23,13,3.07423416,,,,
+Antarctica,D,2,T,main,aigfs,MAE_C,242,23,13,2.99063076,,,,
+Antarctica,D,2,T,main,gefs,MAE_C,242,23,13,3.192198,,,,
+Antarctica,D,2,T,main,ifs-hres,MAE_C,242,23,13,2.5361451,,,,
+Antarctica,D,2,T,main,aifs-single,MAE_C,242,23,13,2.6697039,,,,
+Antarctica,D,2,T,main,cfsv2,MAE_C,242,23,13,3.71038631,,,,
+Antarctica,D,2,V,main,climatology,MAE_m_s,63,8,13,3.26939923,,,,
+Antarctica,D,2,V,main,gfs,MAE_m_s,63,8,13,2.02966602,,,,
+Antarctica,D,2,V,main,aigfs,MAE_m_s,63,8,13,2.03006591,,,,
+Antarctica,D,2,V,main,gefs,MAE_m_s,63,8,13,2.08130614,,,,
+Antarctica,D,2,V,main,ifs-hres,MAE_m_s,63,8,13,1.85435574,,,,
+Antarctica,D,2,V,main,aifs-single,MAE_m_s,63,8,13,2.12271586,,,,
+Antarctica,D,2,V,main,cfsv2,MAE_m_s,63,8,13,2.90819959,,,,
+Antarctica,D,3,P,main,climatology,TS,3,2,3,0.666666667,0.1,2,0,1
+Antarctica,D,3,P,main,gfs,TS,3,2,3,0.666666667,0.1,2,0,1
+Antarctica,D,3,P,main,aigfs,TS,3,2,3,0.666666667,0.1,2,0,1
+Antarctica,D,3,P,main,gefs,TS,3,2,3,0.666666667,0.1,2,0,1
+Antarctica,D,3,P,main,ifs-hres,TS,3,2,3,0.666666667,0.1,2,0,1
+Antarctica,D,3,P,main,aifs-single,TS,3,2,3,1,0.1,2,0,0
+Antarctica,D,3,T,main,climatology,MAE_C,251,23,13,4.37263589,,,,
+Antarctica,D,3,T,main,gfs,MAE_C,251,23,13,2.8690249,,,,
+Antarctica,D,3,T,main,aigfs,MAE_C,251,23,13,2.88131452,,,,
+Antarctica,D,3,T,main,gefs,MAE_C,251,23,13,3.06389305,,,,
+Antarctica,D,3,T,main,ifs-hres,MAE_C,251,23,13,2.57181884,,,,
+Antarctica,D,3,T,main,aifs-single,MAE_C,251,23,13,2.75049891,,,,
+Antarctica,D,3,T,main,cfsv2,MAE_C,251,23,13,3.71168172,,,,
+Antarctica,D,3,V,main,climatology,MAE_m_s,63,7,13,3.05096209,,,,
+Antarctica,D,3,V,main,gfs,MAE_m_s,63,7,13,2.10778563,,,,
+Antarctica,D,3,V,main,aigfs,MAE_m_s,63,7,13,2.11744423,,,,
+Antarctica,D,3,V,main,gefs,MAE_m_s,63,7,13,2.23338911,,,,
+Antarctica,D,3,V,main,ifs-hres,MAE_m_s,63,7,13,2.20167511,,,,
+Antarctica,D,3,V,main,aifs-single,MAE_m_s,63,7,13,2.33092724,,,,
+Antarctica,D,3,V,main,cfsv2,MAE_m_s,63,7,13,3.2555709,,,,
+Antarctica,D,4,P,main,climatology,TS,4,2,4,0.5,0.1,2,0,2
+Antarctica,D,4,P,main,gfs,TS,4,2,4,0.5,0.1,1,1,0
+Antarctica,D,4,P,main,aigfs,TS,4,2,4,0.333333333,0.1,1,1,1
+Antarctica,D,4,P,main,gefs,TS,4,2,4,0.666666667,0.1,2,0,1
+Antarctica,D,4,P,main,ifs-hres,TS,4,2,4,0.333333333,0.1,1,1,1
+Antarctica,D,4,P,main,aifs-single,TS,4,2,4,0.666666667,0.1,2,0,1
+Antarctica,D,4,T,main,climatology,MAE_C,266,23,14,4.2472677,,,,
+Antarctica,D,4,T,main,gfs,MAE_C,266,23,14,3.01292925,,,,
+Antarctica,D,4,T,main,aigfs,MAE_C,266,23,14,2.96795916,,,,
+Antarctica,D,4,T,main,gefs,MAE_C,266,23,14,3.18381553,,,,
+Antarctica,D,4,T,main,ifs-hres,MAE_C,266,23,14,2.5737213,,,,
+Antarctica,D,4,T,main,aifs-single,MAE_C,266,23,14,2.77238501,,,,
+Antarctica,D,4,T,main,cfsv2,MAE_C,266,23,14,3.77562527,,,,
+Antarctica,D,4,V,main,climatology,MAE_m_s,62,8,13,2.54374568,,,,
+Antarctica,D,4,V,main,gfs,MAE_m_s,62,8,13,2.44614257,,,,
+Antarctica,D,4,V,main,aigfs,MAE_m_s,62,8,13,2.35459307,,,,
+Antarctica,D,4,V,main,gefs,MAE_m_s,62,8,13,2.22321924,,,,
+Antarctica,D,4,V,main,ifs-hres,MAE_m_s,62,8,13,2.15793263,,,,
+Antarctica,D,4,V,main,aifs-single,MAE_m_s,62,8,13,2.18189804,,,,
+Antarctica,D,4,V,main,cfsv2,MAE_m_s,62,8,13,3.07056382,,,,
+Antarctica,D,5,P,main,climatology,TS,3,2,3,0.333333333,0.1,1,0,2
+Antarctica,D,5,P,main,gfs,TS,3,2,3,0.5,0.1,1,0,1
+Antarctica,D,5,P,main,aigfs,TS,3,2,3,0.5,0.1,1,0,1
+Antarctica,D,5,P,main,gefs,TS,3,2,3,0.5,0.1,1,0,1
+Antarctica,D,5,P,main,ifs-hres,TS,3,2,3,0.5,0.1,1,0,1
+Antarctica,D,5,P,main,aifs-single,TS,3,2,3,0.5,0.1,1,0,1
+Antarctica,D,5,T,main,climatology,MAE_C,262,23,14,4.21691883,,,,
+Antarctica,D,5,T,main,gfs,MAE_C,262,23,14,3.09675586,,,,
+Antarctica,D,5,T,main,aigfs,MAE_C,262,23,14,3.08239456,,,,
+Antarctica,D,5,T,main,gefs,MAE_C,262,23,14,3.27775528,,,,
+Antarctica,D,5,T,main,ifs-hres,MAE_C,262,23,14,2.70017431,,,,
+Antarctica,D,5,T,main,aifs-single,MAE_C,262,23,14,2.80162939,,,,
+Antarctica,D,5,T,main,cfsv2,MAE_C,262,23,14,3.8361799,,,,
+Antarctica,D,5,V,main,climatology,MAE_m_s,70,8,14,3.12525235,,,,
+Antarctica,D,5,V,main,gfs,MAE_m_s,70,8,14,2.55126007,,,,
+Antarctica,D,5,V,main,aigfs,MAE_m_s,70,8,14,2.4512911,,,,
+Antarctica,D,5,V,main,gefs,MAE_m_s,70,8,14,2.28158137,,,,
+Antarctica,D,5,V,main,ifs-hres,MAE_m_s,70,8,14,2.35360301,,,,
+Antarctica,D,5,V,main,aifs-single,MAE_m_s,70,8,14,2.42991541,,,,
+Antarctica,D,5,V,main,cfsv2,MAE_m_s,70,8,14,3.28707671,,,,
+Antarctica,D,6,P,main,climatology,TS,2,1,2,0,0.1,0,0,2
+Antarctica,D,6,P,main,gfs,TS,2,1,2,0,0.1,0,0,1
+Antarctica,D,6,P,main,aigfs,TS,2,1,2,0,0.1,0,0,2
+Antarctica,D,6,P,main,gefs,TS,2,1,2,0,0.1,0,0,2
+Antarctica,D,6,P,main,ifs-hres,TS,2,1,2,0,0.1,0,0,1
+Antarctica,D,6,P,main,aifs-single,TS,2,1,2,,0.1,0,0,0
+Antarctica,D,6,T,main,climatology,MAE_C,255,23,13,4.2701553,,,,
+Antarctica,D,6,T,main,gfs,MAE_C,255,23,13,3.02847621,,,,
+Antarctica,D,6,T,main,aigfs,MAE_C,255,23,13,3.01206991,,,,
+Antarctica,D,6,T,main,gefs,MAE_C,255,23,13,3.16609824,,,,
+Antarctica,D,6,T,main,ifs-hres,MAE_C,255,23,13,2.62013874,,,,
+Antarctica,D,6,T,main,aifs-single,MAE_C,255,23,13,2.73807578,,,,
+Antarctica,D,6,T,main,cfsv2,MAE_C,255,23,13,3.9099574,,,,
+Antarctica,D,6,V,main,climatology,MAE_m_s,59,8,13,2.88853905,,,,
+Antarctica,D,6,V,main,gfs,MAE_m_s,59,8,13,2.55201463,,,,
+Antarctica,D,6,V,main,aigfs,MAE_m_s,59,8,13,2.77068474,,,,
+Antarctica,D,6,V,main,gefs,MAE_m_s,59,8,13,2.4394591,,,,
+Antarctica,D,6,V,main,ifs-hres,MAE_m_s,59,8,13,2.98959527,,,,
+Antarctica,D,6,V,main,aifs-single,MAE_m_s,59,8,13,3.09187603,,,,
+Antarctica,D,6,V,main,cfsv2,MAE_m_s,59,8,13,3.6055684,,,,
+Antarctica,D,7,P,main,climatology,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,7,P,main,gfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,7,P,main,aigfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,7,P,main,gefs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,7,P,main,ifs-hres,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,7,P,main,aifs-single,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,7,T,main,climatology,MAE_C,169,23,9,4.36372761,,,,
+Antarctica,D,7,T,main,gfs,MAE_C,169,23,9,3.03287311,,,,
+Antarctica,D,7,T,main,aigfs,MAE_C,169,23,9,3.16378755,,,,
+Antarctica,D,7,T,main,gefs,MAE_C,169,23,9,3.20309555,,,,
+Antarctica,D,7,T,main,ifs-hres,MAE_C,169,23,9,2.60949115,,,,
+Antarctica,D,7,T,main,aifs-single,MAE_C,169,23,9,2.90475318,,,,
+Antarctica,D,7,T,main,cfsv2,MAE_C,169,23,9,3.78714903,,,,
+Antarctica,D,7,V,main,climatology,MAE_m_s,35,8,8,2.75947886,,,,
+Antarctica,D,7,V,main,gfs,MAE_m_s,35,8,8,2.91654462,,,,
+Antarctica,D,7,V,main,aigfs,MAE_m_s,35,8,8,2.78446525,,,,
+Antarctica,D,7,V,main,gefs,MAE_m_s,35,8,8,2.66670079,,,,
+Antarctica,D,7,V,main,ifs-hres,MAE_m_s,35,8,8,2.17300884,,,,
+Antarctica,D,7,V,main,aifs-single,MAE_m_s,35,8,8,2.8567356,,,,
+Antarctica,D,7,V,main,cfsv2,MAE_m_s,35,8,8,2.8947244,,,,
+Antarctica,D,8,P,main,climatology,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,8,P,main,gfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,8,P,main,aigfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,8,P,main,gefs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,8,P,main,ifs-hres,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,8,P,main,aifs-single,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,8,T,main,climatology,MAE_C,169,23,9,4.31890241,,,,
+Antarctica,D,8,T,main,gfs,MAE_C,169,23,9,3.17737475,,,,
+Antarctica,D,8,T,main,aigfs,MAE_C,169,23,9,3.22717359,,,,
+Antarctica,D,8,T,main,gefs,MAE_C,169,23,9,3.21121076,,,,
+Antarctica,D,8,T,main,ifs-hres,MAE_C,169,23,9,2.69932634,,,,
+Antarctica,D,8,T,main,aifs-single,MAE_C,169,23,9,2.92573946,,,,
+Antarctica,D,8,T,main,cfsv2,MAE_C,169,23,9,3.78248046,,,,
+Antarctica,D,8,V,main,climatology,MAE_m_s,48,8,9,3.21820215,,,,
+Antarctica,D,8,V,main,gfs,MAE_m_s,48,8,9,2.29954883,,,,
+Antarctica,D,8,V,main,aigfs,MAE_m_s,48,8,9,2.64285986,,,,
+Antarctica,D,8,V,main,gefs,MAE_m_s,48,8,9,2.79797536,,,,
+Antarctica,D,8,V,main,ifs-hres,MAE_m_s,48,8,9,2.25737425,,,,
+Antarctica,D,8,V,main,aifs-single,MAE_m_s,48,8,9,2.68297467,,,,
+Antarctica,D,8,V,main,cfsv2,MAE_m_s,48,8,9,3.36911677,,,,
+Antarctica,D,9,P,main,climatology,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,9,P,main,gfs,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,9,P,main,aigfs,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,9,P,main,gefs,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,9,P,main,ifs-hres,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,9,P,main,aifs-single,TS,2,1,2,0.5,0.1,1,1,0
+Antarctica,D,9,T,main,climatology,MAE_C,199,23,10,4.27087087,,,,
+Antarctica,D,9,T,main,gfs,MAE_C,199,23,10,3.10646166,,,,
+Antarctica,D,9,T,main,aigfs,MAE_C,199,23,10,3.2596803,,,,
+Antarctica,D,9,T,main,gefs,MAE_C,199,23,10,3.20295193,,,,
+Antarctica,D,9,T,main,ifs-hres,MAE_C,199,23,10,2.78414808,,,,
+Antarctica,D,9,T,main,aifs-single,MAE_C,199,23,10,3.07650931,,,,
+Antarctica,D,9,T,main,cfsv2,MAE_C,199,23,10,3.91976567,,,,
+Antarctica,D,9,V,main,climatology,MAE_m_s,48,7,10,3.08920449,,,,
+Antarctica,D,9,V,main,gfs,MAE_m_s,48,7,10,3.19415767,,,,
+Antarctica,D,9,V,main,aigfs,MAE_m_s,48,7,10,2.85634328,,,,
+Antarctica,D,9,V,main,gefs,MAE_m_s,48,7,10,3.00681497,,,,
+Antarctica,D,9,V,main,ifs-hres,MAE_m_s,48,7,10,2.99995863,,,,
+Antarctica,D,9,V,main,aifs-single,MAE_m_s,48,7,10,3.37046881,,,,
+Antarctica,D,9,V,main,cfsv2,MAE_m_s,48,7,10,3.75743887,,,,
+Antarctica,D,10,P,main,climatology,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,10,P,main,gfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,10,P,main,aigfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,10,P,main,gefs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,10,P,main,ifs-hres,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,10,P,main,aifs-single,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,10,T,main,climatology,MAE_C,187,23,10,4.15479998,,,,
+Antarctica,D,10,T,main,gfs,MAE_C,187,23,10,3.00654764,,,,
+Antarctica,D,10,T,main,aigfs,MAE_C,187,23,10,3.14207681,,,,
+Antarctica,D,10,T,main,gefs,MAE_C,187,23,10,3.20715385,,,,
+Antarctica,D,10,T,main,ifs-hres,MAE_C,187,23,10,2.73531212,,,,
+Antarctica,D,10,T,main,aifs-single,MAE_C,187,23,10,3.01403966,,,,
+Antarctica,D,10,T,main,cfsv2,MAE_C,187,23,10,3.83653742,,,,
+Antarctica,D,10,V,main,climatology,MAE_m_s,43,8,9,2.76019624,,,,
+Antarctica,D,10,V,main,gfs,MAE_m_s,43,8,9,3.29612317,,,,
+Antarctica,D,10,V,main,aigfs,MAE_m_s,43,8,9,3.0024371,,,,
+Antarctica,D,10,V,main,gefs,MAE_m_s,43,8,9,2.95427691,,,,
+Antarctica,D,10,V,main,ifs-hres,MAE_m_s,43,8,9,2.9381764,,,,
+Antarctica,D,10,V,main,aifs-single,MAE_m_s,43,8,9,3.1114511,,,,
+Antarctica,D,10,V,main,cfsv2,MAE_m_s,43,8,9,3.66656199,,,,
+Antarctica,D,11,P,main,climatology,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,11,P,main,gfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,11,P,main,aigfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,11,P,main,gefs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,11,P,main,ifs-hres,TS,1,1,1,0,0.1,0,1,0
+Antarctica,D,11,P,main,aifs-single,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,11,T,main,climatology,MAE_C,188,23,10,4.15044275,,,,
+Antarctica,D,11,T,main,gfs,MAE_C,188,23,10,3.0177219,,,,
+Antarctica,D,11,T,main,aigfs,MAE_C,188,23,10,3.48121103,,,,
+Antarctica,D,11,T,main,gefs,MAE_C,188,23,10,3.12474577,,,,
+Antarctica,D,11,T,main,ifs-hres,MAE_C,188,23,10,2.82186165,,,,
+Antarctica,D,11,T,main,aifs-single,MAE_C,188,23,10,3.01346022,,,,
+Antarctica,D,11,T,main,cfsv2,MAE_C,188,23,10,3.63039915,,,,
+Antarctica,D,11,V,main,climatology,MAE_m_s,46,8,10,2.94313965,,,,
+Antarctica,D,11,V,main,gfs,MAE_m_s,46,8,10,3.12362646,,,,
+Antarctica,D,11,V,main,aigfs,MAE_m_s,46,8,10,2.9789436,,,,
+Antarctica,D,11,V,main,gefs,MAE_m_s,46,8,10,3.28769268,,,,
+Antarctica,D,11,V,main,ifs-hres,MAE_m_s,46,8,10,3.24076021,,,,
+Antarctica,D,11,V,main,aifs-single,MAE_m_s,46,8,10,2.75719764,,,,
+Antarctica,D,11,V,main,cfsv2,MAE_m_s,46,8,10,3.32031593,,,,
+Antarctica,D,12,P,main,climatology,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,12,P,main,gfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,12,P,main,aigfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,12,P,main,gefs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,12,P,main,ifs-hres,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,12,P,main,aifs-single,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,12,T,main,climatology,MAE_C,194,23,10,4.24912774,,,,
+Antarctica,D,12,T,main,gfs,MAE_C,194,23,10,2.92648408,,,,
+Antarctica,D,12,T,main,aigfs,MAE_C,194,23,10,3.37942332,,,,
+Antarctica,D,12,T,main,gefs,MAE_C,194,23,10,3.24512175,,,,
+Antarctica,D,12,T,main,ifs-hres,MAE_C,194,23,10,2.76672883,,,,
+Antarctica,D,12,T,main,aifs-single,MAE_C,194,23,10,3.16550962,,,,
+Antarctica,D,12,T,main,cfsv2,MAE_C,194,23,10,3.76353278,,,,
+Antarctica,D,12,V,main,climatology,MAE_m_s,44,7,10,2.80345905,,,,
+Antarctica,D,12,V,main,gfs,MAE_m_s,44,7,10,3.01239726,,,,
+Antarctica,D,12,V,main,aigfs,MAE_m_s,44,7,10,3.16315951,,,,
+Antarctica,D,12,V,main,gefs,MAE_m_s,44,7,10,3.23012264,,,,
+Antarctica,D,12,V,main,ifs-hres,MAE_m_s,44,7,10,3.47289492,,,,
+Antarctica,D,12,V,main,aifs-single,MAE_m_s,44,7,10,3.43072551,,,,
+Antarctica,D,12,V,main,cfsv2,MAE_m_s,44,7,10,4.04607192,,,,
+Antarctica,D,13,P,main,climatology,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,13,P,main,gfs,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,13,P,main,aigfs,TS,2,1,2,0.5,0.1,1,1,0
+Antarctica,D,13,P,main,gefs,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,13,P,main,ifs-hres,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,13,P,main,aifs-single,TS,2,1,2,1,0.1,2,0,0
+Antarctica,D,13,T,main,climatology,MAE_C,184,23,10,4.368009,,,,
+Antarctica,D,13,T,main,gfs,MAE_C,184,23,10,3.05618309,,,,
+Antarctica,D,13,T,main,aigfs,MAE_C,184,23,10,3.3815079,,,,
+Antarctica,D,13,T,main,gefs,MAE_C,184,23,10,3.30501051,,,,
+Antarctica,D,13,T,main,ifs-hres,MAE_C,184,23,10,2.70070954,,,,
+Antarctica,D,13,T,main,aifs-single,MAE_C,184,23,10,3.17827262,,,,
+Antarctica,D,13,T,main,cfsv2,MAE_C,184,23,10,3.84808138,,,,
+Antarctica,D,13,V,main,climatology,MAE_m_s,39,8,9,2.25617572,,,,
+Antarctica,D,13,V,main,gfs,MAE_m_s,39,8,9,2.73257969,,,,
+Antarctica,D,13,V,main,aigfs,MAE_m_s,39,8,9,2.29348128,,,,
+Antarctica,D,13,V,main,gefs,MAE_m_s,39,8,9,2.56932543,,,,
+Antarctica,D,13,V,main,ifs-hres,MAE_m_s,39,8,9,2.79653034,,,,
+Antarctica,D,13,V,main,aifs-single,MAE_m_s,39,8,9,2.60368679,,,,
+Antarctica,D,13,V,main,cfsv2,MAE_m_s,39,8,9,3.17899629,,,,
+Antarctica,D,14,P,main,climatology,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,14,P,main,gfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,14,P,main,aigfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,14,P,main,gefs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,14,P,main,ifs-hres,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,14,P,main,aifs-single,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,14,T,main,climatology,MAE_C,183,23,10,4.37928165,,,,
+Antarctica,D,14,T,main,gfs,MAE_C,183,23,10,3.04654287,,,,
+Antarctica,D,14,T,main,aigfs,MAE_C,183,23,10,3.44842145,,,,
+Antarctica,D,14,T,main,gefs,MAE_C,183,23,10,3.32795135,,,,
+Antarctica,D,14,T,main,ifs-hres,MAE_C,183,23,10,2.99830119,,,,
+Antarctica,D,14,T,main,aifs-single,MAE_C,183,23,10,3.20148427,,,,
+Antarctica,D,14,T,main,cfsv2,MAE_C,183,23,10,3.87788142,,,,
+Antarctica,D,14,V,main,climatology,MAE_m_s,47,8,10,3.02192213,,,,
+Antarctica,D,14,V,main,gfs,MAE_m_s,47,8,10,2.99905275,,,,
+Antarctica,D,14,V,main,aigfs,MAE_m_s,47,8,10,2.44472657,,,,
+Antarctica,D,14,V,main,gefs,MAE_m_s,47,8,10,3.02649499,,,,
+Antarctica,D,14,V,main,ifs-hres,MAE_m_s,47,8,10,2.64440863,,,,
+Antarctica,D,14,V,main,aifs-single,MAE_m_s,47,8,10,3.30192297,,,,
+Antarctica,D,14,V,main,cfsv2,MAE_m_s,47,8,10,2.65632959,,,,
+Antarctica,D,15,P,main,climatology,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,15,P,main,gfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,15,P,main,aigfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,15,P,main,gefs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,15,P,main,ifs-hres,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,15,P,main,aifs-single,TS,1,1,1,1,0.1,1,0,0
+Antarctica,D,15,T,main,climatology,MAE_C,187,22,10,4.49824767,,,,
+Antarctica,D,15,T,main,gfs,MAE_C,187,22,10,3.0954778,,,,
+Antarctica,D,15,T,main,aigfs,MAE_C,187,22,10,3.67519729,,,,
+Antarctica,D,15,T,main,gefs,MAE_C,187,22,10,3.41822101,,,,
+Antarctica,D,15,T,main,ifs-hres,MAE_C,187,22,10,3.11890172,,,,
+Antarctica,D,15,T,main,aifs-single,MAE_C,187,22,10,3.38854203,,,,
+Antarctica,D,15,T,main,cfsv2,MAE_C,187,22,10,3.91221384,,,,
+Antarctica,D,15,V,main,climatology,MAE_m_s,49,7,10,2.71827224,,,,
+Antarctica,D,15,V,main,gfs,MAE_m_s,49,7,10,2.57653656,,,,
+Antarctica,D,15,V,main,aigfs,MAE_m_s,49,7,10,3.06767361,,,,
+Antarctica,D,15,V,main,gefs,MAE_m_s,49,7,10,3.00182743,,,,
+Antarctica,D,15,V,main,ifs-hres,MAE_m_s,49,7,10,2.39818729,,,,
+Antarctica,D,15,V,main,aifs-single,MAE_m_s,49,7,10,3.01272615,,,,
+Antarctica,D,15,V,main,cfsv2,MAE_m_s,49,7,10,3.58360696,,,,
+Antarctica,W,1,P,main,climatology,TS,1,1,1,1,0.1,1,0,0
+Antarctica,W,1,P,main,gfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,W,1,P,main,gefs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,W,1,P,main,aifs-single,TS,1,1,1,1,0.1,1,0,0
+Antarctica,W,1,T,main,climatology,MAE_C,150,19,9,4.23158155,,,,
+Antarctica,W,1,T,main,gfs,MAE_C,150,19,9,2.74998487,,,,
+Antarctica,W,1,T,main,aigfs,MAE_C,150,19,9,2.76410642,,,,
+Antarctica,W,1,T,main,gefs,MAE_C,150,19,9,2.95540445,,,,
+Antarctica,W,1,T,main,ifs-hres,MAE_C,150,19,9,2.32112643,,,,
+Antarctica,W,1,T,main,aifs-single,MAE_C,150,19,9,2.59445709,,,,
+Antarctica,W,1,T,main,cfsv2,MAE_C,150,19,9,3.55763394,,,,
+Antarctica,W,1,V,main,climatology,MAE_m_s,32,4,8,2.2733444,,,,
+Antarctica,W,1,V,main,gfs,MAE_m_s,32,4,8,1.86343745,,,,
+Antarctica,W,1,V,main,aigfs,MAE_m_s,32,4,8,1.67157017,,,,
+Antarctica,W,1,V,main,gefs,MAE_m_s,32,4,8,1.67262594,,,,
+Antarctica,W,1,V,main,ifs-hres,MAE_m_s,32,4,8,1.45673286,,,,
+Antarctica,W,1,V,main,aifs-single,MAE_m_s,32,4,8,1.71476722,,,,
+Antarctica,W,1,V,main,cfsv2,MAE_m_s,32,4,8,2.61409092,,,,
+Antarctica,W,2,P,main,climatology,TS,1,1,1,1,0.1,1,0,0
+Antarctica,W,2,P,main,gfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,W,2,P,main,aigfs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,W,2,P,main,gefs,TS,1,1,1,1,0.1,1,0,0
+Antarctica,W,2,P,main,ifs-hres,TS,1,1,1,1,0.1,1,0,0
+Antarctica,W,2,P,main,aifs-single,TS,1,1,1,1,0.1,1,0,0
+Antarctica,W,2,T,main,climatology,MAE_C,175,19,10,4.30336955,,,,
+Antarctica,W,2,T,main,gfs,MAE_C,175,19,10,2.81773386,,,,
+Antarctica,W,2,T,main,aigfs,MAE_C,175,19,10,3.17610533,,,,
+Antarctica,W,2,T,main,gefs,MAE_C,175,19,10,3.17325104,,,,
+Antarctica,W,2,T,main,ifs-hres,MAE_C,175,19,10,2.48188067,,,,
+Antarctica,W,2,T,main,aifs-single,MAE_C,175,19,10,2.95948811,,,,
+Antarctica,W,2,T,main,cfsv2,MAE_C,175,19,10,3.65415897,,,,
+Antarctica,W,2,V,main,climatology,MAE_m_s,36,4,10,2.31539553,,,,
+Antarctica,W,2,V,main,gfs,MAE_m_s,36,4,10,1.92216315,,,,
+Antarctica,W,2,V,main,aigfs,MAE_m_s,36,4,10,1.79200881,,,,
+Antarctica,W,2,V,main,gefs,MAE_m_s,36,4,10,2.3451575,,,,
+Antarctica,W,2,V,main,ifs-hres,MAE_m_s,36,4,10,1.84970976,,,,
+Antarctica,W,2,V,main,aifs-single,MAE_m_s,36,4,10,2.33265714,,,,
+Antarctica,W,2,V,main,cfsv2,MAE_m_s,36,4,10,2.84400782,,,,
+Antarctica,W,3,T,main,climatology,MAE_C,123,19,7,4.28185941,,,,
+Antarctica,W,3,T,main,gefs,MAE_C,123,19,7,3.14053005,,,,
+Antarctica,W,3,T,main,cfsv2,MAE_C,123,19,7,3.41696339,,,,
+Antarctica,W,3,V,main,climatology,MAE_m_s,27,4,7,2.38656353,,,,
+Antarctica,W,3,V,main,gefs,MAE_m_s,27,4,7,2.25988557,,,,
+Antarctica,W,3,V,main,cfsv2,MAE_m_s,27,4,7,2.32627754,,,,
+Antarctica,W,4,T,main,climatology,MAE_C,138,19,8,4.3109701,,,,
+Antarctica,W,4,T,main,gefs,MAE_C,138,19,8,3.37312279,,,,
+Antarctica,W,4,T,main,cfsv2,MAE_C,138,19,8,3.59792224,,,,
+Antarctica,W,4,V,main,climatology,MAE_m_s,31,4,8,2.24637613,,,,
+Antarctica,W,4,V,main,gefs,MAE_m_s,31,4,8,2.17169496,,,,
+Antarctica,W,4,V,main,cfsv2,MAE_m_s,31,4,8,2.33791719,,,,
+Antarctica,W,5,T,main,climatology,MAE_C,155,19,9,4.31974858,,,,
+Antarctica,W,5,T,main,gefs,MAE_C,155,19,9,3.51188115,,,,
+Antarctica,W,5,T,main,cfsv2,MAE_C,155,19,9,3.74529792,,,,
+Antarctica,W,5,V,main,climatology,MAE_m_s,32,4,9,2.24636257,,,,
+Antarctica,W,5,V,main,gefs,MAE_m_s,32,4,9,2.18184186,,,,
+Antarctica,W,5,V,main,cfsv2,MAE_m_s,32,4,9,2.80077605,,,,
+Antarctica,W,6,T,main,climatology,MAE_C,123,19,7,4.28185941,,,,
+Antarctica,W,6,T,main,cfsv2,MAE_C,123,19,7,3.80484073,,,,
+Antarctica,W,6,V,main,climatology,MAE_m_s,27,4,7,2.38656353,,,,
+Antarctica,W,6,V,main,cfsv2,MAE_m_s,27,4,7,2.21887505,,,,
+Asia,D,1,P,main,climatology,TS,24,7,11,0.458333333,0.1,11,0,13
+Asia,D,1,P,main,gfs,TS,24,7,11,0.6875,0.1,11,0,5
+Asia,D,1,P,main,aigfs,TS,24,7,11,0.555555556,0.1,10,1,7
+Asia,D,1,P,main,gefs,TS,24,7,11,0.611111111,0.1,11,0,7
+Asia,D,1,P,main,ifs-hres,TS,24,7,11,0.555555556,0.1,10,1,7
+Asia,D,1,P,main,aifs-single,TS,24,7,11,0.555555556,0.1,10,1,7
+Asia,D,1,T,main,climatology,MAE_C,936,76,16,4.39216449,,,,
+Asia,D,1,T,main,gfs,MAE_C,936,76,16,2.1646329,,,,
+Asia,D,1,T,main,aigfs,MAE_C,936,76,16,2.10047173,,,,
+Asia,D,1,T,main,gefs,MAE_C,936,76,16,2.38346279,,,,
+Asia,D,1,T,main,ifs-hres,MAE_C,936,76,16,1.73719551,,,,
+Asia,D,1,T,main,aifs-single,MAE_C,936,76,16,1.5580892,,,,
+Asia,D,1,T,main,cfsv2,MAE_C,936,76,16,3.24191833,,,,
+Asia,D,1,V,main,climatology,MAE_m_s,274,30,16,1.18994994,,,,
+Asia,D,1,V,main,gfs,MAE_m_s,274,30,16,1.05770188,,,,
+Asia,D,1,V,main,aigfs,MAE_m_s,274,30,16,0.981934983,,,,
+Asia,D,1,V,main,gefs,MAE_m_s,274,30,16,1.18968709,,,,
+Asia,D,1,V,main,ifs-hres,MAE_m_s,274,30,16,1.04586367,,,,
+Asia,D,1,V,main,aifs-single,MAE_m_s,274,30,16,1.03415708,,,,
+Asia,D,1,V,main,cfsv2,MAE_m_s,274,30,16,1.50878912,,,,
+Asia,D,2,P,main,climatology,TS,37,19,11,0.416666667,0.1,15,0,21
+Asia,D,2,P,main,gfs,TS,37,19,11,0.535714286,0.1,15,0,13
+Asia,D,2,P,main,aigfs,TS,37,19,11,0.535714286,0.1,15,0,13
+Asia,D,2,P,main,gefs,TS,37,19,11,0.517241379,0.1,15,0,14
+Asia,D,2,P,main,ifs-hres,TS,37,19,11,0.5,0.1,15,0,15
+Asia,D,2,P,main,aifs-single,TS,37,19,11,0.535714286,0.1,15,0,13
+Asia,D,2,T,main,climatology,MAE_C,944,76,17,4.38848148,,,,
+Asia,D,2,T,main,gfs,MAE_C,944,76,17,2.39703543,,,,
+Asia,D,2,T,main,aigfs,MAE_C,944,76,17,2.34015832,,,,
+Asia,D,2,T,main,gefs,MAE_C,944,76,17,2.64877972,,,,
+Asia,D,2,T,main,ifs-hres,MAE_C,944,76,17,2.02357788,,,,
+Asia,D,2,T,main,aifs-single,MAE_C,944,76,17,1.8285586,,,,
+Asia,D,2,T,main,cfsv2,MAE_C,944,76,17,3.62933178,,,,
+Asia,D,2,T,aurora,climatology,MAE_C,4,4,1,1.9786855,,,,
+Asia,D,2,T,aurora,gfs,MAE_C,4,4,1,1.16651575,,,,
+Asia,D,2,T,aurora,aigfs,MAE_C,4,4,1,1.14252668,,,,
+Asia,D,2,T,aurora,gefs,MAE_C,4,4,1,1.72057473,,,,
+Asia,D,2,T,aurora,ifs-hres,MAE_C,4,4,1,0.894728565,,,,
+Asia,D,2,T,aurora,aifs-single,MAE_C,4,4,1,0.883236888,,,,
+Asia,D,2,T,aurora,cfsv2,MAE_C,4,4,1,2.35951833,,,,
+Asia,D,2,T,aurora,aurora,MAE_C,4,4,1,0.985838597,,,,
+Asia,D,2,V,main,climatology,MAE_m_s,265,30,17,1.09583631,,,,
+Asia,D,2,V,main,gfs,MAE_m_s,265,30,17,0.986749745,,,,
+Asia,D,2,V,main,aigfs,MAE_m_s,265,30,17,0.933457647,,,,
+Asia,D,2,V,main,gefs,MAE_m_s,265,30,17,1.08804661,,,,
+Asia,D,2,V,main,ifs-hres,MAE_m_s,265,30,17,0.986518632,,,,
+Asia,D,2,V,main,aifs-single,MAE_m_s,265,30,17,0.977107056,,,,
+Asia,D,2,V,main,cfsv2,MAE_m_s,265,30,17,1.47399868,,,,
+Asia,D,3,P,main,climatology,TS,27,8,11,0.259259259,0.1,7,0,20
+Asia,D,3,P,main,gfs,TS,27,8,11,0.3125,0.1,5,2,9
+Asia,D,3,P,main,aigfs,TS,27,8,11,0.35,0.1,7,0,13
+Asia,D,3,P,main,gefs,TS,27,8,11,0.368421053,0.1,7,0,12
+Asia,D,3,P,main,ifs-hres,TS,27,8,11,0.368421053,0.1,7,0,12
+Asia,D,3,P,main,aifs-single,TS,27,8,11,0.368421053,0.1,7,0,12
+Asia,D,3,T,main,climatology,MAE_C,928,76,15,4.46041114,,,,
+Asia,D,3,T,main,gfs,MAE_C,928,76,15,2.59807904,,,,
+Asia,D,3,T,main,aigfs,MAE_C,928,76,15,2.41494726,,,,
+Asia,D,3,T,main,gefs,MAE_C,928,76,15,2.77443177,,,,
+Asia,D,3,T,main,ifs-hres,MAE_C,928,76,15,2.12045614,,,,
+Asia,D,3,T,main,aifs-single,MAE_C,928,76,15,1.8365738,,,,
+Asia,D,3,T,main,cfsv2,MAE_C,928,76,15,3.65308944,,,,
+Asia,D,3,V,main,climatology,MAE_m_s,258,29,15,1.1565151,,,,
+Asia,D,3,V,main,gfs,MAE_m_s,258,29,15,1.05820387,,,,
+Asia,D,3,V,main,aigfs,MAE_m_s,258,29,15,0.940861156,,,,
+Asia,D,3,V,main,gefs,MAE_m_s,258,29,15,1.12244553,,,,
+Asia,D,3,V,main,ifs-hres,MAE_m_s,258,29,15,1.04044146,,,,
+Asia,D,3,V,main,aifs-single,MAE_m_s,258,29,15,1.02912634,,,,
+Asia,D,3,V,main,cfsv2,MAE_m_s,258,29,15,1.48434853,,,,
+Asia,D,4,P,main,climatology,TS,27,9,11,0.407407407,0.1,11,0,16
+Asia,D,4,P,main,gfs,TS,27,9,11,0.611111111,0.1,11,0,7
+Asia,D,4,P,main,aigfs,TS,27,9,11,0.5,0.1,11,0,11
+Asia,D,4,P,main,gefs,TS,27,9,11,0.578947368,0.1,11,0,8
+Asia,D,4,P,main,ifs-hres,TS,27,9,11,0.5,0.1,11,0,11
+Asia,D,4,P,main,aifs-single,TS,27,9,11,0.47826087,0.1,11,0,12
+Asia,D,4,T,main,climatology,MAE_C,996,76,14,4.40464832,,,,
+Asia,D,4,T,main,gfs,MAE_C,996,76,14,2.63701882,,,,
+Asia,D,4,T,main,aigfs,MAE_C,996,76,14,2.47065144,,,,
+Asia,D,4,T,main,gefs,MAE_C,996,76,14,2.77248473,,,,
+Asia,D,4,T,main,ifs-hres,MAE_C,996,76,14,2.21989365,,,,
+Asia,D,4,T,main,aifs-single,MAE_C,996,76,14,1.89642905,,,,
+Asia,D,4,T,main,cfsv2,MAE_C,996,76,14,3.6581613,,,,
+Asia,D,4,V,main,climatology,MAE_m_s,286,29,14,1.08946402,,,,
+Asia,D,4,V,main,gfs,MAE_m_s,286,29,14,0.939069559,,,,
+Asia,D,4,V,main,aigfs,MAE_m_s,286,29,14,0.880128117,,,,
+Asia,D,4,V,main,gefs,MAE_m_s,286,29,14,1.0695714,,,,
+Asia,D,4,V,main,ifs-hres,MAE_m_s,286,29,14,0.955181262,,,,
+Asia,D,4,V,main,aifs-single,MAE_m_s,286,29,14,0.963650101,,,,
+Asia,D,4,V,main,cfsv2,MAE_m_s,286,29,14,1.54492437,,,,
+Asia,D,5,P,main,climatology,TS,46,19,9,0.454545455,0.1,20,0,24
+Asia,D,5,P,main,gfs,TS,46,19,9,0.527777778,0.1,19,1,16
+Asia,D,5,P,main,aigfs,TS,46,19,9,0.527777778,0.1,19,1,16
+Asia,D,5,P,main,gefs,TS,46,19,9,0.526315789,0.1,20,0,18
+Asia,D,5,P,main,ifs-hres,TS,46,19,9,0.527777778,0.1,19,1,16
+Asia,D,5,P,main,aifs-single,TS,46,19,9,0.527777778,0.1,19,1,16
+Asia,D,5,T,main,climatology,MAE_C,996,76,14,4.44098689,,,,
+Asia,D,5,T,main,gfs,MAE_C,996,76,14,2.85804066,,,,
+Asia,D,5,T,main,aigfs,MAE_C,996,76,14,2.62463349,,,,
+Asia,D,5,T,main,gefs,MAE_C,996,76,14,2.85887005,,,,
+Asia,D,5,T,main,ifs-hres,MAE_C,996,76,14,2.35810757,,,,
+Asia,D,5,T,main,aifs-single,MAE_C,996,76,14,2.08660173,,,,
+Asia,D,5,T,main,cfsv2,MAE_C,996,76,14,3.79800842,,,,
+Asia,D,5,V,main,climatology,MAE_m_s,284,30,14,1.08706011,,,,
+Asia,D,5,V,main,gfs,MAE_m_s,284,30,14,0.988844312,,,,
+Asia,D,5,V,main,aigfs,MAE_m_s,284,30,14,0.967320086,,,,
+Asia,D,5,V,main,gefs,MAE_m_s,284,30,14,1.08458011,,,,
+Asia,D,5,V,main,ifs-hres,MAE_m_s,284,30,14,0.986699145,,,,
+Asia,D,5,V,main,aifs-single,MAE_m_s,284,30,14,1.03884836,,,,
+Asia,D,5,V,main,cfsv2,MAE_m_s,284,30,14,1.46522381,,,,
+Asia,D,6,P,main,climatology,TS,46,20,12,0.355555556,0.1,16,0,29
+Asia,D,6,P,main,gfs,TS,46,20,12,0.382352941,0.1,13,3,18
+Asia,D,6,P,main,aigfs,TS,46,20,12,0.428571429,0.1,15,1,19
+Asia,D,6,P,main,gefs,TS,46,20,12,0.457142857,0.1,16,0,19
+Asia,D,6,P,main,ifs-hres,TS,46,20,12,0.361111111,0.1,13,3,20
+Asia,D,6,P,main,aifs-single,TS,46,20,12,0.428571429,0.1,15,1,19
+Asia,D,6,T,main,climatology,MAE_C,924,76,14,4.49416703,,,,
+Asia,D,6,T,main,gfs,MAE_C,924,76,14,3.16991337,,,,
+Asia,D,6,T,main,aigfs,MAE_C,924,76,14,2.772165,,,,
+Asia,D,6,T,main,gefs,MAE_C,924,76,14,3.032601,,,,
+Asia,D,6,T,main,ifs-hres,MAE_C,924,76,14,2.64042492,,,,
+Asia,D,6,T,main,aifs-single,MAE_C,924,76,14,2.29244481,,,,
+Asia,D,6,T,main,cfsv2,MAE_C,924,76,14,3.88773745,,,,
+Asia,D,6,V,main,climatology,MAE_m_s,245,29,14,1.12061642,,,,
+Asia,D,6,V,main,gfs,MAE_m_s,245,29,14,1.07432643,,,,
+Asia,D,6,V,main,aigfs,MAE_m_s,245,29,14,1.03648568,,,,
+Asia,D,6,V,main,gefs,MAE_m_s,245,29,14,1.07132776,,,,
+Asia,D,6,V,main,ifs-hres,MAE_m_s,245,29,14,1.07707593,,,,
+Asia,D,6,V,main,aifs-single,MAE_m_s,245,29,14,1.0966677,,,,
+Asia,D,6,V,main,cfsv2,MAE_m_s,245,29,14,1.5534261,,,,
+Asia,D,7,P,main,climatology,TS,18,5,7,0.333333333,0.1,6,0,12
+Asia,D,7,P,main,gfs,TS,18,5,7,0.6,0.1,6,0,4
+Asia,D,7,P,main,aigfs,TS,18,5,7,0.461538462,0.1,6,0,7
+Asia,D,7,P,main,gefs,TS,18,5,7,0.461538462,0.1,6,0,7
+Asia,D,7,P,main,ifs-hres,TS,18,5,7,0.461538462,0.1,6,0,7
+Asia,D,7,P,main,aifs-single,TS,18,5,7,0.428571429,0.1,6,0,8
+Asia,D,7,T,main,climatology,MAE_C,643,76,10,4.33840535,,,,
+Asia,D,7,T,main,gfs,MAE_C,643,76,10,3.46642878,,,,
+Asia,D,7,T,main,aigfs,MAE_C,643,76,10,2.90546811,,,,
+Asia,D,7,T,main,gefs,MAE_C,643,76,10,3.05871992,,,,
+Asia,D,7,T,main,ifs-hres,MAE_C,643,76,10,3.01068309,,,,
+Asia,D,7,T,main,aifs-single,MAE_C,643,76,10,2.515128,,,,
+Asia,D,7,T,main,cfsv2,MAE_C,643,76,10,3.89406999,,,,
+Asia,D,7,V,main,climatology,MAE_m_s,184,29,10,1.19579716,,,,
+Asia,D,7,V,main,gfs,MAE_m_s,184,29,10,1.03486914,,,,
+Asia,D,7,V,main,aigfs,MAE_m_s,184,29,10,1.02201968,,,,
+Asia,D,7,V,main,gefs,MAE_m_s,184,29,10,1.06928487,,,,
+Asia,D,7,V,main,ifs-hres,MAE_m_s,184,29,10,0.990816983,,,,
+Asia,D,7,V,main,aifs-single,MAE_m_s,184,29,10,1.05340838,,,,
+Asia,D,7,V,main,cfsv2,MAE_m_s,184,29,10,1.63032078,,,,
+Asia,D,8,P,main,climatology,TS,32,17,8,0.322580645,0.1,10,0,21
+Asia,D,8,P,main,gfs,TS,32,17,8,0.368421053,0.1,7,3,9
+Asia,D,8,P,main,aigfs,TS,32,17,8,0.384615385,0.1,10,0,16
+Asia,D,8,P,main,gefs,TS,32,17,8,0.37037037,0.1,10,0,17
+Asia,D,8,P,main,ifs-hres,TS,32,17,8,0.434782609,0.1,10,0,13
+Asia,D,8,P,main,aifs-single,TS,32,17,8,0.4,0.1,10,0,15
+Asia,D,8,T,main,climatology,MAE_C,639,76,9,4.40941768,,,,
+Asia,D,8,T,main,gfs,MAE_C,639,76,9,3.93730985,,,,
+Asia,D,8,T,main,aigfs,MAE_C,639,76,9,3.19807294,,,,
+Asia,D,8,T,main,gefs,MAE_C,639,76,9,3.48499533,,,,
+Asia,D,8,T,main,ifs-hres,MAE_C,639,76,9,3.37406426,,,,
+Asia,D,8,T,main,aifs-single,MAE_C,639,76,9,3.02012195,,,,
+Asia,D,8,T,main,cfsv2,MAE_C,639,76,9,4.37814536,,,,
+Asia,D,8,V,main,climatology,MAE_m_s,170,29,9,1.14218156,,,,
+Asia,D,8,V,main,gfs,MAE_m_s,170,29,9,1.11953551,,,,
+Asia,D,8,V,main,aigfs,MAE_m_s,170,29,9,1.07565458,,,,
+Asia,D,8,V,main,gefs,MAE_m_s,170,29,9,1.06736712,,,,
+Asia,D,8,V,main,ifs-hres,MAE_m_s,170,29,9,1.02921185,,,,
+Asia,D,8,V,main,aifs-single,MAE_m_s,170,29,9,1.04522348,,,,
+Asia,D,8,V,main,cfsv2,MAE_m_s,170,29,9,1.49458209,,,,
+Asia,D,9,P,main,climatology,TS,26,8,10,0.269230769,0.1,7,0,19
+Asia,D,9,P,main,gfs,TS,26,8,10,0.375,0.1,6,1,9
+Asia,D,9,P,main,aigfs,TS,26,8,10,0.352941176,0.1,6,1,10
+Asia,D,9,P,main,gefs,TS,26,8,10,0.388888889,0.1,7,0,11
+Asia,D,9,P,main,ifs-hres,TS,26,8,10,0.315789474,0.1,6,1,12
+Asia,D,9,P,main,aifs-single,TS,26,8,10,0.333333333,0.1,6,1,11
+Asia,D,9,T,main,climatology,MAE_C,718,76,11,4.42416066,,,,
+Asia,D,9,T,main,gfs,MAE_C,718,76,11,4.16474462,,,,
+Asia,D,9,T,main,aigfs,MAE_C,718,76,11,3.46419586,,,,
+Asia,D,9,T,main,gefs,MAE_C,718,76,11,3.64832411,,,,
+Asia,D,9,T,main,ifs-hres,MAE_C,718,76,11,3.74986535,,,,
+Asia,D,9,T,main,aifs-single,MAE_C,718,76,11,3.0849636,,,,
+Asia,D,9,T,main,cfsv2,MAE_C,718,76,11,4.67684281,,,,
+Asia,D,9,V,main,climatology,MAE_m_s,197,29,11,1.1878351,,,,
+Asia,D,9,V,main,gfs,MAE_m_s,197,29,11,1.08073331,,,,
+Asia,D,9,V,main,aigfs,MAE_m_s,197,29,11,1.04144406,,,,
+Asia,D,9,V,main,gefs,MAE_m_s,197,29,11,1.06586047,,,,
+Asia,D,9,V,main,ifs-hres,MAE_m_s,197,29,11,1.00157036,,,,
+Asia,D,9,V,main,aifs-single,MAE_m_s,197,29,11,1.05888125,,,,
+Asia,D,9,V,main,cfsv2,MAE_m_s,197,29,11,1.59188724,,,,
+Asia,D,10,P,main,climatology,TS,20,4,8,0.35,0.1,7,0,13
+Asia,D,10,P,main,gfs,TS,20,4,8,0.461538462,0.1,6,1,6
+Asia,D,10,P,main,aigfs,TS,20,4,8,0.5,0.1,6,1,5
+Asia,D,10,P,main,gefs,TS,20,4,8,0.4375,0.1,7,0,9
+Asia,D,10,P,main,ifs-hres,TS,20,4,8,0.428571429,0.1,6,1,7
+Asia,D,10,P,main,aifs-single,TS,20,4,8,0.5,0.1,7,0,7
+Asia,D,10,T,main,climatology,MAE_C,713,76,10,4.53993188,,,,
+Asia,D,10,T,main,gfs,MAE_C,713,76,10,4.38606766,,,,
+Asia,D,10,T,main,aigfs,MAE_C,713,76,10,3.83757972,,,,
+Asia,D,10,T,main,gefs,MAE_C,713,76,10,3.92929424,,,,
+Asia,D,10,T,main,ifs-hres,MAE_C,713,76,10,4.11021511,,,,
+Asia,D,10,T,main,aifs-single,MAE_C,713,76,10,3.45402221,,,,
+Asia,D,10,T,main,cfsv2,MAE_C,713,76,10,4.76480164,,,,
+Asia,D,10,V,main,climatology,MAE_m_s,210,29,10,1.18315932,,,,
+Asia,D,10,V,main,gfs,MAE_m_s,210,29,10,1.11507185,,,,
+Asia,D,10,V,main,aigfs,MAE_m_s,210,29,10,1.0358677,,,,
+Asia,D,10,V,main,gefs,MAE_m_s,210,29,10,1.03687051,,,,
+Asia,D,10,V,main,ifs-hres,MAE_m_s,210,29,10,1.0390762,,,,
+Asia,D,10,V,main,aifs-single,MAE_m_s,210,29,10,1.06728321,,,,
+Asia,D,10,V,main,cfsv2,MAE_m_s,210,29,10,1.60463478,,,,
+Asia,D,11,P,main,climatology,TS,34,17,8,0.424242424,0.1,14,0,19
+Asia,D,11,P,main,gfs,TS,34,17,8,0.423076923,0.1,11,3,12
+Asia,D,11,P,main,aigfs,TS,34,17,8,0.5,0.1,14,0,14
+Asia,D,11,P,main,gefs,TS,34,17,8,0.482758621,0.1,14,0,15
+Asia,D,11,P,main,ifs-hres,TS,34,17,8,0.461538462,0.1,12,2,12
+Asia,D,11,P,main,aifs-single,TS,34,17,8,0.518518519,0.1,14,0,13
+Asia,D,11,T,main,climatology,MAE_C,715,76,10,4.48387487,,,,
+Asia,D,11,T,main,gfs,MAE_C,715,76,10,4.38284628,,,,
+Asia,D,11,T,main,aigfs,MAE_C,715,76,10,4.23077699,,,,
+Asia,D,11,T,main,gefs,MAE_C,715,76,10,3.96252485,,,,
+Asia,D,11,T,main,ifs-hres,MAE_C,715,76,10,4.30288958,,,,
+Asia,D,11,T,main,aifs-single,MAE_C,715,76,10,4.07996166,,,,
+Asia,D,11,T,main,cfsv2,MAE_C,715,76,10,4.99944007,,,,
+Asia,D,11,V,main,climatology,MAE_m_s,202,30,10,1.12423297,,,,
+Asia,D,11,V,main,gfs,MAE_m_s,202,30,10,1.18981908,,,,
+Asia,D,11,V,main,aigfs,MAE_m_s,202,30,10,1.10004336,,,,
+Asia,D,11,V,main,gefs,MAE_m_s,202,30,10,1.02113235,,,,
+Asia,D,11,V,main,ifs-hres,MAE_m_s,202,30,10,1.07589626,,,,
+Asia,D,11,V,main,aifs-single,MAE_m_s,202,30,10,1.13631473,,,,
+Asia,D,11,V,main,cfsv2,MAE_m_s,202,30,10,1.67872745,,,,
+Asia,D,12,P,main,climatology,TS,25,8,9,0.32,0.1,8,0,17
+Asia,D,12,P,main,gfs,TS,25,8,9,0.411764706,0.1,7,1,9
+Asia,D,12,P,main,aigfs,TS,25,8,9,0.222222222,0.1,4,4,10
+Asia,D,12,P,main,gefs,TS,25,8,9,0.4,0.1,8,0,12
+Asia,D,12,P,main,ifs-hres,TS,25,8,9,0.421052632,0.1,8,0,11
+Asia,D,12,P,main,aifs-single,TS,25,8,9,0.368421053,0.1,7,1,11
+Asia,D,12,T,main,climatology,MAE_C,719,76,11,4.5561227,,,,
+Asia,D,12,T,main,gfs,MAE_C,719,76,11,4.48202438,,,,
+Asia,D,12,T,main,aigfs,MAE_C,719,76,11,4.19489922,,,,
+Asia,D,12,T,main,gefs,MAE_C,719,76,11,4.04581661,,,,
+Asia,D,12,T,main,ifs-hres,MAE_C,719,76,11,4.3820864,,,,
+Asia,D,12,T,main,aifs-single,MAE_C,719,76,11,4.21424771,,,,
+Asia,D,12,T,main,cfsv2,MAE_C,719,76,11,5.05670748,,,,
+Asia,D,12,V,main,climatology,MAE_m_s,195,23,11,1.1616147,,,,
+Asia,D,12,V,main,gfs,MAE_m_s,195,23,11,1.2633969,,,,
+Asia,D,12,V,main,aigfs,MAE_m_s,195,23,11,1.32924755,,,,
+Asia,D,12,V,main,gefs,MAE_m_s,195,23,11,1.13053326,,,,
+Asia,D,12,V,main,ifs-hres,MAE_m_s,195,23,11,1.20259202,,,,
+Asia,D,12,V,main,aifs-single,MAE_m_s,195,23,11,1.18126873,,,,
+Asia,D,12,V,main,cfsv2,MAE_m_s,195,23,11,1.60592464,,,,
+Asia,D,13,P,main,climatology,TS,20,5,8,0.3,0.1,6,0,14
+Asia,D,13,P,main,gfs,TS,20,5,8,0.4,0.1,6,0,9
+Asia,D,13,P,main,aigfs,TS,20,5,8,0.428571429,0.1,6,0,8
+Asia,D,13,P,main,gefs,TS,20,5,8,0.352941176,0.1,6,0,11
+Asia,D,13,P,main,ifs-hres,TS,20,5,8,0.461538462,0.1,6,0,7
+Asia,D,13,P,main,aifs-single,TS,20,5,8,0.357142857,0.1,5,1,8
+Asia,D,13,T,main,climatology,MAE_C,714,76,10,4.57052645,,,,
+Asia,D,13,T,main,gfs,MAE_C,714,76,10,4.77206723,,,,
+Asia,D,13,T,main,aigfs,MAE_C,714,76,10,4.47911422,,,,
+Asia,D,13,T,main,gefs,MAE_C,714,76,10,4.11289083,,,,
+Asia,D,13,T,main,ifs-hres,MAE_C,714,76,10,4.46595083,,,,
+Asia,D,13,T,main,aifs-single,MAE_C,714,76,10,4.39066247,,,,
+Asia,D,13,T,main,cfsv2,MAE_C,714,76,10,5.22819512,,,,
+Asia,D,13,V,main,climatology,MAE_m_s,203,30,10,1.14136246,,,,
+Asia,D,13,V,main,gfs,MAE_m_s,203,30,10,1.3035225,,,,
+Asia,D,13,V,main,aigfs,MAE_m_s,203,30,10,1.30896035,,,,
+Asia,D,13,V,main,gefs,MAE_m_s,203,30,10,1.06036598,,,,
+Asia,D,13,V,main,ifs-hres,MAE_m_s,203,30,10,1.11965247,,,,
+Asia,D,13,V,main,aifs-single,MAE_m_s,203,30,10,1.15534805,,,,
+Asia,D,13,V,main,cfsv2,MAE_m_s,203,30,10,1.68179505,,,,
+Asia,D,14,P,main,climatology,TS,35,19,10,0.294117647,0.1,10,0,24
+Asia,D,14,P,main,gfs,TS,35,19,10,0.384615385,0.1,10,0,16
+Asia,D,14,P,main,aigfs,TS,35,19,10,0.333333333,0.1,9,1,17
+Asia,D,14,P,main,gefs,TS,35,19,10,0.357142857,0.1,10,0,18
+Asia,D,14,P,main,aifs-single,TS,35,19,10,0.269230769,0.1,7,3,16
+Asia,D,14,P,ifs-hres,climatology,TS,34,17,9,0.333333333,0.1,11,0,22
+Asia,D,14,P,ifs-hres,ifs-hres,TS,34,17,9,0.384615385,0.1,10,1,15
+Asia,D,14,T,main,climatology,MAE_C,716,76,10,4.55627977,,,,
+Asia,D,14,T,main,gfs,MAE_C,716,76,10,5.20403022,,,,
+Asia,D,14,T,main,aigfs,MAE_C,716,76,10,4.61271566,,,,
+Asia,D,14,T,main,gefs,MAE_C,716,76,10,4.18115618,,,,
+Asia,D,14,T,main,ifs-hres,MAE_C,716,76,10,4.79251902,,,,
+Asia,D,14,T,main,aifs-single,MAE_C,716,76,10,4.84772096,,,,
+Asia,D,14,T,main,cfsv2,MAE_C,716,76,10,5.31182124,,,,
+Asia,D,14,V,main,climatology,MAE_m_s,190,30,10,1.1226159,,,,
+Asia,D,14,V,main,gfs,MAE_m_s,190,30,10,1.33577763,,,,
+Asia,D,14,V,main,aigfs,MAE_m_s,190,30,10,1.5846191,,,,
+Asia,D,14,V,main,gefs,MAE_m_s,190,30,10,1.12261862,,,,
+Asia,D,14,V,main,ifs-hres,MAE_m_s,190,30,10,1.25324278,,,,
+Asia,D,14,V,main,aifs-single,MAE_m_s,190,30,10,1.25719484,,,,
+Asia,D,14,V,main,cfsv2,MAE_m_s,190,30,10,1.90061171,,,,
+Asia,D,15,P,main,climatology,TS,23,4,8,0.260869565,0.1,6,0,17
+Asia,D,15,P,main,gfs,TS,23,4,8,0.333333333,0.1,5,1,9
+Asia,D,15,P,main,aigfs,TS,23,4,8,0.294117647,0.1,5,1,11
+Asia,D,15,P,main,gefs,TS,23,4,8,0.3,0.1,6,0,14
+Asia,D,15,P,main,ifs-hres,TS,23,4,8,0.263157895,0.1,5,1,13
+Asia,D,15,P,main,aifs-single,TS,23,4,8,0.315789474,0.1,6,0,13
+Asia,D,15,T,main,climatology,MAE_C,715,76,11,4.42981357,,,,
+Asia,D,15,T,main,gfs,MAE_C,715,76,11,5.17388912,,,,
+Asia,D,15,T,main,aigfs,MAE_C,715,76,11,4.71228532,,,,
+Asia,D,15,T,main,gefs,MAE_C,715,76,11,4.06305362,,,,
+Asia,D,15,T,main,ifs-hres,MAE_C,715,76,11,4.86413095,,,,
+Asia,D,15,T,main,aifs-single,MAE_C,715,76,11,4.87562234,,,,
+Asia,D,15,T,main,cfsv2,MAE_C,715,76,11,5.23118094,,,,
+Asia,D,15,V,main,climatology,MAE_m_s,203,30,11,1.15009593,,,,
+Asia,D,15,V,main,gfs,MAE_m_s,203,30,11,1.38729092,,,,
+Asia,D,15,V,main,aigfs,MAE_m_s,203,30,11,1.54540227,,,,
+Asia,D,15,V,main,gefs,MAE_m_s,203,30,11,1.10729208,,,,
+Asia,D,15,V,main,ifs-hres,MAE_m_s,203,30,11,1.18329382,,,,
+Asia,D,15,V,main,aifs-single,MAE_m_s,203,30,11,1.28763726,,,,
+Asia,D,15,V,main,cfsv2,MAE_m_s,203,30,11,1.81952184,,,,
+Asia,W,1,P,main,climatology,TS,5,2,3,1,0.1,5,0,0
+Asia,W,1,P,main,gfs,TS,5,2,3,1,0.1,5,0,0
+Asia,W,1,P,main,aigfs,TS,5,2,3,1,0.1,5,0,0
+Asia,W,1,P,main,gefs,TS,5,2,3,1,0.1,5,0,0
+Asia,W,1,P,main,ifs-hres,TS,5,2,3,1,0.1,5,0,0
+Asia,W,1,P,main,aifs-single,TS,5,2,3,1,0.1,5,0,0
+Asia,W,1,T,main,climatology,MAE_C,609,70,9,3.29625977,,,,
+Asia,W,1,T,main,gfs,MAE_C,609,70,9,2.01388704,,,,
+Asia,W,1,T,main,aigfs,MAE_C,609,70,9,1.8519669,,,,
+Asia,W,1,T,main,gefs,MAE_C,609,70,9,2.16004524,,,,
+Asia,W,1,T,main,ifs-hres,MAE_C,609,70,9,1.60409397,,,,
+Asia,W,1,T,main,aifs-single,MAE_C,609,70,9,1.31767338,,,,
+Asia,W,1,T,main,cfsv2,MAE_C,609,70,9,3.13433273,,,,
+Asia,W,1,V,main,climatology,MAE_m_s,147,18,9,0.839061751,,,,
+Asia,W,1,V,main,gfs,MAE_m_s,147,18,9,0.802637156,,,,
+Asia,W,1,V,main,aigfs,MAE_m_s,147,18,9,0.775277357,,,,
+Asia,W,1,V,main,gefs,MAE_m_s,147,18,9,0.818954929,,,,
+Asia,W,1,V,main,ifs-hres,MAE_m_s,147,18,9,0.861431211,,,,
+Asia,W,1,V,main,aifs-single,MAE_m_s,147,18,9,0.885359715,,,,
+Asia,W,1,V,main,cfsv2,MAE_m_s,147,18,9,1.17588677,,,,
+Asia,W,2,P,main,climatology,TS,4,2,2,1,0.1,4,0,0
+Asia,W,2,P,main,gfs,TS,4,2,2,1,0.1,4,0,0
+Asia,W,2,P,main,aigfs,TS,4,2,2,1,0.1,4,0,0
+Asia,W,2,P,main,gefs,TS,4,2,2,1,0.1,4,0,0
+Asia,W,2,P,main,ifs-hres,TS,4,2,2,1,0.1,4,0,0
+Asia,W,2,P,main,aifs-single,TS,4,2,2,1,0.1,4,0,0
+Asia,W,2,T,main,climatology,MAE_C,689,71,10,3.49872949,,,,
+Asia,W,2,T,main,gfs,MAE_C,689,71,10,2.92620724,,,,
+Asia,W,2,T,main,aigfs,MAE_C,689,71,10,2.85316417,,,,
+Asia,W,2,T,main,gefs,MAE_C,689,71,10,2.87074781,,,,
+Asia,W,2,T,main,ifs-hres,MAE_C,689,71,10,2.95738158,,,,
+Asia,W,2,T,main,aifs-single,MAE_C,689,71,10,2.68926075,,,,
+Asia,W,2,T,main,cfsv2,MAE_C,689,71,10,3.94527725,,,,
+Asia,W,2,V,main,climatology,MAE_m_s,168,18,10,0.912559702,,,,
+Asia,W,2,V,main,gfs,MAE_m_s,168,18,10,0.82331552,,,,
+Asia,W,2,V,main,aigfs,MAE_m_s,168,18,10,0.844241632,,,,
+Asia,W,2,V,main,gefs,MAE_m_s,168,18,10,0.756157842,,,,
+Asia,W,2,V,main,ifs-hres,MAE_m_s,168,18,10,0.816100219,,,,
+Asia,W,2,V,main,aifs-single,MAE_m_s,168,18,10,0.896470537,,,,
+Asia,W,2,V,main,cfsv2,MAE_m_s,168,18,10,1.34389562,,,,
+Asia,W,3,P,main,climatology,TS,4,2,2,1,0.1,4,0,0
+Asia,W,3,P,main,gefs,TS,4,2,2,1,0.1,4,0,0
+Asia,W,3,T,main,climatology,MAE_C,484,70,8,3.26320159,,,,
+Asia,W,3,T,main,gefs,MAE_C,484,70,8,3.13204265,,,,
+Asia,W,3,T,main,cfsv2,MAE_C,484,70,8,3.91863161,,,,
+Asia,W,3,V,main,climatology,MAE_m_s,124,19,8,0.893144076,,,,
+Asia,W,3,V,main,gefs,MAE_m_s,124,19,8,0.866197348,,,,
+Asia,W,3,V,main,cfsv2,MAE_m_s,124,19,8,1.34862365,,,,
+Asia,W,4,P,main,climatology,TS,6,2,3,1,0.1,6,0,0
+Asia,W,4,P,main,gefs,TS,6,2,3,1,0.1,6,0,0
+Asia,W,4,T,main,climatology,MAE_C,551,71,8,3.31611641,,,,
+Asia,W,4,T,main,gefs,MAE_C,551,71,8,3.48234316,,,,
+Asia,W,4,T,main,cfsv2,MAE_C,551,71,8,4.2948978,,,,
+Asia,W,4,V,main,climatology,MAE_m_s,136,18,8,0.86851368,,,,
+Asia,W,4,V,main,gefs,MAE_m_s,136,18,8,0.853397698,,,,
+Asia,W,4,V,main,cfsv2,MAE_m_s,136,18,8,1.19184521,,,,
+Asia,W,5,P,main,climatology,TS,6,2,3,1,0.1,6,0,0
+Asia,W,5,P,main,gefs,TS,6,2,3,1,0.1,6,0,0
+Asia,W,5,T,main,climatology,MAE_C,621,71,9,3.39499802,,,,
+Asia,W,5,T,main,gefs,MAE_C,621,71,9,3.55839099,,,,
+Asia,W,5,T,main,cfsv2,MAE_C,621,71,9,4.4243787,,,,
+Asia,W,5,V,main,climatology,MAE_m_s,151,18,9,0.894935304,,,,
+Asia,W,5,V,main,gefs,MAE_m_s,151,18,9,0.884390334,,,,
+Asia,W,5,V,main,cfsv2,MAE_m_s,151,18,9,1.14571941,,,,
+Asia,W,6,P,main,climatology,TS,4,2,2,1,0.1,4,0,0
+Asia,W,6,T,main,climatology,MAE_C,484,70,8,3.26320159,,,,
+Asia,W,6,T,main,cfsv2,MAE_C,484,70,8,4.6746317,,,,
+Asia,W,6,V,main,climatology,MAE_m_s,124,19,8,0.893144076,,,,
+Asia,W,6,V,main,cfsv2,MAE_m_s,124,19,8,1.23564262,,,,
+Europe,D,1,P,main,climatology,TS,15,10,7,0.6,0.1,9,0,6
+Europe,D,1,P,main,gfs,TS,15,10,7,0.75,0.1,9,0,3
+Europe,D,1,P,main,aigfs,TS,15,10,7,0.818181818,0.1,9,0,2
+Europe,D,1,P,main,gefs,TS,15,10,7,0.75,0.1,9,0,3
+Europe,D,1,P,main,ifs-hres,TS,15,10,7,0.818181818,0.1,9,0,2
+Europe,D,1,P,main,aifs-single,TS,15,10,7,0.818181818,0.1,9,0,2
+Europe,D,1,T,main,climatology,MAE_C,414,36,13,3.35821739,,,,
+Europe,D,1,T,main,gfs,MAE_C,414,36,13,1.42570167,,,,
+Europe,D,1,T,main,aigfs,MAE_C,414,36,13,1.42021082,,,,
+Europe,D,1,T,main,gefs,MAE_C,414,36,13,1.53487401,,,,
+Europe,D,1,T,main,ifs-hres,MAE_C,414,36,13,1.26991075,,,,
+Europe,D,1,T,main,aifs-single,MAE_C,414,36,13,1.1248392,,,,
+Europe,D,1,T,main,cfsv2,MAE_C,414,36,13,1.91110045,,,,
+Europe,D,1,V,main,climatology,MAE_m_s,295,29,13,2.8398646,,,,
+Europe,D,1,V,main,gfs,MAE_m_s,295,29,13,1.61857561,,,,
+Europe,D,1,V,main,aigfs,MAE_m_s,295,29,13,1.58207798,,,,
+Europe,D,1,V,main,gefs,MAE_m_s,295,29,13,1.63862585,,,,
+Europe,D,1,V,main,ifs-hres,MAE_m_s,295,29,13,1.55460696,,,,
+Europe,D,1,V,main,aifs-single,MAE_m_s,295,29,13,1.47971339,,,,
+Europe,D,1,V,main,cfsv2,MAE_m_s,295,29,13,2.55484157,,,,
+Europe,D,2,P,main,climatology,TS,20,15,7,0.6,0.1,12,0,8
+Europe,D,2,P,main,gfs,TS,20,15,7,0.8,0.1,12,0,3
+Europe,D,2,P,main,aigfs,TS,20,15,7,0.6875,0.1,11,1,4
+Europe,D,2,P,main,gefs,TS,20,15,7,0.705882353,0.1,12,0,5
+Europe,D,2,P,main,ifs-hres,TS,20,15,7,0.705882353,0.1,12,0,5
+Europe,D,2,P,main,aifs-single,TS,20,15,7,0.705882353,0.1,12,0,5
+Europe,D,2,T,main,climatology,MAE_C,416,36,13,3.22266921,,,,
+Europe,D,2,T,main,gfs,MAE_C,416,36,13,1.5040852,,,,
+Europe,D,2,T,main,aigfs,MAE_C,416,36,13,1.50360088,,,,
+Europe,D,2,T,main,gefs,MAE_C,416,36,13,1.45990082,,,,
+Europe,D,2,T,main,ifs-hres,MAE_C,416,36,13,1.32492802,,,,
+Europe,D,2,T,main,aifs-single,MAE_C,416,36,13,1.17776154,,,,
+Europe,D,2,T,main,cfsv2,MAE_C,416,36,13,1.90687313,,,,
+Europe,D,2,V,main,climatology,MAE_m_s,291,29,13,2.76719367,,,,
+Europe,D,2,V,main,gfs,MAE_m_s,291,29,13,1.53738142,,,,
+Europe,D,2,V,main,aigfs,MAE_m_s,291,29,13,1.4777945,,,,
+Europe,D,2,V,main,gefs,MAE_m_s,291,29,13,1.53623591,,,,
+Europe,D,2,V,main,ifs-hres,MAE_m_s,291,29,13,1.3748527,,,,
+Europe,D,2,V,main,aifs-single,MAE_m_s,291,29,13,1.31103758,,,,
+Europe,D,2,V,main,cfsv2,MAE_m_s,291,29,13,2.42760225,,,,
+Europe,D,3,P,main,climatology,TS,20,14,9,0.45,0.1,9,0,11
+Europe,D,3,P,main,gfs,TS,20,14,9,0.642857143,0.1,9,0,5
+Europe,D,3,P,main,aigfs,TS,20,14,9,0.615384615,0.1,8,1,4
+Europe,D,3,P,main,gefs,TS,20,14,9,0.5625,0.1,9,0,7
+Europe,D,3,P,main,ifs-hres,TS,20,14,9,0.5625,0.1,9,0,7
+Europe,D,3,P,main,aifs-single,TS,20,14,9,0.529411765,0.1,9,0,8
+Europe,D,3,T,main,climatology,MAE_C,419,36,13,3.52639694,,,,
+Europe,D,3,T,main,gfs,MAE_C,419,36,13,1.62445142,,,,
+Europe,D,3,T,main,aigfs,MAE_C,419,36,13,1.53023303,,,,
+Europe,D,3,T,main,gefs,MAE_C,419,36,13,1.6634985,,,,
+Europe,D,3,T,main,ifs-hres,MAE_C,419,36,13,1.46036665,,,,
+Europe,D,3,T,main,aifs-single,MAE_C,419,36,13,1.25344602,,,,
+Europe,D,3,T,main,cfsv2,MAE_C,419,36,13,2.17142513,,,,
+Europe,D,3,V,main,climatology,MAE_m_s,303,29,13,2.82827289,,,,
+Europe,D,3,V,main,gfs,MAE_m_s,303,29,13,1.80491866,,,,
+Europe,D,3,V,main,aigfs,MAE_m_s,303,29,13,1.62102053,,,,
+Europe,D,3,V,main,gefs,MAE_m_s,303,29,13,1.67952531,,,,
+Europe,D,3,V,main,ifs-hres,MAE_m_s,303,29,13,1.63543872,,,,
+Europe,D,3,V,main,aifs-single,MAE_m_s,303,29,13,1.49977539,,,,
+Europe,D,3,V,main,cfsv2,MAE_m_s,303,29,13,2.62692945,,,,
+Europe,D,4,P,main,climatology,TS,30,15,10,0.533333333,0.1,16,0,14
+Europe,D,4,P,main,gfs,TS,30,15,10,0.761904762,0.1,16,0,5
+Europe,D,4,P,main,aigfs,TS,30,15,10,0.666666667,0.1,14,2,5
+Europe,D,4,P,main,gefs,TS,30,15,10,0.64,0.1,16,0,9
+Europe,D,4,P,main,ifs-hres,TS,30,15,10,0.727272727,0.1,16,0,6
+Europe,D,4,P,main,aifs-single,TS,30,15,10,0.64,0.1,16,0,9
+Europe,D,4,T,main,climatology,MAE_C,453,36,14,3.57510398,,,,
+Europe,D,4,T,main,gfs,MAE_C,453,36,14,1.7957034,,,,
+Europe,D,4,T,main,aigfs,MAE_C,453,36,14,1.70109236,,,,
+Europe,D,4,T,main,gefs,MAE_C,453,36,14,1.73065832,,,,
+Europe,D,4,T,main,ifs-hres,MAE_C,453,36,14,1.62638827,,,,
+Europe,D,4,T,main,aifs-single,MAE_C,453,36,14,1.38749499,,,,
+Europe,D,4,T,main,cfsv2,MAE_C,453,36,14,2.20774111,,,,
+Europe,D,4,V,main,climatology,MAE_m_s,328,30,14,2.90105936,,,,
+Europe,D,4,V,main,gfs,MAE_m_s,328,30,14,1.89087408,,,,
+Europe,D,4,V,main,aigfs,MAE_m_s,328,30,14,1.69876736,,,,
+Europe,D,4,V,main,gefs,MAE_m_s,328,30,14,1.72086072,,,,
+Europe,D,4,V,main,ifs-hres,MAE_m_s,328,30,14,1.71824995,,,,
+Europe,D,4,V,main,aifs-single,MAE_m_s,328,30,14,1.5968826,,,,
+Europe,D,4,V,main,cfsv2,MAE_m_s,328,30,14,2.57521803,,,,
+Europe,D,5,P,main,climatology,TS,28,15,7,0.535714286,0.1,15,0,13
+Europe,D,5,P,main,gfs,TS,28,15,7,0.619047619,0.1,13,2,6
+Europe,D,5,P,main,aigfs,TS,28,15,7,0.6,0.1,12,3,5
+Europe,D,5,P,main,gefs,TS,28,15,7,0.6,0.1,15,0,10
+Europe,D,5,P,main,ifs-hres,TS,28,15,7,0.636363636,0.1,14,1,7
+Europe,D,5,P,main,aifs-single,TS,28,15,7,0.608695652,0.1,14,1,8
+Europe,D,5,T,main,climatology,MAE_C,448,36,14,3.43419351,,,,
+Europe,D,5,T,main,gfs,MAE_C,448,36,14,1.99131031,,,,
+Europe,D,5,T,main,aigfs,MAE_C,448,36,14,1.8986895,,,,
+Europe,D,5,T,main,gefs,MAE_C,448,36,14,1.79861822,,,,
+Europe,D,5,T,main,ifs-hres,MAE_C,448,36,14,1.70395194,,,,
+Europe,D,5,T,main,aifs-single,MAE_C,448,36,14,1.47376375,,,,
+Europe,D,5,T,main,cfsv2,MAE_C,448,36,14,2.26790763,,,,
+Europe,D,5,V,main,climatology,MAE_m_s,319,30,14,2.88320641,,,,
+Europe,D,5,V,main,gfs,MAE_m_s,319,30,14,1.84713656,,,,
+Europe,D,5,V,main,aigfs,MAE_m_s,319,30,14,1.78613741,,,,
+Europe,D,5,V,main,gefs,MAE_m_s,319,30,14,1.72313033,,,,
+Europe,D,5,V,main,ifs-hres,MAE_m_s,319,30,14,1.78877657,,,,
+Europe,D,5,V,main,aifs-single,MAE_m_s,319,30,14,1.63706735,,,,
+Europe,D,5,V,main,cfsv2,MAE_m_s,319,30,14,2.54515691,,,,
+Europe,D,6,P,main,climatology,TS,36,16,9,0.5,0.1,18,0,18
+Europe,D,6,P,main,gfs,TS,36,16,9,0.652173913,0.1,15,3,5
+Europe,D,6,P,main,aigfs,TS,36,16,9,0.818181818,0.1,18,0,4
+Europe,D,6,P,main,gefs,TS,36,16,9,0.548387097,0.1,17,1,13
+Europe,D,6,P,main,ifs-hres,TS,36,16,9,0.607142857,0.1,17,1,10
+Europe,D,6,P,main,aifs-single,TS,36,16,9,0.692307692,0.1,18,0,8
+Europe,D,6,T,main,climatology,MAE_C,402,36,13,3.46912842,,,,
+Europe,D,6,T,main,gfs,MAE_C,402,36,13,2.15573819,,,,
+Europe,D,6,T,main,aigfs,MAE_C,402,36,13,2.03722909,,,,
+Europe,D,6,T,main,gefs,MAE_C,402,36,13,1.93415994,,,,
+Europe,D,6,T,main,ifs-hres,MAE_C,402,36,13,1.88246446,,,,
+Europe,D,6,T,main,aifs-single,MAE_C,402,36,13,1.61673863,,,,
+Europe,D,6,T,main,cfsv2,MAE_C,402,36,13,2.39449399,,,,
+Europe,D,6,V,main,climatology,MAE_m_s,274,30,13,2.68415621,,,,
+Europe,D,6,V,main,gfs,MAE_m_s,274,30,13,2.01162916,,,,
+Europe,D,6,V,main,aigfs,MAE_m_s,274,30,13,1.7956939,,,,
+Europe,D,6,V,main,gefs,MAE_m_s,274,30,13,1.73583679,,,,
+Europe,D,6,V,main,ifs-hres,MAE_m_s,274,30,13,1.87862926,,,,
+Europe,D,6,V,main,aifs-single,MAE_m_s,274,30,13,1.78590234,,,,
+Europe,D,6,V,main,cfsv2,MAE_m_s,274,30,13,2.57022959,,,,
+Europe,D,7,P,main,climatology,TS,28,14,9,0.535714286,0.1,15,0,13
+Europe,D,7,P,main,gfs,TS,28,14,9,0.571428571,0.1,12,3,6
+Europe,D,7,P,main,aigfs,TS,28,14,9,0.590909091,0.1,13,2,7
+Europe,D,7,P,main,gefs,TS,28,14,9,0.625,0.1,15,0,9
+Europe,D,7,P,main,aifs-single,TS,28,14,9,0.590909091,0.1,13,2,7
+Europe,D,7,P,ifs-hres,climatology,TS,8,1,8,0.375,0.1,3,0,5
+Europe,D,7,P,ifs-hres,ifs-hres,TS,8,1,8,0.5,0.1,3,0,3
+Europe,D,7,T,main,climatology,MAE_C,286,36,9,3.32073978,,,,
+Europe,D,7,T,main,gfs,MAE_C,286,36,9,2.67334376,,,,
+Europe,D,7,T,main,aigfs,MAE_C,286,36,9,2.31391386,,,,
+Europe,D,7,T,main,gefs,MAE_C,286,36,9,2.1976836,,,,
+Europe,D,7,T,main,ifs-hres,MAE_C,286,36,9,2.19711721,,,,
+Europe,D,7,T,main,aifs-single,MAE_C,286,36,9,1.94492387,,,,
+Europe,D,7,T,main,cfsv2,MAE_C,286,36,9,2.37853974,,,,
+Europe,D,7,V,main,climatology,MAE_m_s,200,29,9,2.85759078,,,,
+Europe,D,7,V,main,gfs,MAE_m_s,200,29,9,2.04484569,,,,
+Europe,D,7,V,main,aigfs,MAE_m_s,200,29,9,2.0600302,,,,
+Europe,D,7,V,main,gefs,MAE_m_s,200,29,9,1.86261452,,,,
+Europe,D,7,V,main,ifs-hres,MAE_m_s,200,29,9,1.95400981,,,,
+Europe,D,7,V,main,aifs-single,MAE_m_s,200,29,9,1.89259887,,,,
+Europe,D,7,V,main,cfsv2,MAE_m_s,200,29,9,2.51732156,,,,
+Europe,D,8,P,main,climatology,TS,31,16,10,0.483870968,0.1,15,0,16
+Europe,D,8,P,main,gfs,TS,31,16,10,0.346153846,0.1,9,6,11
+Europe,D,8,P,main,aigfs,TS,31,16,10,0.56,0.1,14,1,10
+Europe,D,8,P,main,gefs,TS,31,16,10,0.517241379,0.1,15,0,14
+Europe,D,8,P,main,aifs-single,TS,31,16,10,0.518518519,0.1,14,1,12
+Europe,D,8,P,ifs-hres,climatology,TS,10,4,7,0.5,0.1,5,0,5
+Europe,D,8,P,ifs-hres,ifs-hres,TS,10,4,7,0.714285714,0.1,5,0,2
+Europe,D,8,T,main,climatology,MAE_C,281,36,9,3.2081373,,,,
+Europe,D,8,T,main,gfs,MAE_C,281,36,9,2.88433238,,,,
+Europe,D,8,T,main,aigfs,MAE_C,281,36,9,2.82600646,,,,
+Europe,D,8,T,main,gefs,MAE_C,281,36,9,2.35747311,,,,
+Europe,D,8,T,main,ifs-hres,MAE_C,281,36,9,2.68054215,,,,
+Europe,D,8,T,main,aifs-single,MAE_C,281,36,9,2.17474824,,,,
+Europe,D,8,T,main,cfsv2,MAE_C,281,36,9,2.8159062,,,,
+Europe,D,8,V,main,climatology,MAE_m_s,194,29,9,3.07522936,,,,
+Europe,D,8,V,main,gfs,MAE_m_s,194,29,9,2.22340971,,,,
+Europe,D,8,V,main,aigfs,MAE_m_s,194,29,9,2.45582198,,,,
+Europe,D,8,V,main,gefs,MAE_m_s,194,29,9,2.21960595,,,,
+Europe,D,8,V,main,ifs-hres,MAE_m_s,194,29,9,2.17261966,,,,
+Europe,D,8,V,main,aifs-single,MAE_m_s,194,29,9,2.09785082,,,,
+Europe,D,8,V,main,cfsv2,MAE_m_s,194,29,9,2.87103257,,,,
+Europe,D,9,P,main,climatology,TS,29,14,11,0.517241379,0.1,15,0,14
+Europe,D,9,P,main,gfs,TS,29,14,11,0.619047619,0.1,13,2,6
+Europe,D,9,P,main,aigfs,TS,29,14,11,0.590909091,0.1,13,2,7
+Europe,D,9,P,main,gefs,TS,29,14,11,0.535714286,0.1,15,0,13
+Europe,D,9,P,main,aifs-single,TS,29,14,11,0.636363636,0.1,14,1,7
+Europe,D,9,P,ifs-hres,climatology,TS,12,4,10,0.333333333,0.1,4,0,8
+Europe,D,9,P,ifs-hres,ifs-hres,TS,12,4,10,0.3,0.1,3,1,6
+Europe,D,9,T,main,climatology,MAE_C,321,36,10,3.46159353,,,,
+Europe,D,9,T,main,gfs,MAE_C,321,36,10,3.16137916,,,,
+Europe,D,9,T,main,aigfs,MAE_C,321,36,10,2.91871228,,,,
+Europe,D,9,T,main,gefs,MAE_C,321,36,10,2.58415968,,,,
+Europe,D,9,T,main,ifs-hres,MAE_C,321,36,10,2.95744191,,,,
+Europe,D,9,T,main,aifs-single,MAE_C,321,36,10,2.44819015,,,,
+Europe,D,9,T,main,cfsv2,MAE_C,321,36,10,3.08369179,,,,
+Europe,D,9,V,main,climatology,MAE_m_s,228,29,10,2.73670489,,,,
+Europe,D,9,V,main,gfs,MAE_m_s,228,29,10,2.28426038,,,,
+Europe,D,9,V,main,aigfs,MAE_m_s,228,29,10,2.46423897,,,,
+Europe,D,9,V,main,gefs,MAE_m_s,228,29,10,2.00693968,,,,
+Europe,D,9,V,main,ifs-hres,MAE_m_s,228,29,10,2.33292012,,,,
+Europe,D,9,V,main,aifs-single,MAE_m_s,228,29,10,1.96411163,,,,
+Europe,D,9,V,main,cfsv2,MAE_m_s,228,29,10,2.73688568,,,,
+Europe,D,10,P,main,climatology,TS,26,12,9,0.538461538,0.1,14,0,12
+Europe,D,10,P,main,gfs,TS,26,12,9,0.666666667,0.1,14,0,7
+Europe,D,10,P,main,aigfs,TS,26,12,9,0.473684211,0.1,9,5,5
+Europe,D,10,P,main,gefs,TS,26,12,9,0.583333333,0.1,14,0,10
+Europe,D,10,P,main,aifs-single,TS,26,12,9,0.476190476,0.1,10,4,7
+Europe,D,10,P,ifs-hres,climatology,TS,8,1,8,0.375,0.1,3,0,5
+Europe,D,10,P,ifs-hres,ifs-hres,TS,8,1,8,0.285714286,0.1,2,1,4
+Europe,D,10,T,main,climatology,MAE_C,325,36,10,3.4675101,,,,
+Europe,D,10,T,main,gfs,MAE_C,325,36,10,3.40689173,,,,
+Europe,D,10,T,main,aigfs,MAE_C,325,36,10,2.96456381,,,,
+Europe,D,10,T,main,gefs,MAE_C,325,36,10,2.7618465,,,,
+Europe,D,10,T,main,ifs-hres,MAE_C,325,36,10,3.15347627,,,,
+Europe,D,10,T,main,aifs-single,MAE_C,325,36,10,2.98768439,,,,
+Europe,D,10,T,main,cfsv2,MAE_C,325,36,10,3.21797257,,,,
+Europe,D,10,V,main,climatology,MAE_m_s,231,29,10,2.93935178,,,,
+Europe,D,10,V,main,gfs,MAE_m_s,231,29,10,2.3284565,,,,
+Europe,D,10,V,main,aigfs,MAE_m_s,231,29,10,2.34348436,,,,
+Europe,D,10,V,main,gefs,MAE_m_s,231,29,10,2.19629425,,,,
+Europe,D,10,V,main,ifs-hres,MAE_m_s,231,29,10,2.16636729,,,,
+Europe,D,10,V,main,aifs-single,MAE_m_s,231,29,10,1.98313998,,,,
+Europe,D,10,V,main,cfsv2,MAE_m_s,231,29,10,2.87972513,,,,
+Europe,D,11,P,main,climatology,TS,31,15,9,0.548387097,0.1,17,0,14
+Europe,D,11,P,main,gfs,TS,31,15,9,0.52,0.1,13,4,8
+Europe,D,11,P,main,aigfs,TS,31,15,9,0.5,0.1,12,5,7
+Europe,D,11,P,main,gefs,TS,31,15,9,0.566666667,0.1,17,0,13
+Europe,D,11,P,main,aifs-single,TS,31,15,9,0.555555556,0.1,15,2,10
+Europe,D,11,P,ifs-hres,climatology,TS,11,4,8,0.454545455,0.1,5,0,6
+Europe,D,11,P,ifs-hres,ifs-hres,TS,11,4,8,0.5,0.1,4,1,3
+Europe,D,11,T,main,climatology,MAE_C,314,36,10,3.48434718,,,,
+Europe,D,11,T,main,gfs,MAE_C,314,36,10,3.66062959,,,,
+Europe,D,11,T,main,aigfs,MAE_C,314,36,10,3.48837107,,,,
+Europe,D,11,T,main,gefs,MAE_C,314,36,10,2.93202024,,,,
+Europe,D,11,T,main,ifs-hres,MAE_C,314,36,10,3.46185115,,,,
+Europe,D,11,T,main,aifs-single,MAE_C,314,36,10,3.55845618,,,,
+Europe,D,11,T,main,cfsv2,MAE_C,314,36,10,3.50104194,,,,
+Europe,D,11,V,main,climatology,MAE_m_s,219,29,10,2.92262976,,,,
+Europe,D,11,V,main,gfs,MAE_m_s,219,29,10,2.46475764,,,,
+Europe,D,11,V,main,aigfs,MAE_m_s,219,29,10,2.34791103,,,,
+Europe,D,11,V,main,gefs,MAE_m_s,219,29,10,2.30547802,,,,
+Europe,D,11,V,main,ifs-hres,MAE_m_s,219,29,10,2.2249578,,,,
+Europe,D,11,V,main,aifs-single,MAE_m_s,219,29,10,2.45208875,,,,
+Europe,D,11,V,main,cfsv2,MAE_m_s,219,29,10,2.95272063,,,,
+Europe,D,12,P,main,climatology,TS,30,15,9,0.366666667,0.1,11,0,19
+Europe,D,12,P,main,gfs,TS,30,15,9,0.25,0.1,6,5,13
+Europe,D,12,P,main,aigfs,TS,30,15,9,0.428571429,0.1,9,2,10
+Europe,D,12,P,main,gefs,TS,30,15,9,0.366666667,0.1,11,0,19
+Europe,D,12,P,main,aifs-single,TS,30,15,9,0.47826087,0.1,11,0,12
+Europe,D,12,P,ifs-hres,climatology,TS,11,4,9,0.272727273,0.1,3,0,8
+Europe,D,12,P,ifs-hres,ifs-hres,TS,11,4,9,0.5,0.1,3,0,3
+Europe,D,12,T,main,climatology,MAE_C,310,36,10,3.59314254,,,,
+Europe,D,12,T,main,gfs,MAE_C,310,36,10,3.80608419,,,,
+Europe,D,12,T,main,aigfs,MAE_C,310,36,10,3.91943547,,,,
+Europe,D,12,T,main,gefs,MAE_C,310,36,10,3.02296187,,,,
+Europe,D,12,T,main,ifs-hres,MAE_C,310,36,10,3.71526141,,,,
+Europe,D,12,T,main,aifs-single,MAE_C,310,36,10,3.62797414,,,,
+Europe,D,12,T,main,cfsv2,MAE_C,310,36,10,3.51212452,,,,
+Europe,D,12,V,main,climatology,MAE_m_s,213,29,10,2.50560538,,,,
+Europe,D,12,V,main,gfs,MAE_m_s,213,29,10,2.48505234,,,,
+Europe,D,12,V,main,aigfs,MAE_m_s,213,29,10,2.34311517,,,,
+Europe,D,12,V,main,gefs,MAE_m_s,213,29,10,1.9592878,,,,
+Europe,D,12,V,main,ifs-hres,MAE_m_s,213,29,10,2.37365383,,,,
+Europe,D,12,V,main,aifs-single,MAE_m_s,213,29,10,2.33665123,,,,
+Europe,D,12,V,main,cfsv2,MAE_m_s,213,29,10,3.07161704,,,,
+Europe,D,13,P,main,climatology,TS,27,13,8,0.555555556,0.1,15,0,12
+Europe,D,13,P,main,gfs,TS,27,13,8,0.526315789,0.1,10,5,4
+Europe,D,13,P,main,aigfs,TS,27,13,8,0.476190476,0.1,10,5,6
+Europe,D,13,P,main,gefs,TS,27,13,8,0.555555556,0.1,15,0,12
+Europe,D,13,P,main,aifs-single,TS,27,13,8,0.541666667,0.1,13,2,9
+Europe,D,13,P,ifs-hres,climatology,TS,8,1,8,0.375,0.1,3,0,5
+Europe,D,13,P,ifs-hres,ifs-hres,TS,8,1,8,0.285714286,0.1,2,1,4
+Europe,D,13,T,main,climatology,MAE_C,316,36,10,3.30813082,,,,
+Europe,D,13,T,main,gfs,MAE_C,316,36,10,3.84079935,,,,
+Europe,D,13,T,main,aigfs,MAE_C,316,36,10,4.25061646,,,,
+Europe,D,13,T,main,gefs,MAE_C,316,36,10,3.02269595,,,,
+Europe,D,13,T,main,ifs-hres,MAE_C,316,36,10,3.80334051,,,,
+Europe,D,13,T,main,aifs-single,MAE_C,316,36,10,3.57986223,,,,
+Europe,D,13,T,main,cfsv2,MAE_C,316,36,10,3.66717252,,,,
+Europe,D,13,V,main,climatology,MAE_m_s,222,29,10,2.59312573,,,,
+Europe,D,13,V,main,gfs,MAE_m_s,222,29,10,2.35350329,,,,
+Europe,D,13,V,main,aigfs,MAE_m_s,222,29,10,2.23378198,,,,
+Europe,D,13,V,main,gefs,MAE_m_s,222,29,10,2.2556589,,,,
+Europe,D,13,V,main,ifs-hres,MAE_m_s,222,29,10,2.46432428,,,,
+Europe,D,13,V,main,aifs-single,MAE_m_s,222,29,10,2.33922557,,,,
+Europe,D,13,V,main,cfsv2,MAE_m_s,222,29,10,3.050175,,,,
+Europe,D,14,P,main,climatology,TS,31,16,10,0.516129032,0.1,16,0,15
+Europe,D,14,P,main,gfs,TS,31,16,10,0.590909091,0.1,13,3,6
+Europe,D,14,P,main,aigfs,TS,31,16,10,0.56,0.1,14,2,9
+Europe,D,14,P,main,gefs,TS,31,16,10,0.516129032,0.1,16,0,15
+Europe,D,14,P,main,aifs-single,TS,31,16,10,0.541666667,0.1,13,3,8
+Europe,D,14,P,ifs-hres,climatology,TS,11,4,8,0.454545455,0.1,5,0,6
+Europe,D,14,P,ifs-hres,ifs-hres,TS,11,4,8,0.625,0.1,5,0,3
+Europe,D,14,T,main,climatology,MAE_C,309,36,10,3.23877244,,,,
+Europe,D,14,T,main,gfs,MAE_C,309,36,10,3.88165801,,,,
+Europe,D,14,T,main,aigfs,MAE_C,309,36,10,4.36256624,,,,
+Europe,D,14,T,main,gefs,MAE_C,309,36,10,3.11212041,,,,
+Europe,D,14,T,main,ifs-hres,MAE_C,309,36,10,3.84092655,,,,
+Europe,D,14,T,main,aifs-single,MAE_C,309,36,10,4.02956293,,,,
+Europe,D,14,T,main,cfsv2,MAE_C,309,36,10,4.03426683,,,,
+Europe,D,14,V,main,climatology,MAE_m_s,212,29,10,2.86191244,,,,
+Europe,D,14,V,main,gfs,MAE_m_s,212,29,10,2.39943256,,,,
+Europe,D,14,V,main,aigfs,MAE_m_s,212,29,10,2.39836636,,,,
+Europe,D,14,V,main,gefs,MAE_m_s,212,29,10,2.59758423,,,,
+Europe,D,14,V,main,ifs-hres,MAE_m_s,212,29,10,2.40576034,,,,
+Europe,D,14,V,main,aifs-single,MAE_m_s,212,29,10,2.3498502,,,,
+Europe,D,14,V,main,cfsv2,MAE_m_s,212,29,10,2.8449556,,,,
+Europe,D,15,P,main,climatology,TS,29,12,10,0.413793103,0.1,12,0,17
+Europe,D,15,P,main,gfs,TS,29,12,10,0.5,0.1,10,2,8
+Europe,D,15,P,main,aigfs,TS,29,12,10,0.476190476,0.1,10,2,9
+Europe,D,15,P,main,gefs,TS,29,12,10,0.413793103,0.1,12,0,17
+Europe,D,15,P,main,aifs-single,TS,29,12,10,0.391304348,0.1,9,3,11
+Europe,D,15,P,ifs-hres,climatology,TS,11,4,9,0.272727273,0.1,3,0,8
+Europe,D,15,P,ifs-hres,ifs-hres,TS,11,4,9,0.333333333,0.1,3,0,6
+Europe,D,15,T,main,climatology,MAE_C,334,35,10,3.41845681,,,,
+Europe,D,15,T,main,gfs,MAE_C,334,35,10,4.05555256,,,,
+Europe,D,15,T,main,aigfs,MAE_C,334,35,10,4.49844663,,,,
+Europe,D,15,T,main,gefs,MAE_C,334,35,10,3.28773852,,,,
+Europe,D,15,T,main,ifs-hres,MAE_C,334,35,10,3.88697351,,,,
+Europe,D,15,T,main,aifs-single,MAE_C,334,35,10,4.19737279,,,,
+Europe,D,15,T,main,cfsv2,MAE_C,334,35,10,4.22020249,,,,
+Europe,D,15,V,main,climatology,MAE_m_s,248,28,10,2.66372007,,,,
+Europe,D,15,V,main,gfs,MAE_m_s,248,28,10,2.54960669,,,,
+Europe,D,15,V,main,aigfs,MAE_m_s,248,28,10,2.24921505,,,,
+Europe,D,15,V,main,gefs,MAE_m_s,248,28,10,2.40903729,,,,
+Europe,D,15,V,main,ifs-hres,MAE_m_s,248,28,10,2.23925387,,,,
+Europe,D,15,V,main,aifs-single,MAE_m_s,248,28,10,2.3197907,,,,
+Europe,D,15,V,main,cfsv2,MAE_m_s,248,28,10,3.30583075,,,,
+Europe,W,1,P,main,climatology,TS,18,10,4,0.888888889,0.1,16,0,2
+Europe,W,1,P,main,gfs,TS,18,10,4,0.941176471,0.1,16,0,1
+Europe,W,1,P,main,aigfs,TS,18,10,4,0.941176471,0.1,16,0,1
+Europe,W,1,P,main,gefs,TS,18,10,4,0.941176471,0.1,16,0,1
+Europe,W,1,P,main,aifs-single,TS,18,10,4,0.941176471,0.1,16,0,1
+Europe,W,1,P,ifs-hres,climatology,TS,4,1,4,1,0.1,4,0,0
+Europe,W,1,P,ifs-hres,ifs-hres,TS,4,1,4,1,0.1,4,0,0
+Europe,W,1,T,main,climatology,MAE_C,275,32,9,2.56913353,,,,
+Europe,W,1,T,main,gfs,MAE_C,275,32,9,1.42514821,,,,
+Europe,W,1,T,main,aigfs,MAE_C,275,32,9,1.35835313,,,,
+Europe,W,1,T,main,gefs,MAE_C,275,32,9,1.34534212,,,,
+Europe,W,1,T,main,ifs-hres,MAE_C,275,32,9,1.24644472,,,,
+Europe,W,1,T,main,aifs-single,MAE_C,275,32,9,1.07944341,,,,
+Europe,W,1,T,main,cfsv2,MAE_C,275,32,9,1.72084728,,,,
+Europe,W,1,V,main,climatology,MAE_m_s,182,24,9,2.72221273,,,,
+Europe,W,1,V,main,gfs,MAE_m_s,182,24,9,1.29796982,,,,
+Europe,W,1,V,main,aigfs,MAE_m_s,182,24,9,1.23547882,,,,
+Europe,W,1,V,main,gefs,MAE_m_s,182,24,9,1.2172086,,,,
+Europe,W,1,V,main,ifs-hres,MAE_m_s,182,24,9,1.31889845,,,,
+Europe,W,1,V,main,aifs-single,MAE_m_s,182,24,9,1.20679683,,,,
+Europe,W,1,V,main,cfsv2,MAE_m_s,182,24,9,2.25413194,,,,
+Europe,W,2,P,main,climatology,TS,26,10,6,0.923076923,0.1,24,0,2
+Europe,W,2,P,main,gfs,TS,26,10,6,0.958333333,0.1,23,1,0
+Europe,W,2,P,main,aigfs,TS,26,10,6,0.96,0.1,24,0,1
+Europe,W,2,P,main,gefs,TS,26,10,6,0.923076923,0.1,24,0,2
+Europe,W,2,P,main,aifs-single,TS,26,10,6,1,0.1,24,0,0
+Europe,W,2,P,ifs-hres,climatology,TS,5,1,5,1,0.1,5,0,0
+Europe,W,2,P,ifs-hres,ifs-hres,TS,5,1,5,1,0.1,5,0,0
+Europe,W,2,T,main,climatology,MAE_C,308,32,10,2.66178839,,,,
+Europe,W,2,T,main,gfs,MAE_C,308,32,10,2.53494937,,,,
+Europe,W,2,T,main,aigfs,MAE_C,308,32,10,2.45316893,,,,
+Europe,W,2,T,main,gefs,MAE_C,308,32,10,2.06190502,,,,
+Europe,W,2,T,main,ifs-hres,MAE_C,308,32,10,2.75103486,,,,
+Europe,W,2,T,main,aifs-single,MAE_C,308,32,10,2.32924274,,,,
+Europe,W,2,T,main,cfsv2,MAE_C,308,32,10,2.40850556,,,,
+Europe,W,2,V,main,climatology,MAE_m_s,201,24,10,2.67352241,,,,
+Europe,W,2,V,main,gfs,MAE_m_s,201,24,10,1.57375774,,,,
+Europe,W,2,V,main,aigfs,MAE_m_s,201,24,10,1.58377749,,,,
+Europe,W,2,V,main,gefs,MAE_m_s,201,24,10,1.76041127,,,,
+Europe,W,2,V,main,ifs-hres,MAE_m_s,201,24,10,1.52908478,,,,
+Europe,W,2,V,main,aifs-single,MAE_m_s,201,24,10,1.41747063,,,,
+Europe,W,2,V,main,cfsv2,MAE_m_s,201,24,10,2.36689462,,,,
+Europe,W,3,P,main,climatology,TS,3,1,3,1,0.1,3,0,0
+Europe,W,3,P,main,gefs,TS,3,1,3,1,0.1,3,0,0
+Europe,W,3,T,main,climatology,MAE_C,225,33,7,2.54594569,,,,
+Europe,W,3,T,main,gefs,MAE_C,225,33,7,2.61082609,,,,
+Europe,W,3,T,main,cfsv2,MAE_C,225,33,7,3.36462386,,,,
+Europe,W,3,V,main,climatology,MAE_m_s,156,25,7,2.73418666,,,,
+Europe,W,3,V,main,gefs,MAE_m_s,156,25,7,2.32862092,,,,
+Europe,W,3,V,main,cfsv2,MAE_m_s,156,25,7,2.66358806,,,,
+Europe,W,4,P,main,climatology,TS,4,1,4,1,0.1,4,0,0
+Europe,W,4,P,main,gefs,TS,4,1,4,1,0.1,4,0,0
+Europe,W,4,T,main,climatology,MAE_C,256,32,8,2.47139467,,,,
+Europe,W,4,T,main,gefs,MAE_C,256,32,8,2.67096046,,,,
+Europe,W,4,T,main,cfsv2,MAE_C,256,32,8,2.76269424,,,,
+Europe,W,4,V,main,climatology,MAE_m_s,176,24,8,2.71035007,,,,
+Europe,W,4,V,main,gefs,MAE_m_s,176,24,8,2.53495784,,,,
+Europe,W,4,V,main,cfsv2,MAE_m_s,176,24,8,2.87818262,,,,
+Europe,W,5,P,main,climatology,TS,5,1,5,1,0.1,5,0,0
+Europe,W,5,P,main,gefs,TS,5,1,5,1,0.1,5,0,0
+Europe,W,5,T,main,climatology,MAE_C,276,32,9,2.43875587,,,,
+Europe,W,5,T,main,gefs,MAE_C,276,32,9,2.50868209,,,,
+Europe,W,5,T,main,cfsv2,MAE_C,276,32,9,3.57154713,,,,
+Europe,W,5,V,main,climatology,MAE_m_s,182,24,9,2.69055528,,,,
+Europe,W,5,V,main,gefs,MAE_m_s,182,24,9,2.52071309,,,,
+Europe,W,5,V,main,cfsv2,MAE_m_s,182,24,9,2.64994971,,,,
+Europe,W,6,P,main,climatology,TS,3,1,3,1,0.1,3,0,0
+Europe,W,6,T,main,climatology,MAE_C,225,33,7,2.54594569,,,,
+Europe,W,6,T,main,cfsv2,MAE_C,225,33,7,3.89341384,,,,
+Europe,W,6,V,main,climatology,MAE_m_s,156,25,7,2.73418666,,,,
+Europe,W,6,V,main,cfsv2,MAE_m_s,156,25,7,2.52336905,,,,
+North America,D,1,P,main,climatology,TS,329,19,21,0.328267477,0.1,108,0,221
+North America,D,1,P,main,gfs,TS,329,19,21,0.731034483,0.1,106,2,37
+North America,D,1,P,main,aigfs,TS,329,19,21,0.699346405,0.1,107,1,45
+North America,D,1,P,main,gefs,TS,329,19,21,0.681528662,0.1,107,1,49
+North America,D,1,P,main,ifs-hres,TS,329,19,21,0.622093023,0.1,107,1,64
+North America,D,1,P,main,aifs-single,TS,329,19,21,0.627906977,0.1,108,0,64
+North America,D,1,T,main,climatology,MAE_C,564,43,17,5.47923685,,,,
+North America,D,1,T,main,gfs,MAE_C,564,43,17,2.35588698,,,,
+North America,D,1,T,main,aigfs,MAE_C,564,43,17,2.24171338,,,,
+North America,D,1,T,main,gefs,MAE_C,564,43,17,2.2470736,,,,
+North America,D,1,T,main,ifs-hres,MAE_C,564,43,17,1.85219525,,,,
+North America,D,1,T,main,aifs-single,MAE_C,564,43,17,1.6842688,,,,
+North America,D,1,T,main,cfsv2,MAE_C,564,43,17,2.37233384,,,,
+North America,D,1,T,aurora,climatology,MAE_C,11,11,1,4.88079768,,,,
+North America,D,1,T,aurora,gfs,MAE_C,11,11,1,2.26348557,,,,
+North America,D,1,T,aurora,aigfs,MAE_C,11,11,1,2.15550244,,,,
+North America,D,1,T,aurora,gefs,MAE_C,11,11,1,2.22483992,,,,
+North America,D,1,T,aurora,ifs-hres,MAE_C,11,11,1,2.82255845,,,,
+North America,D,1,T,aurora,aifs-single,MAE_C,11,11,1,2.53404867,,,,
+North America,D,1,T,aurora,cfsv2,MAE_C,11,11,1,2.3663446,,,,
+North America,D,1,T,aurora,aurora,MAE_C,11,11,1,2.66740726,,,,
+North America,D,1,V,main,climatology,MAE_m_s,342,29,15,2.92018495,,,,
+North America,D,1,V,main,gfs,MAE_m_s,342,29,15,1.53464134,,,,
+North America,D,1,V,main,aigfs,MAE_m_s,342,29,15,1.47119947,,,,
+North America,D,1,V,main,gefs,MAE_m_s,342,29,15,1.54252569,,,,
+North America,D,1,V,main,ifs-hres,MAE_m_s,342,29,15,1.20445811,,,,
+North America,D,1,V,main,aifs-single,MAE_m_s,342,29,15,1.27646938,,,,
+North America,D,1,V,main,cfsv2,MAE_m_s,342,29,15,1.69978435,,,,
+North America,D,2,P,main,climatology,TS,296,19,19,0.371621622,0.1,110,0,186
+North America,D,2,P,main,gfs,TS,296,19,19,0.63125,0.1,101,9,50
+North America,D,2,P,main,aigfs,TS,296,19,19,0.621118012,0.1,100,10,51
+North America,D,2,P,main,gefs,TS,296,19,19,0.650887574,0.1,110,0,59
+North America,D,2,P,main,ifs-hres,TS,296,19,19,0.587912088,0.1,107,3,72
+North America,D,2,P,main,aifs-single,TS,296,19,19,0.598901099,0.1,109,1,72
+North America,D,2,T,main,climatology,MAE_C,508,42,14,5.01908348,,,,
+North America,D,2,T,main,gfs,MAE_C,508,42,14,2.27969796,,,,
+North America,D,2,T,main,aigfs,MAE_C,508,42,14,2.14954494,,,,
+North America,D,2,T,main,gefs,MAE_C,508,42,14,2.20552223,,,,
+North America,D,2,T,main,ifs-hres,MAE_C,508,42,14,1.81175631,,,,
+North America,D,2,T,main,aifs-single,MAE_C,508,42,14,1.65556493,,,,
+North America,D,2,T,main,cfsv2,MAE_C,508,42,14,2.55599695,,,,
+North America,D,2,V,main,climatology,MAE_m_s,319,28,13,2.98448885,,,,
+North America,D,2,V,main,gfs,MAE_m_s,319,28,13,1.5303717,,,,
+North America,D,2,V,main,aigfs,MAE_m_s,319,28,13,1.47473954,,,,
+North America,D,2,V,main,gefs,MAE_m_s,319,28,13,1.49375728,,,,
+North America,D,2,V,main,ifs-hres,MAE_m_s,319,28,13,1.19421884,,,,
+North America,D,2,V,main,aifs-single,MAE_m_s,319,28,13,1.28162159,,,,
+North America,D,2,V,main,cfsv2,MAE_m_s,319,28,13,1.78301231,,,,
+North America,D,3,P,main,climatology,TS,246,19,15,0.37804878,0.1,93,0,153
+North America,D,3,P,main,gfs,TS,246,19,15,0.615384615,0.1,80,13,37
+North America,D,3,P,main,aigfs,TS,246,19,15,0.580882353,0.1,79,14,43
+North America,D,3,P,main,gefs,TS,246,19,15,0.580645161,0.1,90,3,62
+North America,D,3,P,main,ifs-hres,TS,246,19,15,0.613793103,0.1,89,4,52
+North America,D,3,P,main,aifs-single,TS,246,19,15,0.576923077,0.1,90,3,63
+North America,D,3,T,main,climatology,MAE_C,503,43,13,4.85346754,,,,
+North America,D,3,T,main,gfs,MAE_C,503,43,13,2.5915598,,,,
+North America,D,3,T,main,aigfs,MAE_C,503,43,13,2.40301879,,,,
+North America,D,3,T,main,gefs,MAE_C,503,43,13,2.3902829,,,,
+North America,D,3,T,main,ifs-hres,MAE_C,503,43,13,2.02109741,,,,
+North America,D,3,T,main,aifs-single,MAE_C,503,43,13,1.80566792,,,,
+North America,D,3,T,main,cfsv2,MAE_C,503,43,13,2.75678773,,,,
+North America,D,3,V,main,climatology,MAE_m_s,323,29,13,3.06074107,,,,
+North America,D,3,V,main,gfs,MAE_m_s,323,29,13,1.75174033,,,,
+North America,D,3,V,main,aigfs,MAE_m_s,323,29,13,1.67893731,,,,
+North America,D,3,V,main,gefs,MAE_m_s,323,29,13,1.74434408,,,,
+North America,D,3,V,main,ifs-hres,MAE_m_s,323,29,13,1.27108968,,,,
+North America,D,3,V,main,aifs-single,MAE_m_s,323,29,13,1.44111225,,,,
+North America,D,3,V,main,cfsv2,MAE_m_s,323,29,13,1.94575277,,,,
+North America,D,4,P,main,climatology,TS,231,19,14,0.415584416,0.1,96,0,135
+North America,D,4,P,main,gfs,TS,231,19,14,0.636363636,0.1,84,12,36
+North America,D,4,P,main,aigfs,TS,231,19,14,0.639705882,0.1,87,9,40
+North America,D,4,P,main,gefs,TS,231,19,14,0.6,0.1,93,3,59
+North America,D,4,P,main,ifs-hres,TS,231,19,14,0.614285714,0.1,86,10,44
+North America,D,4,P,main,aifs-single,TS,231,19,14,0.585987261,0.1,92,4,61
+North America,D,4,T,main,climatology,MAE_C,532,43,14,5.19391778,,,,
+North America,D,4,T,main,gfs,MAE_C,532,43,14,2.71459953,,,,
+North America,D,4,T,main,aigfs,MAE_C,532,43,14,2.60792525,,,,
+North America,D,4,T,main,gefs,MAE_C,532,43,14,2.48935579,,,,
+North America,D,4,T,main,ifs-hres,MAE_C,532,43,14,2.31297648,,,,
+North America,D,4,T,main,aifs-single,MAE_C,532,43,14,1.97496197,,,,
+North America,D,4,T,main,cfsv2,MAE_C,532,43,14,3.08989344,,,,
+North America,D,4,V,main,climatology,MAE_m_s,342,29,14,2.76842274,,,,
+North America,D,4,V,main,gfs,MAE_m_s,342,29,14,1.69919899,,,,
+North America,D,4,V,main,aigfs,MAE_m_s,342,29,14,1.62047147,,,,
+North America,D,4,V,main,gefs,MAE_m_s,342,29,14,1.6722148,,,,
+North America,D,4,V,main,ifs-hres,MAE_m_s,342,29,14,1.39390214,,,,
+North America,D,4,V,main,aifs-single,MAE_m_s,342,29,14,1.48465771,,,,
+North America,D,4,V,main,cfsv2,MAE_m_s,342,29,14,2.10157027,,,,
+North America,D,5,P,main,climatology,TS,234,19,15,0.457264957,0.1,107,0,127
+North America,D,5,P,main,gfs,TS,234,19,15,0.601351351,0.1,89,18,41
+North America,D,5,P,main,aigfs,TS,234,19,15,0.620689655,0.1,90,17,38
+North America,D,5,P,main,gefs,TS,234,19,15,0.591954023,0.1,103,4,67
+North America,D,5,P,main,ifs-hres,TS,234,19,15,0.613924051,0.1,97,10,51
+North America,D,5,P,main,aifs-single,TS,234,19,15,0.645962733,0.1,104,3,54
+North America,D,5,T,main,climatology,MAE_C,550,43,15,5.17320997,,,,
+North America,D,5,T,main,gfs,MAE_C,550,43,15,3.03431709,,,,
+North America,D,5,T,main,aigfs,MAE_C,550,43,15,2.81694251,,,,
+North America,D,5,T,main,gefs,MAE_C,550,43,15,2.73248005,,,,
+North America,D,5,T,main,ifs-hres,MAE_C,550,43,15,2.69014398,,,,
+North America,D,5,T,main,aifs-single,MAE_C,550,43,15,2.31191905,,,,
+North America,D,5,T,main,cfsv2,MAE_C,550,43,15,3.41385906,,,,
+North America,D,5,V,main,climatology,MAE_m_s,346,29,14,3.25217458,,,,
+North America,D,5,V,main,gfs,MAE_m_s,346,29,14,2.09620539,,,,
+North America,D,5,V,main,aigfs,MAE_m_s,346,29,14,2.07715326,,,,
+North America,D,5,V,main,gefs,MAE_m_s,346,29,14,2.01327381,,,,
+North America,D,5,V,main,ifs-hres,MAE_m_s,346,29,14,1.61195938,,,,
+North America,D,5,V,main,aifs-single,MAE_m_s,346,29,14,1.6424991,,,,
+North America,D,5,V,main,cfsv2,MAE_m_s,346,29,14,2.46367995,,,,
+North America,D,6,P,main,climatology,TS,248,19,15,0.407258065,0.1,101,0,147
+North America,D,6,P,main,gfs,TS,248,19,15,0.507042254,0.1,72,29,41
+North America,D,6,P,main,aigfs,TS,248,19,15,0.565517241,0.1,82,19,44
+North America,D,6,P,main,gefs,TS,248,19,15,0.5,0.1,96,5,91
+North America,D,6,P,main,ifs-hres,TS,248,19,15,0.506410256,0.1,79,22,55
+North America,D,6,P,main,aifs-single,TS,248,19,15,0.6125,0.1,98,3,59
+North America,D,6,T,main,climatology,MAE_C,509,42,14,5.11355669,,,,
+North America,D,6,T,main,gfs,MAE_C,509,42,14,3.11963199,,,,
+North America,D,6,T,main,aigfs,MAE_C,509,42,14,3.19666571,,,,
+North America,D,6,T,main,gefs,MAE_C,509,42,14,2.92861486,,,,
+North America,D,6,T,main,ifs-hres,MAE_C,509,42,14,2.90480728,,,,
+North America,D,6,T,main,aifs-single,MAE_C,509,42,14,2.68485656,,,,
+North America,D,6,T,main,cfsv2,MAE_C,509,42,14,3.59855051,,,,
+North America,D,6,V,main,climatology,MAE_m_s,317,28,14,3.13117375,,,,
+North America,D,6,V,main,gfs,MAE_m_s,317,28,14,2.17680624,,,,
+North America,D,6,V,main,aigfs,MAE_m_s,317,28,14,2.0376891,,,,
+North America,D,6,V,main,gefs,MAE_m_s,317,28,14,2.14502536,,,,
+North America,D,6,V,main,ifs-hres,MAE_m_s,317,28,14,1.74585985,,,,
+North America,D,6,V,main,aifs-single,MAE_m_s,317,28,14,1.90637826,,,,
+North America,D,6,V,main,cfsv2,MAE_m_s,317,28,14,2.16537776,,,,
+North America,D,7,P,main,climatology,TS,173,19,10,0.352601156,0.1,61,0,112
+North America,D,7,P,main,gfs,TS,173,19,10,0.494949495,0.1,49,12,38
+North America,D,7,P,main,aigfs,TS,173,19,10,0.489361702,0.1,46,15,33
+North America,D,7,P,main,gefs,TS,173,19,10,0.427536232,0.1,59,2,77
+North America,D,7,P,main,ifs-hres,TS,173,19,10,0.505050505,0.1,50,11,38
+North America,D,7,P,main,aifs-single,TS,173,19,10,0.440677966,0.1,52,9,57
+North America,D,7,T,main,climatology,MAE_C,343,43,9,5.43600069,,,,
+North America,D,7,T,main,gfs,MAE_C,343,43,9,3.63672874,,,,
+North America,D,7,T,main,aigfs,MAE_C,343,43,9,3.58012602,,,,
+North America,D,7,T,main,gefs,MAE_C,343,43,9,3.20613879,,,,
+North America,D,7,T,main,ifs-hres,MAE_C,343,43,9,3.38910125,,,,
+North America,D,7,T,main,aifs-single,MAE_C,343,43,9,2.94882968,,,,
+North America,D,7,T,main,cfsv2,MAE_C,343,43,9,3.70632233,,,,
+North America,D,7,V,main,climatology,MAE_m_s,221,29,9,2.70260901,,,,
+North America,D,7,V,main,gfs,MAE_m_s,221,29,9,2.02937722,,,,
+North America,D,7,V,main,aigfs,MAE_m_s,221,29,9,1.95471415,,,,
+North America,D,7,V,main,gefs,MAE_m_s,221,29,9,2.2021746,,,,
+North America,D,7,V,main,ifs-hres,MAE_m_s,221,29,9,1.78591929,,,,
+North America,D,7,V,main,aifs-single,MAE_m_s,221,29,9,1.90464289,,,,
+North America,D,7,V,main,cfsv2,MAE_m_s,221,29,9,2.15323232,,,,
+North America,D,8,P,main,climatology,TS,165,19,10,0.418181818,0.1,69,0,96
+North America,D,8,P,main,gfs,TS,165,19,10,0.447619048,0.1,47,22,36
+North America,D,8,P,main,aigfs,TS,165,19,10,0.470588235,0.1,48,21,33
+North America,D,8,P,main,gefs,TS,165,19,10,0.44295302,0.1,66,3,80
+North America,D,8,P,main,ifs-hres,TS,165,19,10,0.490384615,0.1,51,18,35
+North America,D,8,P,main,aifs-single,TS,165,19,10,0.466666667,0.1,56,13,51
+North America,D,8,T,main,climatology,MAE_C,357,43,10,4.99946447,,,,
+North America,D,8,T,main,gfs,MAE_C,357,43,10,4.03714607,,,,
+North America,D,8,T,main,aigfs,MAE_C,357,43,10,3.88973918,,,,
+North America,D,8,T,main,gefs,MAE_C,357,43,10,3.30693225,,,,
+North America,D,8,T,main,ifs-hres,MAE_C,357,43,10,3.84507853,,,,
+North America,D,8,T,main,aifs-single,MAE_C,357,43,10,3.05736083,,,,
+North America,D,8,T,main,cfsv2,MAE_C,357,43,10,4.00906481,,,,
+North America,D,8,V,main,climatology,MAE_m_s,223,29,9,2.95516225,,,,
+North America,D,8,V,main,gfs,MAE_m_s,223,29,9,2.43223913,,,,
+North America,D,8,V,main,aigfs,MAE_m_s,223,29,9,2.28118824,,,,
+North America,D,8,V,main,gefs,MAE_m_s,223,29,9,2.41383746,,,,
+North America,D,8,V,main,ifs-hres,MAE_m_s,223,29,9,1.99110579,,,,
+North America,D,8,V,main,aifs-single,MAE_m_s,223,29,9,2.02592973,,,,
+North America,D,8,V,main,cfsv2,MAE_m_s,223,29,9,2.43478698,,,,
+North America,D,9,P,main,climatology,TS,187,19,11,0.422459893,0.1,79,0,108
+North America,D,9,P,main,gfs,TS,187,19,11,0.469565217,0.1,54,25,36
+North America,D,9,P,main,aigfs,TS,187,19,11,0.491071429,0.1,55,24,33
+North America,D,9,P,main,gefs,TS,187,19,11,0.451428571,0.1,79,0,96
+North America,D,9,P,main,ifs-hres,TS,187,19,11,0.487394958,0.1,58,21,40
+North America,D,9,P,main,aifs-single,TS,187,19,11,0.47826087,0.1,66,13,59
+North America,D,9,T,main,climatology,MAE_C,381,42,10,4.9042696,,,,
+North America,D,9,T,main,gfs,MAE_C,381,42,10,4.03560657,,,,
+North America,D,9,T,main,aigfs,MAE_C,381,42,10,4.09476029,,,,
+North America,D,9,T,main,gefs,MAE_C,381,42,10,3.46221393,,,,
+North America,D,9,T,main,ifs-hres,MAE_C,381,42,10,4.18670958,,,,
+North America,D,9,T,main,aifs-single,MAE_C,381,42,10,3.5600639,,,,
+North America,D,9,T,main,cfsv2,MAE_C,381,42,10,3.99784654,,,,
+North America,D,9,V,main,climatology,MAE_m_s,243,28,10,2.99511021,,,,
+North America,D,9,V,main,gfs,MAE_m_s,243,28,10,2.48457401,,,,
+North America,D,9,V,main,aigfs,MAE_m_s,243,28,10,2.28669582,,,,
+North America,D,9,V,main,gefs,MAE_m_s,243,28,10,2.637571,,,,
+North America,D,9,V,main,ifs-hres,MAE_m_s,243,28,10,2.24113569,,,,
+North America,D,9,V,main,aifs-single,MAE_m_s,243,28,10,2.05983474,,,,
+North America,D,9,V,main,cfsv2,MAE_m_s,243,28,10,2.33129332,,,,
+North America,D,10,P,main,climatology,TS,170,19,10,0.370588235,0.1,63,0,107
+North America,D,10,P,main,gfs,TS,170,19,10,0.358490566,0.1,38,25,43
+North America,D,10,P,main,aigfs,TS,170,19,10,0.38317757,0.1,41,22,44
+North America,D,10,P,main,gefs,TS,170,19,10,0.401273885,0.1,63,0,94
+North America,D,10,P,main,ifs-hres,TS,170,19,10,0.45631068,0.1,47,16,40
+North America,D,10,P,main,aifs-single,TS,170,19,10,0.416,0.1,52,11,62
+North America,D,10,T,main,climatology,MAE_C,379,43,10,5.06271835,,,,
+North America,D,10,T,main,gfs,MAE_C,379,43,10,4.1075781,,,,
+North America,D,10,T,main,aigfs,MAE_C,379,43,10,4.5254938,,,,
+North America,D,10,T,main,gefs,MAE_C,379,43,10,3.56186789,,,,
+North America,D,10,T,main,ifs-hres,MAE_C,379,43,10,4.27655863,,,,
+North America,D,10,T,main,aifs-single,MAE_C,379,43,10,3.91916206,,,,
+North America,D,10,T,main,cfsv2,MAE_C,379,43,10,4.10161303,,,,
+North America,D,10,V,main,climatology,MAE_m_s,246,29,10,2.85135682,,,,
+North America,D,10,V,main,gfs,MAE_m_s,246,29,10,2.45253944,,,,
+North America,D,10,V,main,aigfs,MAE_m_s,246,29,10,2.35184253,,,,
+North America,D,10,V,main,gefs,MAE_m_s,246,29,10,2.73985422,,,,
+North America,D,10,V,main,ifs-hres,MAE_m_s,246,29,10,2.12680514,,,,
+North America,D,10,V,main,aifs-single,MAE_m_s,246,29,10,2.25788518,,,,
+North America,D,10,V,main,cfsv2,MAE_m_s,246,29,10,2.36971179,,,,
+North America,D,11,P,main,climatology,TS,188,19,11,0.420212766,0.1,79,0,109
+North America,D,11,P,main,gfs,TS,188,19,11,0.45,0.1,54,25,41
+North America,D,11,P,main,aigfs,TS,188,19,11,0.422764228,0.1,52,27,44
+North America,D,11,P,main,gefs,TS,188,19,11,0.429347826,0.1,79,0,105
+North America,D,11,P,main,ifs-hres,TS,188,19,11,0.4453125,0.1,57,22,49
+North America,D,11,P,main,aifs-single,TS,188,19,11,0.472868217,0.1,61,18,50
+North America,D,11,T,main,climatology,MAE_C,395,42,11,4.76711431,,,,
+North America,D,11,T,main,gfs,MAE_C,395,42,11,4.48599651,,,,
+North America,D,11,T,main,aigfs,MAE_C,395,42,11,4.80320479,,,,
+North America,D,11,T,main,gefs,MAE_C,395,42,11,3.65015977,,,,
+North America,D,11,T,main,ifs-hres,MAE_C,395,42,11,4.49401908,,,,
+North America,D,11,T,main,aifs-single,MAE_C,395,42,11,4.07232832,,,,
+North America,D,11,T,main,cfsv2,MAE_C,395,42,11,4.37184775,,,,
+North America,D,11,V,main,climatology,MAE_m_s,247,28,10,3.17807668,,,,
+North America,D,11,V,main,gfs,MAE_m_s,247,28,10,2.54852168,,,,
+North America,D,11,V,main,aigfs,MAE_m_s,247,28,10,2.51843345,,,,
+North America,D,11,V,main,gefs,MAE_m_s,247,28,10,3.11287562,,,,
+North America,D,11,V,main,ifs-hres,MAE_m_s,247,28,10,2.26190037,,,,
+North America,D,11,V,main,aifs-single,MAE_m_s,247,28,10,2.20730955,,,,
+North America,D,11,V,main,cfsv2,MAE_m_s,247,28,10,2.5061691,,,,
+North America,D,12,P,main,climatology,TS,182,18,11,0.406593407,0.1,74,0,108
+North America,D,12,P,main,gfs,TS,182,18,11,0.291044776,0.1,39,35,60
+North America,D,12,P,main,aigfs,TS,182,18,11,0.375,0.1,45,29,46
+North America,D,12,P,main,gefs,TS,182,18,11,0.418079096,0.1,74,0,103
+North America,D,12,P,main,ifs-hres,TS,182,18,11,0.344,0.1,43,31,51
+North America,D,12,P,main,aifs-single,TS,182,18,11,0.48,0.1,60,14,51
+North America,D,12,T,main,climatology,MAE_C,379,42,10,4.88502912,,,,
+North America,D,12,T,main,gfs,MAE_C,379,42,10,4.84364766,,,,
+North America,D,12,T,main,aigfs,MAE_C,379,42,10,4.87445703,,,,
+North America,D,12,T,main,gefs,MAE_C,379,42,10,3.87685022,,,,
+North America,D,12,T,main,ifs-hres,MAE_C,379,42,10,4.97635769,,,,
+North America,D,12,T,main,aifs-single,MAE_C,379,42,10,4.44607911,,,,
+North America,D,12,T,main,cfsv2,MAE_C,379,42,10,5.11505301,,,,
+North America,D,12,V,main,climatology,MAE_m_s,245,28,10,3.02151636,,,,
+North America,D,12,V,main,gfs,MAE_m_s,245,28,10,2.37219999,,,,
+North America,D,12,V,main,aigfs,MAE_m_s,245,28,10,2.34445501,,,,
+North America,D,12,V,main,gefs,MAE_m_s,245,28,10,2.94202118,,,,
+North America,D,12,V,main,ifs-hres,MAE_m_s,245,28,10,2.11391029,,,,
+North America,D,12,V,main,aifs-single,MAE_m_s,245,28,10,2.28586824,,,,
+North America,D,12,V,main,cfsv2,MAE_m_s,245,28,10,2.51492062,,,,
+North America,D,13,P,main,climatology,TS,160,19,10,0.38125,0.1,61,0,99
+North America,D,13,P,main,gfs,TS,160,19,10,0.345794393,0.1,37,24,46
+North America,D,13,P,main,aigfs,TS,160,19,10,0.40776699,0.1,42,19,42
+North America,D,13,P,main,gefs,TS,160,19,10,0.386075949,0.1,61,0,97
+North America,D,13,P,main,ifs-hres,TS,160,19,10,0.35042735,0.1,41,20,56
+North America,D,13,P,main,aifs-single,TS,160,19,10,0.421487603,0.1,51,10,60
+North America,D,13,T,main,climatology,MAE_C,377,42,10,5.2572739,,,,
+North America,D,13,T,main,gfs,MAE_C,377,42,10,5.15989168,,,,
+North America,D,13,T,main,aigfs,MAE_C,377,42,10,5.22281806,,,,
+North America,D,13,T,main,gefs,MAE_C,377,42,10,4.19695693,,,,
+North America,D,13,T,main,ifs-hres,MAE_C,377,42,10,4.76157518,,,,
+North America,D,13,T,main,aifs-single,MAE_C,377,42,10,4.63670755,,,,
+North America,D,13,T,main,cfsv2,MAE_C,377,42,10,5.19285722,,,,
+North America,D,13,V,main,climatology,MAE_m_s,244,28,10,2.85336788,,,,
+North America,D,13,V,main,gfs,MAE_m_s,244,28,10,2.42181462,,,,
+North America,D,13,V,main,aigfs,MAE_m_s,244,28,10,2.47281477,,,,
+North America,D,13,V,main,gefs,MAE_m_s,244,28,10,2.89429435,,,,
+North America,D,13,V,main,ifs-hres,MAE_m_s,244,28,10,2.27836428,,,,
+North America,D,13,V,main,aifs-single,MAE_m_s,244,28,10,2.30539611,,,,
+North America,D,13,V,main,cfsv2,MAE_m_s,244,28,10,2.44752293,,,,
+North America,D,14,P,main,climatology,TS,181,19,11,0.403314917,0.1,73,0,108
+North America,D,14,P,main,gfs,TS,181,19,11,0.312,0.1,39,34,52
+North America,D,14,P,main,aigfs,TS,181,19,11,0.423728814,0.1,50,23,45
+North America,D,14,P,main,gefs,TS,181,19,11,0.41011236,0.1,73,0,105
+North America,D,14,P,main,ifs-hres,TS,181,19,11,0.340909091,0.1,45,28,59
+North America,D,14,P,main,aifs-single,TS,181,19,11,0.348148148,0.1,47,26,62
+North America,D,14,T,main,climatology,MAE_C,390,41,11,5.05748786,,,,
+North America,D,14,T,main,gfs,MAE_C,390,41,11,4.7684947,,,,
+North America,D,14,T,main,aigfs,MAE_C,390,41,11,4.82317034,,,,
+North America,D,14,T,main,gefs,MAE_C,390,41,11,3.97087243,,,,
+North America,D,14,T,main,ifs-hres,MAE_C,390,41,11,4.31382707,,,,
+North America,D,14,T,main,aifs-single,MAE_C,390,41,11,4.45169529,,,,
+North America,D,14,T,main,cfsv2,MAE_C,390,41,11,4.8718417,,,,
+North America,D,14,V,main,climatology,MAE_m_s,245,27,10,3.16478905,,,,
+North America,D,14,V,main,gfs,MAE_m_s,245,27,10,2.61443967,,,,
+North America,D,14,V,main,aigfs,MAE_m_s,245,27,10,2.46981046,,,,
+North America,D,14,V,main,gefs,MAE_m_s,245,27,10,3.26971163,,,,
+North America,D,14,V,main,ifs-hres,MAE_m_s,245,27,10,2.56963941,,,,
+North America,D,14,V,main,aifs-single,MAE_m_s,245,27,10,2.37841325,,,,
+North America,D,14,V,main,cfsv2,MAE_m_s,245,27,10,2.62794679,,,,
+North America,D,15,P,main,climatology,TS,184,19,11,0.407608696,0.1,75,0,109
+North America,D,15,P,main,gfs,TS,184,19,11,0.263157895,0.1,35,40,58
+North America,D,15,P,main,aigfs,TS,184,19,11,0.394957983,0.1,47,28,44
+North America,D,15,P,main,gefs,TS,184,19,11,0.409836066,0.1,75,0,108
+North America,D,15,P,main,ifs-hres,TS,184,19,11,0.381679389,0.1,50,25,56
+North America,D,15,P,main,aifs-single,TS,184,19,11,0.424242424,0.1,56,19,57
+North America,D,15,T,main,climatology,MAE_C,382,42,10,5.18475203,,,,
+North America,D,15,T,main,gfs,MAE_C,382,42,10,5.11912081,,,,
+North America,D,15,T,main,aigfs,MAE_C,382,42,10,5.09004615,,,,
+North America,D,15,T,main,gefs,MAE_C,382,42,10,3.92466666,,,,
+North America,D,15,T,main,ifs-hres,MAE_C,382,42,10,4.70787967,,,,
+North America,D,15,T,main,aifs-single,MAE_C,382,42,10,4.59297408,,,,
+North America,D,15,T,main,cfsv2,MAE_C,382,42,10,4.73428559,,,,
+North America,D,15,V,main,climatology,MAE_m_s,250,28,10,3.25354862,,,,
+North America,D,15,V,main,gfs,MAE_m_s,250,28,10,2.6474914,,,,
+North America,D,15,V,main,aigfs,MAE_m_s,250,28,10,2.62822185,,,,
+North America,D,15,V,main,gefs,MAE_m_s,250,28,10,3.28874496,,,,
+North America,D,15,V,main,ifs-hres,MAE_m_s,250,28,10,2.58187295,,,,
+North America,D,15,V,main,aifs-single,MAE_m_s,250,28,10,2.47196092,,,,
+North America,D,15,V,main,cfsv2,MAE_m_s,250,28,10,2.75888822,,,,
+North America,W,1,P,main,climatology,TS,154,18,14,0.824675325,0.1,127,0,27
+North America,W,1,P,main,gfs,TS,154,18,14,0.893617021,0.1,126,1,14
+North America,W,1,P,main,aigfs,TS,154,18,14,0.888111888,0.1,127,0,16
+North America,W,1,P,main,gefs,TS,154,18,14,0.875862069,0.1,127,0,18
+North America,W,1,P,main,aifs-single,TS,154,18,14,0.863945578,0.1,127,0,20
+North America,W,1,P,ifs-hres,climatology,TS,127,18,11,0.834645669,0.1,106,0,21
+North America,W,1,P,ifs-hres,ifs-hres,TS,127,18,11,0.883333333,0.1,106,0,14
+North America,W,1,T,main,climatology,MAE_C,331,39,9,4.63291182,,,,
+North America,W,1,T,main,gfs,MAE_C,331,39,9,2.22359926,,,,
+North America,W,1,T,main,aigfs,MAE_C,331,39,9,1.98819315,,,,
+North America,W,1,T,main,gefs,MAE_C,331,39,9,1.92826499,,,,
+North America,W,1,T,main,ifs-hres,MAE_C,331,39,9,1.80134636,,,,
+North America,W,1,T,main,aifs-single,MAE_C,331,39,9,1.48386068,,,,
+North America,W,1,T,main,cfsv2,MAE_C,331,39,9,2.28087729,,,,
+North America,W,1,V,main,climatology,MAE_m_s,211,25,9,2.95187233,,,,
+North America,W,1,V,main,gfs,MAE_m_s,211,25,9,1.32634327,,,,
+North America,W,1,V,main,aigfs,MAE_m_s,211,25,9,1.29895205,,,,
+North America,W,1,V,main,gefs,MAE_m_s,211,25,9,1.33474334,,,,
+North America,W,1,V,main,ifs-hres,MAE_m_s,211,25,9,0.908723546,,,,
+North America,W,1,V,main,aifs-single,MAE_m_s,211,25,9,1.08051613,,,,
+North America,W,1,V,main,cfsv2,MAE_m_s,211,25,9,1.57161373,,,,
+North America,W,2,P,main,climatology,TS,173,18,14,0.826589595,0.1,143,0,30
+North America,W,2,P,main,gfs,TS,173,18,14,0.827380952,0.1,139,4,25
+North America,W,2,P,main,aigfs,TS,173,18,14,0.811764706,0.1,138,5,27
+North America,W,2,P,main,gefs,TS,173,18,14,0.826589595,0.1,143,0,30
+North America,W,2,P,main,aifs-single,TS,173,18,14,0.825581395,0.1,142,1,29
+North America,W,2,P,ifs-hres,climatology,TS,155,18,11,0.812903226,0.1,126,0,29
+North America,W,2,P,ifs-hres,ifs-hres,TS,155,18,11,0.817567568,0.1,121,5,22
+North America,W,2,T,main,climatology,MAE_C,369,39,10,4.34731671,,,,
+North America,W,2,T,main,gfs,MAE_C,369,39,10,3.3504509,,,,
+North America,W,2,T,main,aigfs,MAE_C,369,39,10,3.37334461,,,,
+North America,W,2,T,main,gefs,MAE_C,369,39,10,2.78139112,,,,
+North America,W,2,T,main,ifs-hres,MAE_C,369,39,10,2.97784081,,,,
+North America,W,2,T,main,aifs-single,MAE_C,369,39,10,2.84331535,,,,
+North America,W,2,T,main,cfsv2,MAE_C,369,39,10,3.42822193,,,,
+North America,W,2,V,main,climatology,MAE_m_s,232,25,10,3.02539875,,,,
+North America,W,2,V,main,gfs,MAE_m_s,232,25,10,1.66733447,,,,
+North America,W,2,V,main,aigfs,MAE_m_s,232,25,10,1.79149364,,,,
+North America,W,2,V,main,gefs,MAE_m_s,232,25,10,2.79369165,,,,
+North America,W,2,V,main,ifs-hres,MAE_m_s,232,25,10,1.41856456,,,,
+North America,W,2,V,main,aifs-single,MAE_m_s,232,25,10,1.40535319,,,,
+North America,W,2,V,main,cfsv2,MAE_m_s,232,25,10,1.7246552,,,,
+North America,W,3,P,main,climatology,TS,125,18,8,0.816,0.1,102,0,23
+North America,W,3,P,main,gefs,TS,125,18,8,0.816,0.1,102,0,23
+North America,W,3,T,main,climatology,MAE_C,276,39,8,4.28414114,,,,
+North America,W,3,T,main,gefs,MAE_C,276,39,8,2.63689986,,,,
+North America,W,3,T,main,cfsv2,MAE_C,276,39,8,3.73097206,,,,
+North America,W,3,V,main,climatology,MAE_m_s,168,25,8,2.9835216,,,,
+North America,W,3,V,main,gefs,MAE_m_s,168,25,8,3.08293821,,,,
+North America,W,3,V,main,cfsv2,MAE_m_s,168,25,8,1.76251516,,,,
+North America,W,4,P,main,climatology,TS,124,18,8,0.806451613,0.1,100,0,24
+North America,W,4,P,main,gefs,TS,124,18,8,0.806451613,0.1,100,0,24
+North America,W,4,T,main,climatology,MAE_C,295,39,8,4.45628791,,,,
+North America,W,4,T,main,gefs,MAE_C,295,39,8,2.546025,,,,
+North America,W,4,T,main,cfsv2,MAE_C,295,39,8,4.17367892,,,,
+North America,W,4,V,main,climatology,MAE_m_s,190,25,8,2.90989948,,,,
+North America,W,4,V,main,gefs,MAE_m_s,190,25,8,3.00352964,,,,
+North America,W,4,V,main,cfsv2,MAE_m_s,190,25,8,1.75504452,,,,
+North America,W,5,P,main,climatology,TS,141,18,9,0.80141844,0.1,113,0,28
+North America,W,5,P,main,gefs,TS,141,18,9,0.80141844,0.1,113,0,28
+North America,W,5,T,main,climatology,MAE_C,329,39,9,4.49252,,,,
+North America,W,5,T,main,gefs,MAE_C,329,39,9,2.62864045,,,,
+North America,W,5,T,main,cfsv2,MAE_C,329,39,9,3.97777094,,,,
+North America,W,5,V,main,climatology,MAE_m_s,211,25,9,2.97144749,,,,
+North America,W,5,V,main,gefs,MAE_m_s,211,25,9,3.01652235,,,,
+North America,W,5,V,main,cfsv2,MAE_m_s,211,25,9,1.7510691,,,,
+North America,W,6,P,main,climatology,TS,125,18,8,0.816,0.1,102,0,23
+North America,W,6,T,main,climatology,MAE_C,276,39,8,4.28414114,,,,
+North America,W,6,T,main,cfsv2,MAE_C,276,39,8,4.6531604,,,,
+North America,W,6,V,main,climatology,MAE_m_s,168,25,8,2.9835216,,,,
+North America,W,6,V,main,cfsv2,MAE_m_s,168,25,8,1.8767702,,,,
+Oceania,D,1,P,main,climatology,TS,32,6,7,0.625,0.1,20,0,12
+Oceania,D,1,P,main,gfs,TS,32,6,7,0.833333333,0.1,20,0,4
+Oceania,D,1,P,main,aigfs,TS,32,6,7,0.740740741,0.1,20,0,7
+Oceania,D,1,P,main,gefs,TS,32,6,7,0.769230769,0.1,20,0,6
+Oceania,D,1,P,main,ifs-hres,TS,32,6,7,0.714285714,0.1,20,0,8
+Oceania,D,1,P,main,aifs-single,TS,32,6,7,0.666666667,0.1,20,0,10
+Oceania,D,1,T,main,climatology,MAE_C,387,36,20,2.61542416,,,,
+Oceania,D,1,T,main,gfs,MAE_C,387,36,20,1.38161711,,,,
+Oceania,D,1,T,main,aigfs,MAE_C,387,36,20,1.3756517,,,,
+Oceania,D,1,T,main,gefs,MAE_C,387,36,20,1.50816783,,,,
+Oceania,D,1,T,main,ifs-hres,MAE_C,387,36,20,1.17453526,,,,
+Oceania,D,1,T,main,aifs-single,MAE_C,387,36,20,1.13418187,,,,
+Oceania,D,1,T,main,cfsv2,MAE_C,387,36,20,1.94859581,,,,
+Oceania,D,1,T,aurora,climatology,MAE_C,1,1,1,14.4784023,,,,
+Oceania,D,1,T,aurora,gfs,MAE_C,1,1,1,2.74777301,,,,
+Oceania,D,1,T,aurora,aigfs,MAE_C,1,1,1,2.08536506,,,,
+Oceania,D,1,T,aurora,gefs,MAE_C,1,1,1,4.4219332,,,,
+Oceania,D,1,T,aurora,ifs-hres,MAE_C,1,1,1,2.09970581,,,,
+Oceania,D,1,T,aurora,aifs-single,MAE_C,1,1,1,1.15324537,,,,
+Oceania,D,1,T,aurora,cfsv2,MAE_C,1,1,1,16.6140804,,,,
+Oceania,D,1,T,aurora,aurora,MAE_C,1,1,1,1.7959759,,,,
+Oceania,D,1,V,main,climatology,MAE_m_s,213,20,16,2.37293827,,,,
+Oceania,D,1,V,main,gfs,MAE_m_s,213,20,16,2.48067883,,,,
+Oceania,D,1,V,main,aigfs,MAE_m_s,213,20,16,2.40496783,,,,
+Oceania,D,1,V,main,gefs,MAE_m_s,213,20,16,2.45271162,,,,
+Oceania,D,1,V,main,ifs-hres,MAE_m_s,213,20,16,2.02080676,,,,
+Oceania,D,1,V,main,aifs-single,MAE_m_s,213,20,16,2.13807112,,,,
+Oceania,D,1,V,main,cfsv2,MAE_m_s,213,20,16,2.67971344,,,,
+Oceania,D,2,P,main,climatology,TS,36,7,7,0.638888889,0.1,23,0,13
+Oceania,D,2,P,main,gfs,TS,36,7,7,0.814814815,0.1,22,1,4
+Oceania,D,2,P,main,aigfs,TS,36,7,7,0.733333333,0.1,22,1,7
+Oceania,D,2,P,main,gefs,TS,36,7,7,0.677419355,0.1,21,2,8
+Oceania,D,2,P,main,ifs-hres,TS,36,7,7,0.666666667,0.1,22,1,10
+Oceania,D,2,P,main,aifs-single,TS,36,7,7,0.709677419,0.1,22,1,8
+Oceania,D,2,T,main,climatology,MAE_C,384,36,18,2.6322947,,,,
+Oceania,D,2,T,main,gfs,MAE_C,384,36,18,1.42002403,,,,
+Oceania,D,2,T,main,aigfs,MAE_C,384,36,18,1.3600496,,,,
+Oceania,D,2,T,main,gefs,MAE_C,384,36,18,1.47726479,,,,
+Oceania,D,2,T,main,ifs-hres,MAE_C,384,36,18,1.22309479,,,,
+Oceania,D,2,T,main,aifs-single,MAE_C,384,36,18,1.16342294,,,,
+Oceania,D,2,T,main,cfsv2,MAE_C,384,36,18,1.94828481,,,,
+Oceania,D,2,T,aurora,climatology,MAE_C,2,2,1,3.6677167,,,,
+Oceania,D,2,T,aurora,gfs,MAE_C,2,2,1,0.631781006,,,,
+Oceania,D,2,T,aurora,aigfs,MAE_C,2,2,1,1.1250344,,,,
+Oceania,D,2,T,aurora,gefs,MAE_C,2,2,1,0.370199393,,,,
+Oceania,D,2,T,aurora,ifs-hres,MAE_C,2,2,1,0.59229848,,,,
+Oceania,D,2,T,aurora,aifs-single,MAE_C,2,2,1,1.37109669,,,,
+Oceania,D,2,T,aurora,cfsv2,MAE_C,2,2,1,1.89031315,,,,
+Oceania,D,2,T,aurora,aurora,MAE_C,2,2,1,1.64919408,,,,
+Oceania,D,2,V,main,climatology,MAE_m_s,234,20,17,2.40017228,,,,
+Oceania,D,2,V,main,gfs,MAE_m_s,234,20,17,2.31688857,,,,
+Oceania,D,2,V,main,aigfs,MAE_m_s,234,20,17,2.21131622,,,,
+Oceania,D,2,V,main,gefs,MAE_m_s,234,20,17,2.25428204,,,,
+Oceania,D,2,V,main,ifs-hres,MAE_m_s,234,20,17,1.96156349,,,,
+Oceania,D,2,V,main,aifs-single,MAE_m_s,234,20,17,1.99589658,,,,
+Oceania,D,2,V,main,cfsv2,MAE_m_s,234,20,17,2.80265704,,,,
+Oceania,D,3,P,main,climatology,TS,38,6,7,0.526315789,0.1,20,0,18
+Oceania,D,3,P,main,gfs,TS,38,6,7,0.586206897,0.1,17,3,9
+Oceania,D,3,P,main,aigfs,TS,38,6,7,0.612903226,0.1,19,1,11
+Oceania,D,3,P,main,gefs,TS,38,6,7,0.612903226,0.1,19,1,11
+Oceania,D,3,P,main,ifs-hres,TS,38,6,7,0.64516129,0.1,20,0,11
+Oceania,D,3,P,main,aifs-single,TS,38,6,7,0.625,0.1,20,0,12
+Oceania,D,3,T,main,climatology,MAE_C,394,35,15,2.53497516,,,,
+Oceania,D,3,T,main,gfs,MAE_C,394,35,15,1.38364008,,,,
+Oceania,D,3,T,main,aigfs,MAE_C,394,35,15,1.34157587,,,,
+Oceania,D,3,T,main,gefs,MAE_C,394,35,15,1.47993823,,,,
+Oceania,D,3,T,main,ifs-hres,MAE_C,394,35,15,1.26166824,,,,
+Oceania,D,3,T,main,aifs-single,MAE_C,394,35,15,1.13848579,,,,
+Oceania,D,3,T,main,cfsv2,MAE_C,394,35,15,1.90996075,,,,
+Oceania,D,3,V,main,climatology,MAE_m_s,214,20,15,2.33492675,,,,
+Oceania,D,3,V,main,gfs,MAE_m_s,214,20,15,2.13983051,,,,
+Oceania,D,3,V,main,aigfs,MAE_m_s,214,20,15,2.02405891,,,,
+Oceania,D,3,V,main,gefs,MAE_m_s,214,20,15,2.13028322,,,,
+Oceania,D,3,V,main,ifs-hres,MAE_m_s,214,20,15,1.79543722,,,,
+Oceania,D,3,V,main,aifs-single,MAE_m_s,214,20,15,1.78329771,,,,
+Oceania,D,3,V,main,cfsv2,MAE_m_s,214,20,15,2.72508187,,,,
+Oceania,D,4,P,main,climatology,TS,37,6,7,0.594594595,0.1,22,0,15
+Oceania,D,4,P,main,gfs,TS,37,6,7,0.75862069,0.1,22,0,7
+Oceania,D,4,P,main,aigfs,TS,37,6,7,0.7,0.1,21,1,8
+Oceania,D,4,P,main,gefs,TS,37,6,7,0.6875,0.1,22,0,10
+Oceania,D,4,P,main,ifs-hres,TS,37,6,7,0.724137931,0.1,21,1,7
+Oceania,D,4,P,main,aifs-single,TS,37,6,7,0.647058824,0.1,22,0,12
+Oceania,D,4,T,main,climatology,MAE_C,409,36,14,2.60841401,,,,
+Oceania,D,4,T,main,gfs,MAE_C,409,36,14,1.45453224,,,,
+Oceania,D,4,T,main,aigfs,MAE_C,409,36,14,1.34472,,,,
+Oceania,D,4,T,main,gefs,MAE_C,409,36,14,1.53691078,,,,
+Oceania,D,4,T,main,ifs-hres,MAE_C,409,36,14,1.30383903,,,,
+Oceania,D,4,T,main,aifs-single,MAE_C,409,36,14,1.13694613,,,,
+Oceania,D,4,T,main,cfsv2,MAE_C,409,36,14,1.9442028,,,,
+Oceania,D,4,V,main,climatology,MAE_m_s,224,20,14,2.26552576,,,,
+Oceania,D,4,V,main,gfs,MAE_m_s,224,20,14,2.42454307,,,,
+Oceania,D,4,V,main,aigfs,MAE_m_s,224,20,14,2.21874426,,,,
+Oceania,D,4,V,main,gefs,MAE_m_s,224,20,14,2.28032181,,,,
+Oceania,D,4,V,main,ifs-hres,MAE_m_s,224,20,14,1.97796415,,,,
+Oceania,D,4,V,main,aifs-single,MAE_m_s,224,20,14,1.97438974,,,,
+Oceania,D,4,V,main,cfsv2,MAE_m_s,224,20,14,2.91543869,,,,
+Oceania,D,5,P,main,climatology,TS,36,7,6,0.583333333,0.1,21,0,15
+Oceania,D,5,P,main,gfs,TS,36,7,6,0.655172414,0.1,19,2,8
+Oceania,D,5,P,main,aigfs,TS,36,7,6,0.625,0.1,20,1,11
+Oceania,D,5,P,main,gefs,TS,36,7,6,0.625,0.1,20,1,11
+Oceania,D,5,P,main,ifs-hres,TS,36,7,6,0.677419355,0.1,21,0,10
+Oceania,D,5,P,main,aifs-single,TS,36,7,6,0.636363636,0.1,21,0,12
+Oceania,D,5,T,main,climatology,MAE_C,416,36,15,2.61410383,,,,
+Oceania,D,5,T,main,gfs,MAE_C,416,36,15,1.49410931,,,,
+Oceania,D,5,T,main,aigfs,MAE_C,416,36,15,1.38200946,,,,
+Oceania,D,5,T,main,gefs,MAE_C,416,36,15,1.54011164,,,,
+Oceania,D,5,T,main,ifs-hres,MAE_C,416,36,15,1.33463743,,,,
+Oceania,D,5,T,main,aifs-single,MAE_C,416,36,15,1.13648876,,,,
+Oceania,D,5,T,main,cfsv2,MAE_C,416,36,15,1.99446572,,,,
+Oceania,D,5,V,main,climatology,MAE_m_s,239,21,14,2.3807166,,,,
+Oceania,D,5,V,main,gfs,MAE_m_s,239,21,14,2.56229248,,,,
+Oceania,D,5,V,main,aigfs,MAE_m_s,239,21,14,2.29814698,,,,
+Oceania,D,5,V,main,gefs,MAE_m_s,239,21,14,2.30726391,,,,
+Oceania,D,5,V,main,ifs-hres,MAE_m_s,239,21,14,2.0315234,,,,
+Oceania,D,5,V,main,aifs-single,MAE_m_s,239,21,14,1.9684001,,,,
+Oceania,D,5,V,main,cfsv2,MAE_m_s,239,21,14,3.0659678,,,,
+Oceania,D,6,P,main,climatology,TS,41,6,7,0.463414634,0.1,19,0,22
+Oceania,D,6,P,main,gfs,TS,41,6,7,0.483870968,0.1,15,4,12
+Oceania,D,6,P,main,aigfs,TS,41,6,7,0.545454545,0.1,18,1,14
+Oceania,D,6,P,main,gefs,TS,41,6,7,0.5,0.1,18,1,17
+Oceania,D,6,P,main,ifs-hres,TS,41,6,7,0.5625,0.1,18,1,13
+Oceania,D,6,P,main,aifs-single,TS,41,6,7,0.575757576,0.1,19,0,14
+Oceania,D,6,T,main,climatology,MAE_C,406,36,15,2.59531832,,,,
+Oceania,D,6,T,main,gfs,MAE_C,406,36,15,1.68263257,,,,
+Oceania,D,6,T,main,aigfs,MAE_C,406,36,15,1.64603685,,,,
+Oceania,D,6,T,main,gefs,MAE_C,406,36,15,1.75985389,,,,
+Oceania,D,6,T,main,ifs-hres,MAE_C,406,36,15,1.49488733,,,,
+Oceania,D,6,T,main,aifs-single,MAE_C,406,36,15,1.36599918,,,,
+Oceania,D,6,T,main,cfsv2,MAE_C,406,36,15,2.25923064,,,,
+Oceania,D,6,V,main,climatology,MAE_m_s,194,20,14,2.40313315,,,,
+Oceania,D,6,V,main,gfs,MAE_m_s,194,20,14,2.32416416,,,,
+Oceania,D,6,V,main,aigfs,MAE_m_s,194,20,14,2.23886722,,,,
+Oceania,D,6,V,main,gefs,MAE_m_s,194,20,14,2.12754218,,,,
+Oceania,D,6,V,main,ifs-hres,MAE_m_s,194,20,14,1.85659498,,,,
+Oceania,D,6,V,main,aifs-single,MAE_m_s,194,20,14,1.83031456,,,,
+Oceania,D,6,V,main,cfsv2,MAE_m_s,194,20,14,2.91470741,,,,
+Oceania,D,7,P,main,climatology,TS,37,6,7,0.594594595,0.1,22,0,15
+Oceania,D,7,P,main,gfs,TS,37,6,7,0.678571429,0.1,19,3,6
+Oceania,D,7,P,main,aigfs,TS,37,6,7,0.65625,0.1,21,1,10
+Oceania,D,7,P,main,gefs,TS,37,6,7,0.611111111,0.1,22,0,14
+Oceania,D,7,P,main,ifs-hres,TS,37,6,7,0.7,0.1,21,1,8
+Oceania,D,7,P,main,aifs-single,TS,37,6,7,0.65625,0.1,21,1,10
+Oceania,D,7,T,main,climatology,MAE_C,276,36,10,2.57052869,,,,
+Oceania,D,7,T,main,gfs,MAE_C,276,36,10,1.77657774,,,,
+Oceania,D,7,T,main,aigfs,MAE_C,276,36,10,1.7707214,,,,
+Oceania,D,7,T,main,gefs,MAE_C,276,36,10,1.79433918,,,,
+Oceania,D,7,T,main,ifs-hres,MAE_C,276,36,10,1.64581512,,,,
+Oceania,D,7,T,main,aifs-single,MAE_C,276,36,10,1.40158143,,,,
+Oceania,D,7,T,main,cfsv2,MAE_C,276,36,10,2.1192014,,,,
+Oceania,D,7,V,main,climatology,MAE_m_s,148,20,10,2.41740418,,,,
+Oceania,D,7,V,main,gfs,MAE_m_s,148,20,10,2.65144336,,,,
+Oceania,D,7,V,main,aigfs,MAE_m_s,148,20,10,2.44712358,,,,
+Oceania,D,7,V,main,gefs,MAE_m_s,148,20,10,2.32758919,,,,
+Oceania,D,7,V,main,ifs-hres,MAE_m_s,148,20,10,2.08814395,,,,
+Oceania,D,7,V,main,aifs-single,MAE_m_s,148,20,10,1.9574008,,,,
+Oceania,D,7,V,main,cfsv2,MAE_m_s,148,20,10,2.80046067,,,,
+Oceania,D,8,P,main,climatology,TS,37,7,6,0.621621622,0.1,23,0,14
+Oceania,D,8,P,main,gfs,TS,37,7,6,0.5625,0.1,18,5,9
+Oceania,D,8,P,main,aigfs,TS,37,7,6,0.647058824,0.1,22,1,11
+Oceania,D,8,P,main,gefs,TS,37,7,6,0.621621622,0.1,23,0,14
+Oceania,D,8,P,main,ifs-hres,TS,37,7,6,0.571428571,0.1,20,3,12
+Oceania,D,8,P,main,aifs-single,TS,37,7,6,0.676470588,0.1,23,0,11
+Oceania,D,8,T,main,climatology,MAE_C,271,36,10,2.62926198,,,,
+Oceania,D,8,T,main,gfs,MAE_C,271,36,10,1.81095444,,,,
+Oceania,D,8,T,main,aigfs,MAE_C,271,36,10,1.65737596,,,,
+Oceania,D,8,T,main,gefs,MAE_C,271,36,10,1.75770807,,,,
+Oceania,D,8,T,main,ifs-hres,MAE_C,271,36,10,1.70979297,,,,
+Oceania,D,8,T,main,aifs-single,MAE_C,271,36,10,1.45612601,,,,
+Oceania,D,8,T,main,cfsv2,MAE_C,271,36,10,2.33824334,,,,
+Oceania,D,8,V,main,climatology,MAE_m_s,156,20,9,2.4158566,,,,
+Oceania,D,8,V,main,gfs,MAE_m_s,156,20,9,2.67552723,,,,
+Oceania,D,8,V,main,aigfs,MAE_m_s,156,20,9,2.52173347,,,,
+Oceania,D,8,V,main,gefs,MAE_m_s,156,20,9,2.31339379,,,,
+Oceania,D,8,V,main,ifs-hres,MAE_m_s,156,20,9,2.16022885,,,,
+Oceania,D,8,V,main,aifs-single,MAE_m_s,156,20,9,2.10642707,,,,
+Oceania,D,8,V,main,cfsv2,MAE_m_s,156,20,9,2.99551738,,,,
+Oceania,D,9,P,main,climatology,TS,41,6,7,0.512195122,0.1,21,0,20
+Oceania,D,9,P,main,gfs,TS,41,6,7,0.558823529,0.1,19,2,13
+Oceania,D,9,P,main,aigfs,TS,41,6,7,0.5625,0.1,18,3,11
+Oceania,D,9,P,main,gefs,TS,41,6,7,0.525,0.1,21,0,19
+Oceania,D,9,P,main,ifs-hres,TS,41,6,7,0.515151515,0.1,17,4,12
+Oceania,D,9,P,main,aifs-single,TS,41,6,7,0.513513514,0.1,19,2,16
+Oceania,D,9,T,main,climatology,MAE_C,304,36,11,2.57180484,,,,
+Oceania,D,9,T,main,gfs,MAE_C,304,36,11,1.99754024,,,,
+Oceania,D,9,T,main,aigfs,MAE_C,304,36,11,1.80282974,,,,
+Oceania,D,9,T,main,gefs,MAE_C,304,36,11,1.93543115,,,,
+Oceania,D,9,T,main,ifs-hres,MAE_C,304,36,11,1.92373862,,,,
+Oceania,D,9,T,main,aifs-single,MAE_C,304,36,11,1.55553116,,,,
+Oceania,D,9,T,main,cfsv2,MAE_C,304,36,11,2.37538171,,,,
+Oceania,D,9,V,main,climatology,MAE_m_s,159,20,11,2.37491354,,,,
+Oceania,D,9,V,main,gfs,MAE_m_s,159,20,11,2.41381607,,,,
+Oceania,D,9,V,main,aigfs,MAE_m_s,159,20,11,2.19787588,,,,
+Oceania,D,9,V,main,gefs,MAE_m_s,159,20,11,2.05527748,,,,
+Oceania,D,9,V,main,ifs-hres,MAE_m_s,159,20,11,2.22771833,,,,
+Oceania,D,9,V,main,aifs-single,MAE_m_s,159,20,11,2.04575413,,,,
+Oceania,D,9,V,main,cfsv2,MAE_m_s,159,20,11,2.71396116,,,,
+Oceania,D,10,P,main,climatology,TS,37,6,7,0.594594595,0.1,22,0,15
+Oceania,D,10,P,main,gfs,TS,37,6,7,0.620689655,0.1,18,4,7
+Oceania,D,10,P,main,aigfs,TS,37,6,7,0.548387097,0.1,17,5,9
+Oceania,D,10,P,main,gefs,TS,37,6,7,0.594594595,0.1,22,0,15
+Oceania,D,10,P,main,ifs-hres,TS,37,6,7,0.636363636,0.1,21,1,11
+Oceania,D,10,P,main,aifs-single,TS,37,6,7,0.588235294,0.1,20,2,12
+Oceania,D,10,T,main,climatology,MAE_C,291,35,10,2.51074656,,,,
+Oceania,D,10,T,main,gfs,MAE_C,291,35,10,2.05041205,,,,
+Oceania,D,10,T,main,aigfs,MAE_C,291,35,10,1.73681637,,,,
+Oceania,D,10,T,main,gefs,MAE_C,291,35,10,1.89425345,,,,
+Oceania,D,10,T,main,ifs-hres,MAE_C,291,35,10,1.88755478,,,,
+Oceania,D,10,T,main,aifs-single,MAE_C,291,35,10,1.56662013,,,,
+Oceania,D,10,T,main,cfsv2,MAE_C,291,35,10,2.24504737,,,,
+Oceania,D,10,V,main,climatology,MAE_m_s,156,21,10,2.26860313,,,,
+Oceania,D,10,V,main,gfs,MAE_m_s,156,21,10,2.61110931,,,,
+Oceania,D,10,V,main,aigfs,MAE_m_s,156,21,10,2.57915583,,,,
+Oceania,D,10,V,main,gefs,MAE_m_s,156,21,10,2.31465399,,,,
+Oceania,D,10,V,main,ifs-hres,MAE_m_s,156,21,10,2.39821058,,,,
+Oceania,D,10,V,main,aifs-single,MAE_m_s,156,21,10,2.28481919,,,,
+Oceania,D,10,V,main,cfsv2,MAE_m_s,156,21,10,2.98005811,,,,
+Oceania,D,11,P,main,climatology,TS,38,7,6,0.578947368,0.1,22,0,16
+Oceania,D,11,P,main,gfs,TS,38,7,6,0.515151515,0.1,17,5,11
+Oceania,D,11,P,main,aigfs,TS,38,7,6,0.689655172,0.1,20,2,7
+Oceania,D,11,P,main,gefs,TS,38,7,6,0.578947368,0.1,22,0,16
+Oceania,D,11,P,main,ifs-hres,TS,38,7,6,0.606060606,0.1,20,2,11
+Oceania,D,11,P,main,aifs-single,TS,38,7,6,0.571428571,0.1,20,2,13
+Oceania,D,11,T,main,climatology,MAE_C,293,36,11,2.71305784,,,,
+Oceania,D,11,T,main,gfs,MAE_C,293,36,11,2.41253682,,,,
+Oceania,D,11,T,main,aigfs,MAE_C,293,36,11,2.00899055,,,,
+Oceania,D,11,T,main,gefs,MAE_C,293,36,11,2.1069952,,,,
+Oceania,D,11,T,main,ifs-hres,MAE_C,293,36,11,2.33530375,,,,
+Oceania,D,11,T,main,aifs-single,MAE_C,293,36,11,1.88632851,,,,
+Oceania,D,11,T,main,cfsv2,MAE_C,293,36,11,2.66943193,,,,
+Oceania,D,11,V,main,climatology,MAE_m_s,169,20,10,2.42204859,,,,
+Oceania,D,11,V,main,gfs,MAE_m_s,169,20,10,2.5444027,,,,
+Oceania,D,11,V,main,aigfs,MAE_m_s,169,20,10,2.70715579,,,,
+Oceania,D,11,V,main,gefs,MAE_m_s,169,20,10,2.31361067,,,,
+Oceania,D,11,V,main,ifs-hres,MAE_m_s,169,20,10,2.57124133,,,,
+Oceania,D,11,V,main,aifs-single,MAE_m_s,169,20,10,2.50352663,,,,
+Oceania,D,11,V,main,cfsv2,MAE_m_s,169,20,10,2.98765004,,,,
+Oceania,D,12,P,main,climatology,TS,40,6,7,0.55,0.1,22,0,18
+Oceania,D,12,P,main,gfs,TS,40,6,7,0.529411765,0.1,18,4,12
+Oceania,D,12,P,main,aigfs,TS,40,6,7,0.666666667,0.1,22,0,11
+Oceania,D,12,P,main,gefs,TS,40,6,7,0.55,0.1,22,0,18
+Oceania,D,12,P,main,ifs-hres,TS,40,6,7,0.575757576,0.1,19,3,11
+Oceania,D,12,P,main,aifs-single,TS,40,6,7,0.583333333,0.1,21,1,14
+Oceania,D,12,T,main,climatology,MAE_C,311,36,11,2.56538583,,,,
+Oceania,D,12,T,main,gfs,MAE_C,311,36,11,2.31000986,,,,
+Oceania,D,12,T,main,aigfs,MAE_C,311,36,11,2.17126243,,,,
+Oceania,D,12,T,main,gefs,MAE_C,311,36,11,2.01538956,,,,
+Oceania,D,12,T,main,ifs-hres,MAE_C,311,36,11,2.24550932,,,,
+Oceania,D,12,T,main,aifs-single,MAE_C,311,36,11,1.95514773,,,,
+Oceania,D,12,T,main,cfsv2,MAE_C,311,36,11,2.47482064,,,,
+Oceania,D,12,V,main,climatology,MAE_m_s,159,20,11,2.55415601,,,,
+Oceania,D,12,V,main,gfs,MAE_m_s,159,20,11,2.6120622,,,,
+Oceania,D,12,V,main,aigfs,MAE_m_s,159,20,11,2.51554274,,,,
+Oceania,D,12,V,main,gefs,MAE_m_s,159,20,11,2.29959778,,,,
+Oceania,D,12,V,main,ifs-hres,MAE_m_s,159,20,11,2.26068592,,,,
+Oceania,D,12,V,main,aifs-single,MAE_m_s,159,20,11,2.3193748,,,,
+Oceania,D,12,V,main,cfsv2,MAE_m_s,159,20,11,2.58453423,,,,
+Oceania,D,13,P,main,climatology,TS,39,6,7,0.538461538,0.1,21,0,18
+Oceania,D,13,P,main,gfs,TS,39,6,7,0.542857143,0.1,19,2,14
+Oceania,D,13,P,main,aigfs,TS,39,6,7,0.529411765,0.1,18,3,13
+Oceania,D,13,P,main,gefs,TS,39,6,7,0.538461538,0.1,21,0,18
+Oceania,D,13,P,main,ifs-hres,TS,39,6,7,0.514285714,0.1,18,3,14
+Oceania,D,13,P,main,aifs-single,TS,39,6,7,0.527777778,0.1,19,2,15
+Oceania,D,13,T,main,climatology,MAE_C,291,36,10,2.45587462,,,,
+Oceania,D,13,T,main,gfs,MAE_C,291,36,10,2.4743132,,,,
+Oceania,D,13,T,main,aigfs,MAE_C,291,36,10,2.26564761,,,,
+Oceania,D,13,T,main,gefs,MAE_C,291,36,10,2.14936415,,,,
+Oceania,D,13,T,main,ifs-hres,MAE_C,291,36,10,2.21065325,,,,
+Oceania,D,13,T,main,aifs-single,MAE_C,291,36,10,1.99482454,,,,
+Oceania,D,13,T,main,cfsv2,MAE_C,291,36,10,2.73530995,,,,
+Oceania,D,13,V,main,climatology,MAE_m_s,157,20,10,2.31308559,,,,
+Oceania,D,13,V,main,gfs,MAE_m_s,157,20,10,2.41501143,,,,
+Oceania,D,13,V,main,aigfs,MAE_m_s,157,20,10,2.42926055,,,,
+Oceania,D,13,V,main,gefs,MAE_m_s,157,20,10,2.46161541,,,,
+Oceania,D,13,V,main,ifs-hres,MAE_m_s,157,20,10,2.51992437,,,,
+Oceania,D,13,V,main,aifs-single,MAE_m_s,157,20,10,2.43230665,,,,
+Oceania,D,13,V,main,cfsv2,MAE_m_s,157,20,10,2.76516852,,,,
+Oceania,D,14,P,main,climatology,TS,37,7,6,0.513513514,0.1,19,0,18
+Oceania,D,14,P,main,gfs,TS,37,7,6,0.53125,0.1,17,2,13
+Oceania,D,14,P,main,aigfs,TS,37,7,6,0.53125,0.1,17,2,13
+Oceania,D,14,P,main,gefs,TS,37,7,6,0.513513514,0.1,19,0,18
+Oceania,D,14,P,main,ifs-hres,TS,37,7,6,0.5625,0.1,18,1,13
+Oceania,D,14,P,main,aifs-single,TS,37,7,6,0.470588235,0.1,16,3,15
+Oceania,D,14,T,main,climatology,MAE_C,283,36,11,2.65799415,,,,
+Oceania,D,14,T,main,gfs,MAE_C,283,36,11,2.38260762,,,,
+Oceania,D,14,T,main,aigfs,MAE_C,283,36,11,2.08203331,,,,
+Oceania,D,14,T,main,gefs,MAE_C,283,36,11,2.26214745,,,,
+Oceania,D,14,T,main,ifs-hres,MAE_C,283,36,11,2.26467497,,,,
+Oceania,D,14,T,main,aifs-single,MAE_C,283,36,11,1.99789729,,,,
+Oceania,D,14,T,main,cfsv2,MAE_C,283,36,11,2.89088141,,,,
+Oceania,D,14,V,main,climatology,MAE_m_s,170,20,10,2.40304116,,,,
+Oceania,D,14,V,main,gfs,MAE_m_s,170,20,10,2.58591461,,,,
+Oceania,D,14,V,main,aigfs,MAE_m_s,170,20,10,2.61345845,,,,
+Oceania,D,14,V,main,gefs,MAE_m_s,170,20,10,2.32474816,,,,
+Oceania,D,14,V,main,ifs-hres,MAE_m_s,170,20,10,2.63571871,,,,
+Oceania,D,14,V,main,aifs-single,MAE_m_s,170,20,10,2.48238611,,,,
+Oceania,D,14,V,main,cfsv2,MAE_m_s,170,20,10,2.94826129,,,,
+Oceania,D,15,P,main,climatology,TS,47,6,8,0.510638298,0.1,24,0,23
+Oceania,D,15,P,main,gfs,TS,47,6,8,0.567567568,0.1,21,3,13
+Oceania,D,15,P,main,aigfs,TS,47,6,8,0.431818182,0.1,19,5,20
+Oceania,D,15,P,main,gefs,TS,47,6,8,0.510638298,0.1,24,0,23
+Oceania,D,15,P,main,ifs-hres,TS,47,6,8,0.525,0.1,21,3,16
+Oceania,D,15,P,main,aifs-single,TS,47,6,8,0.512195122,0.1,21,3,17
+Oceania,D,15,T,main,climatology,MAE_C,294,36,11,2.55345126,,,,
+Oceania,D,15,T,main,gfs,MAE_C,294,36,11,2.38659223,,,,
+Oceania,D,15,T,main,aigfs,MAE_C,294,36,11,2.37396414,,,,
+Oceania,D,15,T,main,gefs,MAE_C,294,36,11,2.179727,,,,
+Oceania,D,15,T,main,ifs-hres,MAE_C,294,36,11,2.33333883,,,,
+Oceania,D,15,T,main,aifs-single,MAE_C,294,36,11,2.16676624,,,,
+Oceania,D,15,T,main,cfsv2,MAE_C,294,36,11,2.69039699,,,,
+Oceania,D,15,V,main,climatology,MAE_m_s,172,20,11,2.46090231,,,,
+Oceania,D,15,V,main,gfs,MAE_m_s,172,20,11,2.63729694,,,,
+Oceania,D,15,V,main,aigfs,MAE_m_s,172,20,11,2.42483616,,,,
+Oceania,D,15,V,main,gefs,MAE_m_s,172,20,11,2.26464491,,,,
+Oceania,D,15,V,main,ifs-hres,MAE_m_s,172,20,11,2.48956241,,,,
+Oceania,D,15,V,main,aifs-single,MAE_m_s,172,20,11,2.42345301,,,,
+Oceania,D,15,V,main,cfsv2,MAE_m_s,172,20,11,2.95912249,,,,
+Oceania,W,1,P,main,climatology,TS,7,4,3,1,0.1,7,0,0
+Oceania,W,1,P,main,gfs,TS,7,4,3,1,0.1,7,0,0
+Oceania,W,1,P,main,aigfs,TS,7,4,3,1,0.1,7,0,0
+Oceania,W,1,P,main,gefs,TS,7,4,3,1,0.1,7,0,0
+Oceania,W,1,P,main,ifs-hres,TS,7,4,3,1,0.1,7,0,0
+Oceania,W,1,P,main,aifs-single,TS,7,4,3,1,0.1,7,0,0
+Oceania,W,1,P,extended,climatology,TS,12,5,3,1,0.1,12,0,0
+Oceania,W,1,P,extended,gfs,TS,12,5,3,1,0.1,12,0,0
+Oceania,W,1,P,extended,aigfs,TS,12,5,3,1,0.1,12,0,0
+Oceania,W,1,P,extended,gefs,TS,12,5,3,1,0.1,12,0,0
+Oceania,W,1,P,extended,aifs-single,TS,12,5,3,1,0.1,12,0,0
+Oceania,W,1,T,main,climatology,MAE_C,220,32,9,2.13070205,,,,
+Oceania,W,1,T,main,gfs,MAE_C,220,32,9,1.28101442,,,,
+Oceania,W,1,T,main,aigfs,MAE_C,220,32,9,1.23909647,,,,
+Oceania,W,1,T,main,gefs,MAE_C,220,32,9,1.4047255,,,,
+Oceania,W,1,T,main,ifs-hres,MAE_C,220,32,9,1.11511015,,,,
+Oceania,W,1,T,main,aifs-single,MAE_C,220,32,9,0.948619745,,,,
+Oceania,W,1,T,main,cfsv2,MAE_C,220,32,9,1.65090044,,,,
+Oceania,W,1,V,main,climatology,MAE_m_s,128,17,9,2.25198089,,,,
+Oceania,W,1,V,main,gfs,MAE_m_s,128,17,9,2.42291234,,,,
+Oceania,W,1,V,main,aigfs,MAE_m_s,128,17,9,2.2145588,,,,
+Oceania,W,1,V,main,gefs,MAE_m_s,128,17,9,2.16576575,,,,
+Oceania,W,1,V,main,ifs-hres,MAE_m_s,128,17,9,1.87188173,,,,
+Oceania,W,1,V,main,aifs-single,MAE_m_s,128,17,9,1.92608716,,,,
+Oceania,W,1,V,main,cfsv2,MAE_m_s,128,17,9,2.57754464,,,,
+Oceania,W,2,P,main,climatology,TS,11,6,2,1,0.1,11,0,0
+Oceania,W,2,P,main,gfs,TS,11,6,2,1,0.1,11,0,0
+Oceania,W,2,P,main,aigfs,TS,11,6,2,1,0.1,11,0,0
+Oceania,W,2,P,main,gefs,TS,11,6,2,1,0.1,11,0,0
+Oceania,W,2,P,main,ifs-hres,TS,11,6,2,1,0.1,11,0,0
+Oceania,W,2,P,main,aifs-single,TS,11,6,2,1,0.1,11,0,0
+Oceania,W,2,T,main,climatology,MAE_C,257,32,10,2.05742817,,,,
+Oceania,W,2,T,main,gfs,MAE_C,257,32,10,1.6622681,,,,
+Oceania,W,2,T,main,aigfs,MAE_C,257,32,10,1.51112934,,,,
+Oceania,W,2,T,main,gefs,MAE_C,257,32,10,1.6142394,,,,
+Oceania,W,2,T,main,ifs-hres,MAE_C,257,32,10,1.54341437,,,,
+Oceania,W,2,T,main,aifs-single,MAE_C,257,32,10,1.27258078,,,,
+Oceania,W,2,T,main,cfsv2,MAE_C,257,32,10,1.91935023,,,,
+Oceania,W,2,V,main,climatology,MAE_m_s,149,17,10,2.24533626,,,,
+Oceania,W,2,V,main,gfs,MAE_m_s,149,17,10,2.22192608,,,,
+Oceania,W,2,V,main,aigfs,MAE_m_s,149,17,10,2.26213304,,,,
+Oceania,W,2,V,main,gefs,MAE_m_s,149,17,10,2.25979016,,,,
+Oceania,W,2,V,main,ifs-hres,MAE_m_s,149,17,10,2.08936991,,,,
+Oceania,W,2,V,main,aifs-single,MAE_m_s,149,17,10,2.07915094,,,,
+Oceania,W,2,V,main,cfsv2,MAE_m_s,149,17,10,2.45483208,,,,
+Oceania,W,3,P,main,climatology,TS,11,6,2,1,0.1,11,0,0
+Oceania,W,3,P,main,gefs,TS,11,6,2,1,0.1,11,0,0
+Oceania,W,3,T,main,climatology,MAE_C,180,33,8,2.14185582,,,,
+Oceania,W,3,T,main,gefs,MAE_C,180,33,8,1.62273916,,,,
+Oceania,W,3,T,main,cfsv2,MAE_C,180,33,8,2.0419191,,,,
+Oceania,W,3,V,main,climatology,MAE_m_s,109,17,8,2.26982942,,,,
+Oceania,W,3,V,main,gefs,MAE_m_s,109,17,8,2.05421306,,,,
+Oceania,W,3,V,main,cfsv2,MAE_m_s,109,17,8,2.17533058,,,,
+Oceania,W,4,P,main,climatology,TS,14,5,3,1,0.1,14,0,0
+Oceania,W,4,P,main,gefs,TS,14,5,3,1,0.1,14,0,0
+Oceania,W,4,T,main,climatology,MAE_C,198,32,8,2.09448284,,,,
+Oceania,W,4,T,main,gefs,MAE_C,198,32,8,1.58801168,,,,
+Oceania,W,4,T,main,cfsv2,MAE_C,198,32,8,2.02423745,,,,
+Oceania,W,4,V,main,climatology,MAE_m_s,122,17,8,2.24250747,,,,
+Oceania,W,4,V,main,gefs,MAE_m_s,122,17,8,2.12042267,,,,
+Oceania,W,4,V,main,cfsv2,MAE_m_s,122,17,8,2.44722866,,,,
+Oceania,W,5,P,main,climatology,TS,15,6,3,1,0.1,15,0,0
+Oceania,W,5,P,main,gefs,TS,15,6,3,1,0.1,15,0,0
+Oceania,W,5,T,main,climatology,MAE_C,228,32,9,2.1060491,,,,
+Oceania,W,5,T,main,gefs,MAE_C,228,32,9,1.5150727,,,,
+Oceania,W,5,T,main,cfsv2,MAE_C,228,32,9,2.14820882,,,,
+Oceania,W,5,V,main,climatology,MAE_m_s,131,17,9,2.28871064,,,,
+Oceania,W,5,V,main,gefs,MAE_m_s,131,17,9,2.15129043,,,,
+Oceania,W,5,V,main,cfsv2,MAE_m_s,131,17,9,2.57833406,,,,
+Oceania,W,6,P,main,climatology,TS,11,6,2,1,0.1,11,0,0
+Oceania,W,6,T,main,climatology,MAE_C,180,33,8,2.14185582,,,,
+Oceania,W,6,T,main,cfsv2,MAE_C,180,33,8,2.28844228,,,,
+Oceania,W,6,V,main,climatology,MAE_m_s,109,17,8,2.26982942,,,,
+Oceania,W,6,V,main,cfsv2,MAE_m_s,109,17,8,2.30778149,,,,
+South America,D,1,P,main,climatology,TS,30,5,11,0.428571429,0.1,9,0,12
+South America,D,1,P,main,gfs,TS,30,5,11,0.529411765,0.1,9,0,8
+South America,D,1,P,main,aigfs,TS,30,5,11,0.529411765,0.1,9,0,8
+South America,D,1,P,main,gefs,TS,30,5,11,0.529411765,0.1,9,0,8
+South America,D,1,P,main,ifs-hres,TS,30,5,11,0.6,0.1,9,0,6
+South America,D,1,P,main,aifs-single,TS,30,5,11,0.529411765,0.1,9,0,8
+South America,D,1,T,main,climatology,MAE_C,247,24,16,3.22723253,,,,
+South America,D,1,T,main,gfs,MAE_C,247,24,16,1.43498425,,,,
+South America,D,1,T,main,aigfs,MAE_C,247,24,16,1.40130433,,,,
+South America,D,1,T,main,gefs,MAE_C,247,24,16,1.63598071,,,,
+South America,D,1,T,main,ifs-hres,MAE_C,247,24,16,1.14184887,,,,
+South America,D,1,T,main,aifs-single,MAE_C,247,24,16,1.07003422,,,,
+South America,D,1,T,main,cfsv2,MAE_C,247,24,16,2.26365995,,,,
+South America,D,1,V,main,climatology,MAE_m_s,212,21,16,2.07107773,,,,
+South America,D,1,V,main,gfs,MAE_m_s,212,21,16,1.43504287,,,,
+South America,D,1,V,main,aigfs,MAE_m_s,212,21,16,1.37658673,,,,
+South America,D,1,V,main,gefs,MAE_m_s,212,21,16,1.57164166,,,,
+South America,D,1,V,main,ifs-hres,MAE_m_s,212,21,16,1.30751093,,,,
+South America,D,1,V,main,aifs-single,MAE_m_s,212,21,16,1.40279553,,,,
+South America,D,1,V,main,cfsv2,MAE_m_s,212,21,16,1.5858832,,,,
+South America,D,2,P,main,climatology,TS,35,5,13,0.44,0.1,11,0,14
+South America,D,2,P,main,gfs,TS,35,5,13,0.47826087,0.1,11,0,12
+South America,D,2,P,main,aigfs,TS,35,5,13,0.44,0.1,11,0,14
+South America,D,2,P,main,gefs,TS,35,5,13,0.44,0.1,11,0,14
+South America,D,2,P,main,ifs-hres,TS,35,5,13,0.44,0.1,11,0,14
+South America,D,2,P,main,aifs-single,TS,35,5,13,0.458333333,0.1,11,0,13
+South America,D,2,T,main,climatology,MAE_C,274,24,17,3.13329731,,,,
+South America,D,2,T,main,gfs,MAE_C,274,24,17,1.72238518,,,,
+South America,D,2,T,main,aigfs,MAE_C,274,24,17,1.64215378,,,,
+South America,D,2,T,main,gefs,MAE_C,274,24,17,1.89291017,,,,
+South America,D,2,T,main,ifs-hres,MAE_C,274,24,17,1.37841078,,,,
+South America,D,2,T,main,aifs-single,MAE_C,274,24,17,1.23343266,,,,
+South America,D,2,T,main,cfsv2,MAE_C,274,24,17,2.60373097,,,,
+South America,D,2,T,aurora,climatology,MAE_C,5,5,1,1.74215003,,,,
+South America,D,2,T,aurora,gfs,MAE_C,5,5,1,0.805155519,,,,
+South America,D,2,T,aurora,aigfs,MAE_C,5,5,1,0.795779759,,,,
+South America,D,2,T,aurora,gefs,MAE_C,5,5,1,0.767011349,,,,
+South America,D,2,T,aurora,ifs-hres,MAE_C,5,5,1,0.403485055,,,,
+South America,D,2,T,aurora,aifs-single,MAE_C,5,5,1,0.457290494,,,,
+South America,D,2,T,aurora,cfsv2,MAE_C,5,5,1,0.806069763,,,,
+South America,D,2,T,aurora,aurora,MAE_C,5,5,1,0.40747416,,,,
+South America,D,2,V,main,climatology,MAE_m_s,233,21,17,2.00763854,,,,
+South America,D,2,V,main,gfs,MAE_m_s,233,21,17,1.37276805,,,,
+South America,D,2,V,main,aigfs,MAE_m_s,233,21,17,1.39244001,,,,
+South America,D,2,V,main,gefs,MAE_m_s,233,21,17,1.5411395,,,,
+South America,D,2,V,main,ifs-hres,MAE_m_s,233,21,17,1.23878312,,,,
+South America,D,2,V,main,aifs-single,MAE_m_s,233,21,17,1.43574379,,,,
+South America,D,2,V,main,cfsv2,MAE_m_s,233,21,17,1.75291092,,,,
+South America,D,3,P,main,climatology,TS,33,4,13,0.409090909,0.1,9,0,13
+South America,D,3,P,main,gfs,TS,33,4,13,0.444444444,0.1,8,1,9
+South America,D,3,P,main,aigfs,TS,33,4,13,0.529411765,0.1,9,0,8
+South America,D,3,P,main,gefs,TS,33,4,13,0.473684211,0.1,9,0,10
+South America,D,3,P,main,ifs-hres,TS,33,4,13,0.428571429,0.1,9,0,12
+South America,D,3,P,main,aifs-single,TS,33,4,13,0.5,0.1,9,0,9
+South America,D,3,T,main,climatology,MAE_C,257,24,15,3.09370375,,,,
+South America,D,3,T,main,gfs,MAE_C,257,24,15,1.66416935,,,,
+South America,D,3,T,main,aigfs,MAE_C,257,24,15,1.525919,,,,
+South America,D,3,T,main,gefs,MAE_C,257,24,15,1.87245862,,,,
+South America,D,3,T,main,ifs-hres,MAE_C,257,24,15,1.37223681,,,,
+South America,D,3,T,main,aifs-single,MAE_C,257,24,15,1.21154356,,,,
+South America,D,3,T,main,cfsv2,MAE_C,257,24,15,2.52173207,,,,
+South America,D,3,V,main,climatology,MAE_m_s,210,21,15,1.907252,,,,
+South America,D,3,V,main,gfs,MAE_m_s,210,21,15,1.30308706,,,,
+South America,D,3,V,main,aigfs,MAE_m_s,210,21,15,1.23480066,,,,
+South America,D,3,V,main,gefs,MAE_m_s,210,21,15,1.41789432,,,,
+South America,D,3,V,main,ifs-hres,MAE_m_s,210,21,15,1.14826184,,,,
+South America,D,3,V,main,aifs-single,MAE_m_s,210,21,15,1.3123575,,,,
+South America,D,3,V,main,cfsv2,MAE_m_s,210,21,15,1.65792624,,,,
+South America,D,4,P,main,climatology,TS,33,4,13,0.454545455,0.1,10,0,12
+South America,D,4,P,main,gfs,TS,33,4,13,0.526315789,0.1,10,0,9
+South America,D,4,P,main,aigfs,TS,33,4,13,0.454545455,0.1,10,0,12
+South America,D,4,P,main,gefs,TS,33,4,13,0.454545455,0.1,10,0,12
+South America,D,4,P,main,ifs-hres,TS,33,4,13,0.473684211,0.1,9,1,9
+South America,D,4,P,main,aifs-single,TS,33,4,13,0.454545455,0.1,10,0,12
+South America,D,4,T,main,climatology,MAE_C,260,24,14,3.25427877,,,,
+South America,D,4,T,main,gfs,MAE_C,260,24,14,1.72368448,,,,
+South America,D,4,T,main,aigfs,MAE_C,260,24,14,1.58511626,,,,
+South America,D,4,T,main,gefs,MAE_C,260,24,14,1.85563621,,,,
+South America,D,4,T,main,ifs-hres,MAE_C,260,24,14,1.39203476,,,,
+South America,D,4,T,main,aifs-single,MAE_C,260,24,14,1.2449149,,,,
+South America,D,4,T,main,cfsv2,MAE_C,260,24,14,2.50846761,,,,
+South America,D,4,V,main,climatology,MAE_m_s,227,21,14,2.00417894,,,,
+South America,D,4,V,main,gfs,MAE_m_s,227,21,14,1.32221445,,,,
+South America,D,4,V,main,aigfs,MAE_m_s,227,21,14,1.28555169,,,,
+South America,D,4,V,main,gefs,MAE_m_s,227,21,14,1.46212999,,,,
+South America,D,4,V,main,ifs-hres,MAE_m_s,227,21,14,1.13311207,,,,
+South America,D,4,V,main,aifs-single,MAE_m_s,227,21,14,1.2179512,,,,
+South America,D,4,V,main,cfsv2,MAE_m_s,227,21,14,1.65942942,,,,
+South America,D,5,P,main,climatology,TS,32,5,12,0.347826087,0.1,8,0,15
+South America,D,5,P,main,gfs,TS,32,5,12,0.4,0.1,8,0,12
+South America,D,5,P,main,aigfs,TS,32,5,12,0.363636364,0.1,8,0,14
+South America,D,5,P,main,gefs,TS,32,5,12,0.363636364,0.1,8,0,14
+South America,D,5,P,main,ifs-hres,TS,32,5,12,0.318181818,0.1,7,1,14
+South America,D,5,P,main,aifs-single,TS,32,5,12,0.363636364,0.1,8,0,14
+South America,D,5,T,main,climatology,MAE_C,265,24,14,3.31399741,,,,
+South America,D,5,T,main,gfs,MAE_C,265,24,14,1.92322748,,,,
+South America,D,5,T,main,aigfs,MAE_C,265,24,14,1.64886418,,,,
+South America,D,5,T,main,gefs,MAE_C,265,24,14,1.95436083,,,,
+South America,D,5,T,main,ifs-hres,MAE_C,265,24,14,1.57787,,,,
+South America,D,5,T,main,aifs-single,MAE_C,265,24,14,1.38414621,,,,
+South America,D,5,T,main,cfsv2,MAE_C,265,24,14,2.93126721,,,,
+South America,D,5,V,main,climatology,MAE_m_s,220,21,14,2.16896275,,,,
+South America,D,5,V,main,gfs,MAE_m_s,220,21,14,1.46169681,,,,
+South America,D,5,V,main,aigfs,MAE_m_s,220,21,14,1.47101032,,,,
+South America,D,5,V,main,gefs,MAE_m_s,220,21,14,1.55321276,,,,
+South America,D,5,V,main,ifs-hres,MAE_m_s,220,21,14,1.31685608,,,,
+South America,D,5,V,main,aifs-single,MAE_m_s,220,21,14,1.40626575,,,,
+South America,D,5,V,main,cfsv2,MAE_m_s,220,21,14,1.81325189,,,,
+South America,D,6,P,main,climatology,TS,30,4,12,0.4,0.1,8,0,12
+South America,D,6,P,main,gfs,TS,30,4,12,0.470588235,0.1,8,0,9
+South America,D,6,P,main,aigfs,TS,30,4,12,0.368421053,0.1,7,1,11
+South America,D,6,P,main,gefs,TS,30,4,12,0.421052632,0.1,8,0,11
+South America,D,6,P,main,ifs-hres,TS,30,4,12,0.533333333,0.1,8,0,7
+South America,D,6,P,main,aifs-single,TS,30,4,12,0.470588235,0.1,8,0,9
+South America,D,6,T,main,climatology,MAE_C,245,23,14,3.19811709,,,,
+South America,D,6,T,main,gfs,MAE_C,245,23,14,1.74902666,,,,
+South America,D,6,T,main,aigfs,MAE_C,245,23,14,1.46254165,,,,
+South America,D,6,T,main,gefs,MAE_C,245,23,14,1.90614304,,,,
+South America,D,6,T,main,ifs-hres,MAE_C,245,23,14,1.50719568,,,,
+South America,D,6,T,main,aifs-single,MAE_C,245,23,14,1.33371291,,,,
+South America,D,6,T,main,cfsv2,MAE_C,245,23,14,2.72600833,,,,
+South America,D,6,V,main,climatology,MAE_m_s,197,20,14,1.97816939,,,,
+South America,D,6,V,main,gfs,MAE_m_s,197,20,14,1.37794983,,,,
+South America,D,6,V,main,aigfs,MAE_m_s,197,20,14,1.23190623,,,,
+South America,D,6,V,main,gefs,MAE_m_s,197,20,14,1.39269751,,,,
+South America,D,6,V,main,ifs-hres,MAE_m_s,197,20,14,1.18411138,,,,
+South America,D,6,V,main,aifs-single,MAE_m_s,197,20,14,1.31383621,,,,
+South America,D,6,V,main,cfsv2,MAE_m_s,197,20,14,1.66628309,,,,
+South America,D,7,P,main,climatology,TS,21,5,8,0.307692308,0.1,4,0,9
+South America,D,7,P,main,gfs,TS,21,5,8,0.333333333,0.1,4,0,8
+South America,D,7,P,main,aigfs,TS,21,5,8,0.307692308,0.1,4,0,9
+South America,D,7,P,main,gefs,TS,21,5,8,0.307692308,0.1,4,0,9
+South America,D,7,P,main,ifs-hres,TS,21,5,8,0.333333333,0.1,4,0,8
+South America,D,7,P,main,aifs-single,TS,21,5,8,0.4,0.1,4,0,6
+South America,D,7,T,main,climatology,MAE_C,164,24,10,3.24614346,,,,
+South America,D,7,T,main,gfs,MAE_C,164,24,10,1.8195335,,,,
+South America,D,7,T,main,aigfs,MAE_C,164,24,10,1.76101163,,,,
+South America,D,7,T,main,gefs,MAE_C,164,24,10,1.93181436,,,,
+South America,D,7,T,main,ifs-hres,MAE_C,164,24,10,1.53347964,,,,
+South America,D,7,T,main,aifs-single,MAE_C,164,24,10,1.44942529,,,,
+South America,D,7,T,main,cfsv2,MAE_C,164,24,10,2.50357738,,,,
+South America,D,7,V,main,climatology,MAE_m_s,144,21,10,2.00879055,,,,
+South America,D,7,V,main,gfs,MAE_m_s,144,21,10,1.55921902,,,,
+South America,D,7,V,main,aigfs,MAE_m_s,144,21,10,1.50050902,,,,
+South America,D,7,V,main,gefs,MAE_m_s,144,21,10,1.63474514,,,,
+South America,D,7,V,main,ifs-hres,MAE_m_s,144,21,10,1.39565677,,,,
+South America,D,7,V,main,aifs-single,MAE_m_s,144,21,10,1.34566473,,,,
+South America,D,7,V,main,cfsv2,MAE_m_s,144,21,10,1.95864392,,,,
+South America,D,8,P,main,climatology,TS,21,5,8,0.307692308,0.1,4,0,9
+South America,D,8,P,main,gfs,TS,21,5,8,0.363636364,0.1,4,0,7
+South America,D,8,P,main,aigfs,TS,21,5,8,0.4,0.1,4,0,6
+South America,D,8,P,main,gefs,TS,21,5,8,0.307692308,0.1,4,0,9
+South America,D,8,P,main,ifs-hres,TS,21,5,8,0.307692308,0.1,4,0,9
+South America,D,8,P,main,aifs-single,TS,21,5,8,0.333333333,0.1,4,0,8
+South America,D,8,T,main,climatology,MAE_C,175,24,9,3.23828913,,,,
+South America,D,8,T,main,gfs,MAE_C,175,24,9,2.07779045,,,,
+South America,D,8,T,main,aigfs,MAE_C,175,24,9,1.75067235,,,,
+South America,D,8,T,main,gefs,MAE_C,175,24,9,2.06730515,,,,
+South America,D,8,T,main,ifs-hres,MAE_C,175,24,9,1.68077716,,,,
+South America,D,8,T,main,aifs-single,MAE_C,175,24,9,1.64695464,,,,
+South America,D,8,T,main,cfsv2,MAE_C,175,24,9,2.79975711,,,,
+South America,D,8,V,main,climatology,MAE_m_s,142,21,9,2.0582399,,,,
+South America,D,8,V,main,gfs,MAE_m_s,142,21,9,1.41393621,,,,
+South America,D,8,V,main,aigfs,MAE_m_s,142,21,9,1.46039781,,,,
+South America,D,8,V,main,gefs,MAE_m_s,142,21,9,1.65884855,,,,
+South America,D,8,V,main,ifs-hres,MAE_m_s,142,21,9,1.37331114,,,,
+South America,D,8,V,main,aifs-single,MAE_m_s,142,21,9,1.36255332,,,,
+South America,D,8,V,main,cfsv2,MAE_m_s,142,21,9,2.07346356,,,,
+South America,D,9,P,main,climatology,TS,26,4,10,0.5,0.1,8,0,8
+South America,D,9,P,main,gfs,TS,26,4,10,0.384615385,0.1,5,3,5
+South America,D,9,P,main,aigfs,TS,26,4,10,0.4,0.1,6,2,7
+South America,D,9,P,main,gefs,TS,26,4,10,0.5,0.1,8,0,8
+South America,D,9,P,main,ifs-hres,TS,26,4,10,0.428571429,0.1,6,2,6
+South America,D,9,P,main,aifs-single,TS,26,4,10,0.533333333,0.1,8,0,7
+South America,D,9,T,main,climatology,MAE_C,194,23,11,3.07715943,,,,
+South America,D,9,T,main,gfs,MAE_C,194,23,11,1.99640078,,,,
+South America,D,9,T,main,aigfs,MAE_C,194,23,11,1.68250398,,,,
+South America,D,9,T,main,gefs,MAE_C,194,23,11,2.03466615,,,,
+South America,D,9,T,main,ifs-hres,MAE_C,194,23,11,1.63050945,,,,
+South America,D,9,T,main,aifs-single,MAE_C,194,23,11,1.58894181,,,,
+South America,D,9,T,main,cfsv2,MAE_C,194,23,11,2.62389869,,,,
+South America,D,9,V,main,climatology,MAE_m_s,160,20,11,1.92409954,,,,
+South America,D,9,V,main,gfs,MAE_m_s,160,20,11,1.35514273,,,,
+South America,D,9,V,main,aigfs,MAE_m_s,160,20,11,1.30781433,,,,
+South America,D,9,V,main,gefs,MAE_m_s,160,20,11,1.48068622,,,,
+South America,D,9,V,main,ifs-hres,MAE_m_s,160,20,11,1.26022603,,,,
+South America,D,9,V,main,aifs-single,MAE_m_s,160,20,11,1.213027,,,,
+South America,D,9,V,main,cfsv2,MAE_m_s,160,20,11,1.81959655,,,,
+South America,D,10,P,main,climatology,TS,20,4,8,0.230769231,0.1,3,0,10
+South America,D,10,P,main,gfs,TS,20,4,8,0.0833333333,0.1,1,2,9
+South America,D,10,P,main,aigfs,TS,20,4,8,0.181818182,0.1,2,1,8
+South America,D,10,P,main,gefs,TS,20,4,8,0.230769231,0.1,3,0,10
+South America,D,10,P,main,ifs-hres,TS,20,4,8,0.3,0.1,3,0,7
+South America,D,10,P,main,aifs-single,TS,20,4,8,0.181818182,0.1,2,1,8
+South America,D,10,T,main,climatology,MAE_C,181,24,10,3.24437942,,,,
+South America,D,10,T,main,gfs,MAE_C,181,24,10,2.17887485,,,,
+South America,D,10,T,main,aigfs,MAE_C,181,24,10,1.98689797,,,,
+South America,D,10,T,main,gefs,MAE_C,181,24,10,2.1373278,,,,
+South America,D,10,T,main,ifs-hres,MAE_C,181,24,10,1.85979635,,,,
+South America,D,10,T,main,aifs-single,MAE_C,181,24,10,1.74771031,,,,
+South America,D,10,T,main,cfsv2,MAE_C,181,24,10,2.61540899,,,,
+South America,D,10,V,main,climatology,MAE_m_s,156,21,10,1.91692792,,,,
+South America,D,10,V,main,gfs,MAE_m_s,156,21,10,1.46757876,,,,
+South America,D,10,V,main,aigfs,MAE_m_s,156,21,10,1.37860077,,,,
+South America,D,10,V,main,gefs,MAE_m_s,156,21,10,1.55242068,,,,
+South America,D,10,V,main,ifs-hres,MAE_m_s,156,21,10,1.35136638,,,,
+South America,D,10,V,main,aifs-single,MAE_m_s,156,21,10,1.28315361,,,,
+South America,D,10,V,main,cfsv2,MAE_m_s,156,21,10,1.80101557,,,,
+South America,D,11,P,main,climatology,TS,26,5,9,0.352941176,0.1,6,0,11
+South America,D,11,P,main,gfs,TS,26,5,9,0.416666667,0.1,5,1,6
+South America,D,11,P,main,aigfs,TS,26,5,9,0.333333333,0.1,5,1,9
+South America,D,11,P,main,gefs,TS,26,5,9,0.352941176,0.1,6,0,11
+South America,D,11,P,main,ifs-hres,TS,26,5,9,0.375,0.1,6,0,10
+South America,D,11,P,main,aifs-single,TS,26,5,9,0.428571429,0.1,6,0,8
+South America,D,11,T,main,climatology,MAE_C,194,24,10,3.31635607,,,,
+South America,D,11,T,main,gfs,MAE_C,194,24,10,2.31438914,,,,
+South America,D,11,T,main,aigfs,MAE_C,194,24,10,2.04461506,,,,
+South America,D,11,T,main,gefs,MAE_C,194,24,10,2.16403091,,,,
+South America,D,11,T,main,ifs-hres,MAE_C,194,24,10,1.93679024,,,,
+South America,D,11,T,main,aifs-single,MAE_C,194,24,10,1.90951487,,,,
+South America,D,11,T,main,cfsv2,MAE_C,194,24,10,2.7302745,,,,
+South America,D,11,V,main,climatology,MAE_m_s,156,21,10,2.14677399,,,,
+South America,D,11,V,main,gfs,MAE_m_s,156,21,10,1.56849419,,,,
+South America,D,11,V,main,aigfs,MAE_m_s,156,21,10,1.69568532,,,,
+South America,D,11,V,main,gefs,MAE_m_s,156,21,10,1.81455372,,,,
+South America,D,11,V,main,ifs-hres,MAE_m_s,156,21,10,1.54826383,,,,
+South America,D,11,V,main,aifs-single,MAE_m_s,156,21,10,1.62303081,,,,
+South America,D,11,V,main,cfsv2,MAE_m_s,156,21,10,2.11084902,,,,
+South America,D,12,P,main,climatology,TS,23,4,10,0.4375,0.1,7,0,9
+South America,D,12,P,main,gfs,TS,23,4,10,0.3125,0.1,5,2,9
+South America,D,12,P,main,aigfs,TS,23,4,10,0.357142857,0.1,5,2,7
+South America,D,12,P,main,gefs,TS,23,4,10,0.4375,0.1,7,0,9
+South America,D,12,P,main,ifs-hres,TS,23,4,10,0.4375,0.1,7,0,9
+South America,D,12,P,main,aifs-single,TS,23,4,10,0.25,0.1,4,3,9
+South America,D,12,T,main,climatology,MAE_C,197,23,11,3.15876531,,,,
+South America,D,12,T,main,gfs,MAE_C,197,23,11,2.25209375,,,,
+South America,D,12,T,main,aigfs,MAE_C,197,23,11,1.98605339,,,,
+South America,D,12,T,main,gefs,MAE_C,197,23,11,2.02458517,,,,
+South America,D,12,T,main,ifs-hres,MAE_C,197,23,11,1.90820803,,,,
+South America,D,12,T,main,aifs-single,MAE_C,197,23,11,1.93622704,,,,
+South America,D,12,T,main,cfsv2,MAE_C,197,23,11,2.96043303,,,,
+South America,D,12,V,main,climatology,MAE_m_s,166,20,11,1.94622335,,,,
+South America,D,12,V,main,gfs,MAE_m_s,166,20,11,1.4224228,,,,
+South America,D,12,V,main,aigfs,MAE_m_s,166,20,11,1.53071054,,,,
+South America,D,12,V,main,gefs,MAE_m_s,166,20,11,1.54085298,,,,
+South America,D,12,V,main,ifs-hres,MAE_m_s,166,20,11,1.37958654,,,,
+South America,D,12,V,main,aifs-single,MAE_m_s,166,20,11,1.36002481,,,,
+South America,D,12,V,main,cfsv2,MAE_m_s,166,20,11,1.71407356,,,,
+South America,D,13,P,main,climatology,TS,23,5,9,0.25,0.1,4,0,12
+South America,D,13,P,main,gfs,TS,23,5,9,0.2,0.1,3,1,11
+South America,D,13,P,main,aigfs,TS,23,5,9,0.133333333,0.1,2,2,11
+South America,D,13,P,main,gefs,TS,23,5,9,0.25,0.1,4,0,12
+South America,D,13,P,main,ifs-hres,TS,23,5,9,0.1875,0.1,3,1,12
+South America,D,13,P,main,aifs-single,TS,23,5,9,0.125,0.1,2,2,12
+South America,D,13,T,main,climatology,MAE_C,179,24,10,3.41973105,,,,
+South America,D,13,T,main,gfs,MAE_C,179,24,10,2.48301429,,,,
+South America,D,13,T,main,aigfs,MAE_C,179,24,10,1.91927407,,,,
+South America,D,13,T,main,gefs,MAE_C,179,24,10,2.31093186,,,,
+South America,D,13,T,main,ifs-hres,MAE_C,179,24,10,1.97334637,,,,
+South America,D,13,T,main,aifs-single,MAE_C,179,24,10,2.00687186,,,,
+South America,D,13,T,main,cfsv2,MAE_C,179,24,10,3.1426138,,,,
+South America,D,13,V,main,climatology,MAE_m_s,155,21,10,2.11651934,,,,
+South America,D,13,V,main,gfs,MAE_m_s,155,21,10,1.65859106,,,,
+South America,D,13,V,main,aigfs,MAE_m_s,155,21,10,1.65430312,,,,
+South America,D,13,V,main,gefs,MAE_m_s,155,21,10,1.73801375,,,,
+South America,D,13,V,main,ifs-hres,MAE_m_s,155,21,10,1.44548779,,,,
+South America,D,13,V,main,aifs-single,MAE_m_s,155,21,10,1.46013786,,,,
+South America,D,13,V,main,cfsv2,MAE_m_s,155,21,10,1.96269485,,,,
+South America,D,14,P,main,climatology,TS,24,5,8,0.375,0.1,6,0,10
+South America,D,14,P,main,gfs,TS,24,5,8,0.333333333,0.1,5,1,9
+South America,D,14,P,main,aigfs,TS,24,5,8,0.266666667,0.1,4,2,9
+South America,D,14,P,main,gefs,TS,24,5,8,0.375,0.1,6,0,10
+South America,D,14,P,main,ifs-hres,TS,24,5,8,0.375,0.1,6,0,10
+South America,D,14,P,main,aifs-single,TS,24,5,8,0.3125,0.1,5,1,10
+South America,D,14,T,main,climatology,MAE_C,192,24,10,3.24359501,,,,
+South America,D,14,T,main,gfs,MAE_C,192,24,10,2.67658762,,,,
+South America,D,14,T,main,aigfs,MAE_C,192,24,10,1.88391409,,,,
+South America,D,14,T,main,gefs,MAE_C,192,24,10,2.27821016,,,,
+South America,D,14,T,main,ifs-hres,MAE_C,192,24,10,2.14611836,,,,
+South America,D,14,T,main,aifs-single,MAE_C,192,24,10,2.08136156,,,,
+South America,D,14,T,main,cfsv2,MAE_C,192,24,10,3.12717527,,,,
+South America,D,14,V,main,climatology,MAE_m_s,157,22,10,2.09364843,,,,
+South America,D,14,V,main,gfs,MAE_m_s,157,22,10,1.76500367,,,,
+South America,D,14,V,main,aigfs,MAE_m_s,157,22,10,1.62558645,,,,
+South America,D,14,V,main,gefs,MAE_m_s,157,22,10,1.73442351,,,,
+South America,D,14,V,main,ifs-hres,MAE_m_s,157,22,10,1.54616145,,,,
+South America,D,14,V,main,aifs-single,MAE_m_s,157,22,10,1.51897712,,,,
+South America,D,14,V,main,cfsv2,MAE_m_s,157,22,10,2.02970263,,,,
+South America,D,15,P,main,climatology,TS,23,4,9,0.5,0.1,7,0,7
+South America,D,15,P,main,gfs,TS,23,4,9,0.4,0.1,6,1,8
+South America,D,15,P,main,aigfs,TS,23,4,9,0.384615385,0.1,5,2,6
+South America,D,15,P,main,gefs,TS,23,4,9,0.5,0.1,7,0,7
+South America,D,15,P,main,ifs-hres,TS,23,4,9,0.285714286,0.1,4,3,7
+South America,D,15,P,main,aifs-single,TS,23,4,9,0.538461538,0.1,7,0,6
+South America,D,15,T,main,climatology,MAE_C,187,23,11,3.05345575,,,,
+South America,D,15,T,main,gfs,MAE_C,187,23,11,2.45905093,,,,
+South America,D,15,T,main,aigfs,MAE_C,187,23,11,1.80079091,,,,
+South America,D,15,T,main,gefs,MAE_C,187,23,11,2.02426781,,,,
+South America,D,15,T,main,ifs-hres,MAE_C,187,23,11,1.90107608,,,,
+South America,D,15,T,main,aifs-single,MAE_C,187,23,11,2.07995843,,,,
+South America,D,15,T,main,cfsv2,MAE_C,187,23,11,2.74600907,,,,
+South America,D,15,V,main,climatology,MAE_m_s,161,20,11,1.96998278,,,,
+South America,D,15,V,main,gfs,MAE_m_s,161,20,11,1.67522486,,,,
+South America,D,15,V,main,aigfs,MAE_m_s,161,20,11,1.63310164,,,,
+South America,D,15,V,main,gefs,MAE_m_s,161,20,11,1.57689472,,,,
+South America,D,15,V,main,ifs-hres,MAE_m_s,161,20,11,1.36070505,,,,
+South America,D,15,V,main,aifs-single,MAE_m_s,161,20,11,1.47781701,,,,
+South America,D,15,V,main,cfsv2,MAE_m_s,161,20,11,1.7428101,,,,
+South America,W,1,P,main,climatology,TS,18,4,11,0.611111111,0.1,11,0,7
+South America,W,1,P,main,gfs,TS,18,4,11,0.916666667,0.1,11,0,1
+South America,W,1,P,main,aigfs,TS,18,4,11,0.785714286,0.1,11,0,3
+South America,W,1,P,main,gefs,TS,18,4,11,0.916666667,0.1,11,0,1
+South America,W,1,P,main,aifs-single,TS,18,4,11,0.916666667,0.1,11,0,1
+South America,W,1,P,ifs-hres,climatology,TS,9,4,5,0.666666667,0.1,6,0,3
+South America,W,1,P,ifs-hres,ifs-hres,TS,9,4,5,1,0.1,6,0,0
+South America,W,1,T,main,climatology,MAE_C,139,19,9,2.95616949,,,,
+South America,W,1,T,main,gfs,MAE_C,139,19,9,1.36852742,,,,
+South America,W,1,T,main,aigfs,MAE_C,139,19,9,1.17640015,,,,
+South America,W,1,T,main,gefs,MAE_C,139,19,9,1.63691092,,,,
+South America,W,1,T,main,ifs-hres,MAE_C,139,19,9,1.02910236,,,,
+South America,W,1,T,main,aifs-single,MAE_C,139,19,9,0.995677106,,,,
+South America,W,1,T,main,cfsv2,MAE_C,139,19,9,2.30819247,,,,
+South America,W,1,V,main,climatology,MAE_m_s,115,16,9,1.95837373,,,,
+South America,W,1,V,main,gfs,MAE_m_s,115,16,9,0.961280128,,,,
+South America,W,1,V,main,aigfs,MAE_m_s,115,16,9,0.947310458,,,,
+South America,W,1,V,main,gefs,MAE_m_s,115,16,9,1.15962007,,,,
+South America,W,1,V,main,ifs-hres,MAE_m_s,115,16,9,0.942134422,,,,
+South America,W,1,V,main,aifs-single,MAE_m_s,115,16,9,1.07941339,,,,
+South America,W,1,V,main,cfsv2,MAE_m_s,115,16,9,1.38046088,,,,
+South America,W,2,P,main,climatology,TS,18,4,10,0.611111111,0.1,11,0,7
+South America,W,2,P,main,gfs,TS,18,4,10,1,0.1,11,0,0
+South America,W,2,P,main,aigfs,TS,18,4,10,0.733333333,0.1,11,0,4
+South America,W,2,P,main,gefs,TS,18,4,10,1,0.1,11,0,0
+South America,W,2,P,main,aifs-single,TS,18,4,10,0.916666667,0.1,11,0,1
+South America,W,2,P,ifs-hres,climatology,TS,13,4,6,0.538461538,0.1,7,0,6
+South America,W,2,P,ifs-hres,ifs-hres,TS,13,4,6,0.7,0.1,7,0,3
+South America,W,2,T,main,climatology,MAE_C,163,19,10,3.055169,,,,
+South America,W,2,T,main,gfs,MAE_C,163,19,10,1.72012133,,,,
+South America,W,2,T,main,aigfs,MAE_C,163,19,10,1.37394496,,,,
+South America,W,2,T,main,gefs,MAE_C,163,19,10,1.73521468,,,,
+South America,W,2,T,main,ifs-hres,MAE_C,163,19,10,1.29365124,,,,
+South America,W,2,T,main,aifs-single,MAE_C,163,19,10,1.39102574,,,,
+South America,W,2,T,main,cfsv2,MAE_C,163,19,10,2.31911691,,,,
+South America,W,2,V,main,climatology,MAE_m_s,130,16,10,2.03610182,,,,
+South America,W,2,V,main,gfs,MAE_m_s,130,16,10,1.03991284,,,,
+South America,W,2,V,main,aigfs,MAE_m_s,130,16,10,1.1001509,,,,
+South America,W,2,V,main,gefs,MAE_m_s,130,16,10,1.43503052,,,,
+South America,W,2,V,main,ifs-hres,MAE_m_s,130,16,10,0.985999941,,,,
+South America,W,2,V,main,aifs-single,MAE_m_s,130,16,10,1.05841266,,,,
+South America,W,2,V,main,cfsv2,MAE_m_s,130,16,10,1.51632633,,,,
+South America,W,3,P,main,climatology,TS,9,2,6,0.333333333,0.1,3,0,6
+South America,W,3,P,main,gefs,TS,9,2,6,1,0.1,3,0,0
+South America,W,3,T,main,climatology,MAE_C,122,19,8,2.93794325,,,,
+South America,W,3,T,main,gefs,MAE_C,122,19,8,1.83835318,,,,
+South America,W,3,T,main,cfsv2,MAE_C,122,19,8,2.75048018,,,,
+South America,W,3,V,main,climatology,MAE_m_s,100,15,8,1.92484431,,,,
+South America,W,3,V,main,gefs,MAE_m_s,100,15,8,1.42081387,,,,
+South America,W,3,V,main,cfsv2,MAE_m_s,100,15,8,1.51128186,,,,
+South America,W,4,P,main,climatology,TS,10,2,6,0.4,0.1,4,0,6
+South America,W,4,P,main,gefs,TS,10,2,6,1,0.1,4,0,0
+South America,W,4,T,main,climatology,MAE_C,132,19,8,2.9645576,,,,
+South America,W,4,T,main,gefs,MAE_C,132,19,8,1.89839891,,,,
+South America,W,4,T,main,cfsv2,MAE_C,132,19,8,2.51650832,,,,
+South America,W,4,V,main,climatology,MAE_m_s,108,16,8,1.93564966,,,,
+South America,W,4,V,main,gefs,MAE_m_s,108,16,8,1.41466439,,,,
+South America,W,4,V,main,cfsv2,MAE_m_s,108,16,8,1.61311477,,,,
+South America,W,5,P,main,climatology,TS,10,2,6,0.4,0.1,4,0,6
+South America,W,5,P,main,gefs,TS,10,2,6,1,0.1,4,0,0
+South America,W,5,T,main,climatology,MAE_C,147,19,9,2.95859643,,,,
+South America,W,5,T,main,gefs,MAE_C,147,19,9,1.86567706,,,,
+South America,W,5,T,main,cfsv2,MAE_C,147,19,9,2.43785759,,,,
+South America,W,5,V,main,climatology,MAE_m_s,119,15,9,1.92049054,,,,
+South America,W,5,V,main,gefs,MAE_m_s,119,15,9,1.47780853,,,,
+South America,W,5,V,main,cfsv2,MAE_m_s,119,15,9,1.49285432,,,,
+South America,W,6,P,main,climatology,TS,9,2,6,0.333333333,0.1,3,0,6
+South America,W,6,T,main,climatology,MAE_C,122,19,8,2.93794325,,,,
+South America,W,6,T,main,cfsv2,MAE_C,122,19,8,2.9173147,,,,
+South America,W,6,V,main,climatology,MAE_m_s,100,15,8,1.92484431,,,,
+South America,W,6,V,main,cfsv2,MAE_m_s,100,15,8,1.50884985,,,,

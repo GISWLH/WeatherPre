@@ -17,6 +17,9 @@ from .archives import CACHE, files, save
 def match(lat, lon, values, sites):
     """Bilinear on a global rectilinear grid, including Gaussian latitudes."""
     x = (sites.LONGITUDE.to_numpy() - lon[0]) % 360 + lon[0]
+    if np.any(x > lon[-1]) and np.isclose(lon[-1] + (lon[1] - lon[0]), lon[0] + 360):
+        lon = np.append(lon, lon[0] + 360)
+        values = np.concatenate([values, values[:, :1]], axis=1)
     points = np.column_stack([sites.LATITUDE, x])
     grid = RegularGridInterpolator((lat, lon), values, bounds_error=False, fill_value=np.nan)
     return grid(points)

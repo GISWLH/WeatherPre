@@ -44,7 +44,7 @@ def save(path, data):
     Path(tmp.name).replace(path)
 
 
-def window_plan(cutoff, days=30, rain_ends=()):
+def window_plan(cutoff, days=30, rain_ends=(), *, continents=False):
     """Sample fixed calendar cycles, keeping only windows fully inside the observation period."""
     first = cutoff - pd.Timedelta(days=days)
     origins = pd.date_range(first.normalize() - pd.Timedelta(days=35), cutoff, freq="6h")
@@ -63,7 +63,8 @@ def window_plan(cutoff, days=30, rain_ends=()):
                     # Retain sparse fully reported weeks irrespective of rain amount.
                     if init.hour and lead > 2:
                         continue
-                    if not (init.hour == 0 and n % 3 == 0) and end not in rain_ends:
+                    scheduled = daily if continents else (init.hour == 0 and n % 3 == 0)
+                    if not scheduled and end not in rain_ends:
                         continue
                 if first <= start and end <= cutoff:
                     yield init, scale, lead, start, end
