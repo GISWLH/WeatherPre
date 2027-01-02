@@ -39,6 +39,40 @@ def test_to_wb2_schema():
     assert d.sizes["time"] == 1 and list(d.prediction_timedelta.values.astype("timedelta64[D]").astype(int)) == [0, 7]
     np.testing.assert_allclose(float(d.total_precipitation_24hr.mean()), 0.002, rtol=1e-5)    # m/day
 
+
+def test_weekly_scores_keep_cells_with_roundoff(monkeypatch):
+    forecast = s2s.weekly_from_leads(_weather(), [1], ["t2m"])
+    forecast["t2m"][:] = 281.
+    forecast["t2m"][:, :, 1::2] = 283.
+    longitude = s2s.LON15.copy()
+    longitude[1::2] += 5e-14
+    field = xr.DataArray(np.full((121, 240), 280.), dims=("latitude", "longitude"),
+                         coords={"latitude": s2s.LAT15, "longitude": longitude}, name="2m_temperature")
+    truth = field.expand_dims(time=[forecast.init_time.values]).to_dataset()
+    clim = (field - 1).expand_dims(dayofyear=[275]).to_dataset()
+    stores = {s2s.ERA5_WEEKLY: truth, s2s.CLIM_WEEKLY: clim}
+    monkeypatch.setattr(s2s, "gcs_open", stores.__getitem__)
+
+    scores = s2s.score(forecast)
+    assert scores.t2m_rmse.item() == pytest.approx(np.sqrt(5))
+    assert scores.t2m_acc.item() == pytest.approx(3 / np.sqrt(10))
+
+
+def test_cfs_surface_grid_is_independent_of_pressure_fields(monkeypatch, tmp_path):
+    import datetime as dt
+    from weatherpre.adapters import cfs
+
+    pressure = _weather(grid=1, hours=[6, 12]).t2m.sortby("latitude", ascending=False)
+    surface = pressure.interp(latitude=np.linspace(89.28, -89.28, 190), longitude=np.arange(384) * .9375,
+                              kwargs={"fill_value": "extrapolate"})
+    fields = {"tmp2m": surface, "z500": pressure}
+    monkeypatch.setattr(cfs, "_series", lambda init, stem, max_h, out: fields[stem])
+    init = dt.datetime(2020, 10, 12)
+    single = cfs.forecast(init, 12, ["t2m"], tmp_path)
+    combined = cfs.forecast(init, 12, ["t2m", "z500"], tmp_path)
+    xr.testing.assert_identical(single.t2m, combined.t2m)
+    assert np.isfinite(s2s.to_1p5(single).t2m).all()
+
 def _cmp():
     rows = []
     for init, bump in (("2020-10-01", 0.0), ("2020-10-05", 1.0)):
