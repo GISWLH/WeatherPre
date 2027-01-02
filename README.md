@@ -303,3 +303,68 @@ Built on [WeatherBench 2 / WeatherBench-X](https://github.com/google-research/we
 <!-- readme-visual-refresh:artwork-source -->
 Editable artwork (Excalidraw): [header](assets/readme/header.excalidraw) · [logo](assets/logo.excalidraw)
 <!-- /readme-visual-refresh:artwork-source -->
+
+## Near-real-time verification against surface stations
+
+In the 30 days ending **2027-01-02 06 UTC**, **241 sites in China** contributed at least one matched sample (208 WMO and 33 airport IDs). Observations come from NOAA GHCNh, supplemented by Iowa Environmental Mesonet airport METARs for recent temperature and wind. National-network membership and nationwide coverage remain unverified. [Sources, model coverage and reproduction](docs/station-models.md)
+
+We sample 00, 06, 12 and 18 UTC cycles and interpolate each native grid bilinearly to station coordinates. Within each variable, lead and group, models share stations, origins and valid windows. Temperature and wind MAE use means over matching six-hour slots with at least 75% coverage. We combine simultaneous 10 m wind components before averaging. Reported sustained winds and instantaneous model winds differ in averaging period.
+
+Daily and weekly rain events require **≥0.1 mm** accumulated over the window, one measurable increment. We use raw forecasts and require complete precipitation records. TS = hits / (hits + misses + false alarms), undefined for a zero denominator.
+
+### Daily D1–D15
+
+Consecutive 24 h windows from cycles on 2026-11-21 through 2027-01-01. Per lead, the main group has 78–472 station–origin pairs for precipitation, 269–564 for temperature and 249–544 for wind. Limited overlap puts IFS HRES D7 and D14 precipitation in a separate CSV group. The right temperature panel pairs the Aurora ZeroGPU hindcast initialized at 2026-12-31 00 UTC with other forecasts at 26 sites on each of D1 and D2.
+
+![Daily precipitation TS, 2 m temperature MAE and 10 m wind speed MAE](results/stations/D.png)
+
+### Weekly W1–W6
+
+Consecutive non-overlapping seven-day windows from cycles on 2026-10-31 through 2026-12-24. The 24 sites yield 240–287 temperature and 239–273 wind pairs per lead. GEFS reaches W5 and CFSv2 reaches W6 for temperature and wind. We exclude the instantaneous CFSv2 precipitation rate from totals.
+
+**Only four sites** contribute to the main weekly precipitation group. All 14–24 pairs per lead are wet hits, so the TS curves coincide and cannot distinguish models. Only climatology reaches W6 for rain. The extended CSV group includes five sites at W1 and W2 by excluding IFS HRES, whose shorter cycles end before W1.
+
+![Weekly precipitation TS, 2 m temperature MAE and 10 m wind speed MAE](results/stations/W.png)
+
+Refresh with Python 3.12 and `HF_TOKEN` in the environment. Omit `--aurora` for public archives alone.
+
+```bash
+python -m weatherpre.stations --aurora
+```
+
+[Scores CSV](results/stations/scores.csv) · [Coverage](results/stations/coverage.csv) · [Matched samples](results/stations/samples.csv) · [Station coordinates](results/stations/stations.csv) · [Cycles and gaps](results/stations/cycles.csv)
+
+### Station verification across seven continents
+
+Separate continental intersections within the same observation window yield
+**293 stations** with at least one score. Site selection used geographic
+cells and reporting availability before scoring. Station counts are unions
+across variables and leads within each region. NOAA USCRN hourly gauges
+supplement North American precipitation.
+
+| Region | Paired sites | Daily | Weekly |
+| --- | ---: | --- | --- |
+| Africa | 32 | [D1–D15](results/continents/africa-D.png) | [W1–W6](results/continents/africa-W.png) |
+| Antarctica | 23 | [D1–D15](results/continents/antarctica-D.png) | [W1–W6](results/continents/antarctica-W.png) |
+| Asia | 80 | [D1–D15](results/continents/asia-D.png) | [W1–W6](results/continents/asia-W.png) |
+| Europe | 36 | [D1–D15](results/continents/europe-D.png) | [W1–W6](results/continents/europe-W.png) |
+| North America | 62 | [D1–D15](results/continents/north-america-D.png) | [W1–W6](results/continents/north-america-W.png) |
+| Oceania | 36 | [D1–D15](results/continents/oceania-D.png) | [W1–W6](results/continents/oceania-W.png) |
+| South America | 24 | [D1–D15](results/continents/south-america-D.png) | [W1–W6](results/continents/south-america-W.png) |
+
+The main weekly rain groups at W1 and W2 each use one site in Africa, one in
+Antarctica and 18 in North America. W6 rain has only climatology. The coverage
+CSV records separate groups for some shorter or sparsely archived products.
+
+The published **Canglong R5.1** hindcasts are from 2020 and use ERA5 inputs
+released after nominal initialization. The live 200-member **R5.1-SR** mean
+was published at 15:34 UTC on December 29, 2026, after W1 had started. The
+archive holds W2–W6 temperature and precipitation forecasts matched to 327
+sites. No full week beginning after publication was verifiable at the
+cutoff. The first such window, W2, ends at 00 UTC on January 7, 2027.
+
+```bash
+python -m weatherpre.stations --continents --aurora --archive-r51-sr
+```
+
+[Scores](results/continents/scores.csv) · [Coverage](results/continents/coverage.csv) · [Matched samples](results/continents/samples.csv) · [Sites](results/continents/stations.csv) · [R5.1-SR release log](results/continents/r51-sr.csv) · [Station forecasts](results/continents/r51-sr-stations.csv)

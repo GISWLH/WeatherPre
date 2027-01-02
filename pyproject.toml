@@ -17,7 +17,7 @@ classifiers = [
   "Programming Language :: Python :: 3", "Programming Language :: Python :: 3.11", "Programming Language :: Python :: 3.12",
   "Topic :: Scientific/Engineering :: Atmospheric Science",
 ]
-dependencies = ["numpy", "pandas", "xarray", "zarr", "gcsfs", "netCDF4", "matplotlib", "cartopy", "shapely", "scipy",
+dependencies = ["numpy", "pandas>=2", "requests", "xarray", "zarr", "gcsfs", "netCDF4", "matplotlib", "cartopy", "shapely", "scipy",
                 "robinson-lat-clip @ git+https://github.com/GISWLH/cartopy-robinson-lat-clip.git", "cfgrib", "eccodes",
                 "ecmwf-opendata", "weatherbenchX @ git+https://github.com/google-research/weatherbenchX.git"]
 
