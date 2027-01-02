@@ -75,8 +75,8 @@ def _field(da, var):
     data, lon = add_cyclic_point(v.values, coord=v.longitude.values)
     return lon, v.latitude.values, data
 
-def _norm(var):
-    st = STYLE[var]; cm = st["cmap"]; lv = st["levels"]
+def _norm(var, cmap=None):
+    st = STYLE[var]; cm = cmap or st["cmap"]; lv = st["levels"]
     n = len(lv) - 1 + (st["extend"] in ("both", "min")) + (st["extend"] in ("both", "max"))
     colors = cm(np.linspace(0, 1, n))
     cmap, norm = mcolors.from_levels_and_colors(lv, colors, extend=st["extend"])

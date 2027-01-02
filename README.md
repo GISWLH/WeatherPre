@@ -17,9 +17,9 @@ Weather (≤ 15 days) and sub-seasonal-to-seasonal (> 15 days) forecasts from 30
 
 [English](README.md) · [中文](README_zh.md) · [Examples](docs/EXAMPLES.md) · [Survey](docs/SURVEY.md) · [GPU routes](docs/GPU.md) · [Contributing](CONTRIBUTING.md)
 
-<img src="docs/img/quickstart_scores.png" width="100%" alt="Daily forecast scores for the selected start on 12 October 2020">
+<img src="docs/img/quickstart_scores.png" width="100%" alt="Daily RMSE and anomaly correlation for seven models initialized on 12 October 2020">
 
-**Selected forecast · 12 October 2020** · [Weeks 1–6 with FuXi-S2S](docs/img/s2s_2020-10_scores.png) · [11-start daily average](docs/img/daily_2020-10_12_scores.png) · [9-start weekly average](docs/img/s2s_2020-10_mean_scores.png)
+[Weeks 1–6](docs/img/s2s_2020-10_scores.png) · [11-start daily average](docs/img/daily_2020-10_12_scores.png) · [9-start weekly average](docs/img/s2s_2020-10_mean_scores.png)
 
 </div>
 
@@ -99,17 +99,18 @@ Variables: `z500` [m], `t850` [K], `t2m` [K], `msl` [hPa], `tp` [mm, accumulated
 ## 📊 Accuracy at a glance
 
 <!-- S2S:START -->
-**Weeks 1–6 against ERA5** · Nine starts on Mondays and Thursdays in October 2020
+**Weeks 1–6 against ERA5** · [8 October 2020](docs/img/s2s_2020-10_best_weekly.png) · [12 October 2020](docs/img/s2s_2020-10_scores.png)
 
-On **12 October**, R5.1 had the lowest 2 m temperature RMSE in all six weeks. It led in 12 of the 18 weekly comparisons across temperature, 500 hPa height and precipitation.
+<img src="docs/img/s2s_2020-10_scores.png" width="100%" alt="Weekly RMSE and anomaly correlation for forecasts initialized on 12 October 2020">
 
-We selected this case after scoring the four Mondays shared by the two samples. The mean of R5.1’s 18 weekly RMSE ranks was 1.50 for both 12 and 19 October. The mean rank over 15 days and five variables broke the tie (3.65 vs 3.80). Each comparison ranks the forecast models available at that lead. Persistence, climatology and the separately corrected ECMWF series are excluded.
+<details>
+<summary>How the example dates were selected</summary>
 
-<img src="docs/img/s2s_2020-10_scores.png" width="100%" alt="Weekly errors and anomaly correlations for the selected start, including FuXi-S2S">
+Dates were selected after scoring, using R5.1’s mean weekly RMSE rank among available forecast models. The daily and weekly samples share four Mondays. The 12 and 19 October starts tied on weekly rank, and daily rank broke the tie. The 8 October example uses the same weekly criterion across all nine starts.
 
-Across all nine weekly starts, [8 October](docs/img/s2s_2020-10_best_weekly.png) had the best mean rank (1.33). It was a Thursday, outside the daily sample.
+</details>
 
-**All nine starts** · The tables and the next score plot cover the full October sample. Run the hosted models with
+**All nine starts** · Mondays and Thursdays in October 2020. Run the hosted models with
 
 ```python
 cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "climatology"], "t2m,z500,tp", "6w", init="2020-10-01..2020-10-29")
@@ -171,7 +172,7 @@ The nine overlapping forecasts cover a single month. R5.1 and FuXi-S2S start fro
 Both weekly score plots show the raw ECMWF forecast. The temperature map illustrates a separate start on 1 October.
 
 <img src="docs/img/s2s_2020-10_mean_scores.png" width="100%" alt="Average weekly scores for nine starts">
-<img src="docs/img/s2s_2020-10-01_week3_t2m.png" width="100%">
+<img src="docs/img/s2s_2020-10-01_week3_t2m.png" width="100%" alt="Week 3 mean 2 m temperature anomalies for 15–21 October 2020 relative to the ERA5 1990–2017 climatology">
 <!-- S2S:END -->
 
 **Days 1–15 against ERA5 at 1.5°** · Every Monday from 5 October to 14 December 2020
@@ -198,7 +199,7 @@ Ensemble means (R5.1, IFS ENS, GEFS) have smaller errors at long leads than sing
 
 More (next 48 h / week / 15 days with 7 models, the latest live cycle, maps): **[docs/EXAMPLES.md](docs/EXAMPLES.md)**.
 
-<img src="docs/img/quickstart_z500_maps.png" width="100%">
+<img src="docs/img/quickstart_z500_maps.png" width="100%" alt="Five-day forecasts of 500 hPa geopotential height initialized on 3 October 2020">
 
 ## 🗂️ Model zoo
 
