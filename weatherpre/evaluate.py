@@ -22,17 +22,25 @@ FIELDS = {
     "tp": ("total_precipitation_24hr", {}),          # S2S weekly means only (m/day)
 }
 
+def _grid_coords(ds):
+    # WB2's nominal 1.5-degree grid differs from exact multiples by ~1e-14.
+    # xarray otherwise silently drops most cells when matching anomaly fields.
+    return ds.assign_coords({axis: ds[axis].astype("float64").round(10)
+                             for axis in ("latitude", "longitude") if axis in ds.coords})
+
 def _loader(cls, src, var, sel, **kw):
     kws = dict(variables=[var], sel_kwargs=sel or None, **kw)
     if isinstance(src, str):
         src = gcs_open(src)   # anonymous GCS (WB2 buckets are public); avoids ADC lookups
-    return cls(ds=src, **kws)
+    return cls(ds=_grid_coords(src), **kws)
 
 def evaluate(pred_src, target_src, init_times, lead_hours, fields=("z500", "t850", "t2m"),
              climatology: xr.Dataset | None = None) -> xr.Dataset:
     """Returns Dataset[(field)_rmse, (field)_acc] over prediction_timedelta."""
     init_times = np.asarray(init_times, dtype="datetime64[ns]")
     leads = np.asarray(lead_hours, dtype="timedelta64[h]").astype("timedelta64[ns]")
+    if climatology is not None:
+        climatology = _grid_coords(climatology)
     agg = aggregation.Aggregator(reduce_dims=["init_time", "latitude", "longitude"],
                                  weigh_by=[weighting.GridAreaWeighting()])
     out = {}

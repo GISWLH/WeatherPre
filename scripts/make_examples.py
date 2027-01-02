@@ -75,25 +75,17 @@ if "quickstart" in stage:     # the same four hosted models every 12 h (instanta
     height_map(c.forecasts)
     print(c); print(c.ranking())
 if "s2s" in stage:            # S2S: every Monday/Thursday init of October 2020, weeks 1-6, vs ERA5 weekly means
-    S2S_MODELS = ["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "climatology"]
+    from comparison_figures import WEEKLY, WEEK_FILE, draw, load_scores, temperature_map
     def run_s2s():
-        c = wp.compare(S2S_MODELS, "t2m,z500,tp", "6w", init="2020-10-01..2020-10-29")
-        c.forecasts = {m: d.load() for m, d in c.forecasts.items()}; return c
-    c = cached("s2s_oct2020", run_s2s)
-    # FuXi-S2S is scored independently on CUDA. Preserve it when refreshing the other models.
-    import pandas as pd
-    from comparison_figures import WEEK_FILE, draw, load_scores, temperature_map
-    existing = pd.read_csv(RES / WEEK_FILE)
-    fuxi = existing.loc[existing.model == "fuxi-s2s"]
-    if len(fuxi) != 9 * 3 * 6 or c.skipped:
-        raise ValueError("Missing October forecast scores")
-    scores = pd.concat([c.scores, fuxi], ignore_index=True)
-    means = scores.assign(mse=scores.rmse ** 2).groupby(["model", "variable", "week"], as_index=False).agg(
-        rmse=("mse", "mean"), acc=("acc", "mean"), n_inits=("init", "nunique"))
-    means["rmse"] = np.sqrt(means.rmse)
-    scores.round(4).to_csv(RES / WEEK_FILE, index=False)
-    means.round(3).to_csv(RES / "s2s_2020-10_scores.csv", index=False)
-    draw(*load_scores())
+        c = wp.compare(WEEKLY, "t2m,z500,tp", "6w", init="2020-10-01..2020-10-29")
+        if c.skipped:
+            raise ValueError(f"Missing October forecast scores: {c.skipped}")
+        c.forecasts = {m: d.load() for m, d in c.forecasts.items()}
+        return c
+    c = cached("s2s_oct2020_full_grid", run_s2s)
+    c.scores.round(4).to_csv(RES / WEEK_FILE, index=False)
+    c.summary().round(3).to_csv(RES / "s2s_2020-10_scores.csv", index=False)
+    draw(*load_scores(RES), images=IMG)
     c.plot_maps(str(IMG / "s2s_2020-10-01_week1_t2m.png"), "t2m", 1)
-    temperature_map(c.forecasts)
+    temperature_map(c.forecasts, images=IMG)
     print(c); print(c.ranking("acc")); print("skipped:", c.skipped)

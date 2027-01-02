@@ -106,7 +106,7 @@ Variables: `z500` [m], `t850` [K], `t2m` [K], `msl` [hPa], `tp` [mm, accumulated
 <details>
 <summary>How the example dates were selected</summary>
 
-Dates were selected after scoring, using R5.1’s mean weekly RMSE rank among available forecast models. The daily and weekly samples share four Mondays. The 12 and 19 October starts tied on weekly rank, and daily rank broke the tie. The 8 October example uses the same weekly criterion across all nine starts.
+We retained the original example dates to make the grid correction comparable across versions. The original selection used R5.1’s mean weekly RMSE rank. The daily and weekly examples share 12 October, with 8 October as a second weekly example.
 
 </details>
 
@@ -116,60 +116,50 @@ Dates were selected after scoring, using R5.1’s mean weekly RMSE rank among av
 cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "climatology"], "t2m,z500,tp", "6w", init="2020-10-01..2020-10-29")
 ```
 
-We ran [FuXi-S2S](https://zenodo.org/records/15718402) separately with [a CUDA hindcast script](scripts/fuxi_s2s_hindcast.py). Each 00 UTC start uses ERA5 means from the preceding two days. We averaged the 51 members before scoring the six weekly means. The daily chart uses the separate medium-range FuXi archive. To redraw the plots from the published scores, run `python scripts/comparison_figures.py`.
+Weekly scores use the full 1.5° grid (121 × 240). The original FuXi-S2S ensemble fields were unavailable for rescoring, so we archived the scores affected by the coordinate mismatch separately. The daily chart uses the independent medium-range FuXi archive. Run `python scripts/comparison_figures.py` to redraw the plots. [Legacy FuXi-S2S scores](results/examples/s2s_2020-10_fuxi_legacy.csv) · [Hindcast script](scripts/fuxi_s2s_hindcast.py)
 
 | t2m ACC (weekly mean anomaly) | wk 1 | wk 2 | wk 3 | wk 4 | wk 5 | wk 6 |
 |---|---:|---:|---:|---:|---:|---:|
-| **CAS-Canglong R5.1** (200 members) | 0.88 | 0.66 | **0.51** | **0.47** | **0.50** | **0.47** |
-| FuXi-S2S (51 members) | 0.87 | 0.61 | 0.44 | 0.38 | 0.41 | 0.40 |
-| ECMWF extended range, bias-corrected † | **0.90** | **0.73** | 0.49 | 0.45 | **0.50** | 0.44 |
-| ECMWF extended range, raw (ens. mean) | 0.84 | 0.64 | 0.41 | 0.36 | 0.41 | 0.41 |
-| NOAA GEFS (ens. mean, to 35 d) | 0.77 | 0.58 | 0.42 | 0.40 | 0.44 | – |
-| NOAA CFSv2 (member 1) | 0.74 | 0.45 | 0.20 | 0.22 | 0.24 | 0.17 |
+| CAS-Canglong R5.1 (200 members) | 0.93 | 0.71 | 0.57 | 0.53 | 0.53 | 0.50 |
+| ECMWF extended range, bias-corrected † | 0.95 | 0.77 | 0.53 | 0.49 | 0.52 | 0.46 |
+| ECMWF extended range, raw (ens. mean) | 0.89 | 0.70 | 0.47 | 0.41 | 0.45 | 0.44 |
+| NOAA GEFS (ens. mean, to 35 d) | 0.82 | 0.63 | 0.47 | 0.45 | 0.48 | – |
+| NOAA CFSv2 (member 1) | 0.78 | 0.48 | 0.24 | 0.25 | 0.26 | 0.19 |
 | ERA5 anomaly persistence | 0.54 | 0.37 | 0.37 | 0.27 | 0.22 | 0.24 |
 
 | t2m RMSE [K] | wk 1 | wk 2 | wk 3 | wk 4 | wk 5 | wk 6 |
 |---|---:|---:|---:|---:|---:|---:|
-| **CAS-Canglong R5.1** (200 members) | 0.71 | 1.35 | **1.62** | **1.74** | **1.78** | **1.91** |
-| FuXi-S2S (51 members) | 0.75 | 1.57 | 1.82 | 1.96 | 1.93 | 2.01 |
-| ECMWF extended range, bias-corrected † | **0.58** | **1.21** | 1.66 | 1.78 | **1.78** | 1.96 |
-| ECMWF extended range, raw (ens. mean) | 0.89 | 1.41 | 1.81 | 1.95 | 1.94 | 2.04 |
-| NOAA GEFS (ens. mean, to 35 d) | 1.21 | 1.59 | 1.86 | 1.97 | 2.00 | – |
-| NOAA CFSv2 (member 1) | 1.31 | 2.01 | 2.52 | 2.57 | 2.65 | 2.82 |
+| CAS-Canglong R5.1 (200 members) | 0.71 | 1.35 | 1.62 | 1.74 | 1.79 | 1.94 |
+| ECMWF extended range, bias-corrected † | 0.58 | 1.23 | 1.69 | 1.80 | 1.80 | 1.99 |
+| ECMWF extended range, raw (ens. mean) | 0.89 | 1.42 | 1.82 | 1.94 | 1.94 | 2.05 |
+| NOAA GEFS (ens. mean, to 35 d) | 1.20 | 1.60 | 1.87 | 1.97 | 2.01 | – |
+| NOAA CFSv2 (member 1) | 1.33 | 2.05 | 2.54 | 2.58 | 2.67 | 2.86 |
 | ERA5 anomaly persistence | 1.83 | 2.16 | 2.19 | 2.39 | 2.52 | 2.58 |
 | climatology | 1.89 | 1.91 | 1.97 | 2.04 | 2.10 | 2.22 |
 
 | z500 ACC (weekly mean anomaly) | wk 1 | wk 2 | wk 3 | wk 4 | wk 5 | wk 6 |
 |---|---:|---:|---:|---:|---:|---:|
-| **CAS-Canglong R5.1** (200 members) | 0.96 | 0.66 | **0.37** | **0.28** | **0.25** | **0.19** |
-| FuXi-S2S (51 members) | 0.94 | 0.61 | 0.31 | 0.22 | 0.21 | 0.16 |
-| ECMWF extended range, bias-corrected † | **0.98** | **0.73** | 0.29 | 0.18 | 0.17 | 0.15 |
-| ECMWF extended range, raw (ens. mean) | 0.97 | **0.73** | 0.31 | 0.19 | 0.19 | **0.19** |
-| NOAA GEFS (ens. mean, to 35 d) | 0.97 | 0.69 | 0.29 | 0.09 | 0.12 | – |
-| NOAA CFSv2 (member 1) | 0.94 | 0.38 | 0.02 | 0.08 | 0.00 | -0.02 |
+| CAS-Canglong R5.1 (200 members) | 0.95 | 0.66 | 0.37 | 0.29 | 0.25 | 0.18 |
+| ECMWF extended range, bias-corrected † | 0.97 | 0.72 | 0.29 | 0.19 | 0.17 | 0.13 |
+| ECMWF extended range, raw (ens. mean) | 0.96 | 0.72 | 0.32 | 0.20 | 0.20 | 0.19 |
+| NOAA GEFS (ens. mean, to 35 d) | 0.97 | 0.68 | 0.29 | 0.11 | 0.12 | – |
+| NOAA CFSv2 (member 1) | 0.93 | 0.38 | 0.02 | 0.08 | 0.00 | -0.02 |
 | ERA5 anomaly persistence | 0.26 | 0.08 | 0.23 | 0.03 | -0.07 | -0.05 |
 
 | tp ACC (weekly mean anomaly) | wk 1 | wk 2 | wk 3 | wk 4 | wk 5 | wk 6 |
 |---|---:|---:|---:|---:|---:|---:|
-| **CAS-Canglong R5.1** (200 members) | 0.70 | 0.44 | **0.28** | **0.23** | 0.21 | 0.18 |
-| FuXi-S2S (51 members) | 0.69 | 0.41 | 0.22 | 0.21 | 0.21 | 0.17 |
-| ECMWF extended range, bias-corrected † | **0.75** | **0.48** | **0.28** | **0.23** | **0.23** | **0.19** |
-| ECMWF extended range, raw (ens. mean) | 0.74 | 0.46 | 0.27 | 0.22 | 0.22 | **0.19** |
-| NOAA GEFS (ens. mean, to 35 d) | 0.71 | 0.44 | **0.28** | 0.20 | 0.19 | – |
-| NOAA CFSv2 (member 1) | 0.53 | 0.21 | 0.12 | 0.11 | 0.09 | 0.07 |
+| CAS-Canglong R5.1 (200 members) | 0.73 | 0.45 | 0.30 | 0.23 | 0.21 | 0.18 |
+| ECMWF extended range, bias-corrected † | 0.78 | 0.48 | 0.29 | 0.24 | 0.22 | 0.18 |
+| ECMWF extended range, raw (ens. mean) | 0.77 | 0.48 | 0.29 | 0.25 | 0.22 | 0.19 |
+| NOAA GEFS (ens. mean, to 35 d) | 0.73 | 0.46 | 0.32 | 0.23 | 0.20 | – |
+| NOAA CFSv2 (member 1) | 0.55 | 0.19 | 0.13 | 0.11 | 0.10 | 0.08 |
 | ERA5 anomaly persistence | 0.19 | 0.12 | 0.06 | 0.08 | 0.05 | 0.07 |
 
 R5.1 was trained and tuned on data up to 2019. † `ifs-ext` returns the raw forecast. This row removes the mean error of ECMWF's own 2000–2019 reforecasts ([`scripts/score_ifs_corrected.py`](scripts/score_ifs_corrected.py)).
 
-**R5.1 and FuXi-S2S** · Across nine starts, R5.1 had lower RMSE in 18 of 18 variable–week pairs and higher ACC in 17. FuXi-S2S had slightly higher week-5 precipitation ACC (0.211 vs 0.208). These scores compare different ensemble sizes and include R5.1’s built-in bias correction.
+The nine overlapping forecasts cover a single month. R5.1 starts from ERA5, which also supplies the verification data. ECMWF and NOAA use their own analyses. Weekly RMSE is the square root of the mean squared error across starts. ACC is averaged across starts. [Mean scores](results/examples/s2s_2020-10_scores.csv) · [Every start](results/examples/s2s_2020-10_scores_per_init.csv) · [ECMWF corrected](results/examples/s2s_2020-10_scores_ifs_corrected.csv)
 
-* **R5.1, weeks 1–2:** behind the bias-corrected ECMWF forecast for all three variables (t2m ACC 0.88 against 0.90, then 0.66 against 0.73).
-* **R5.1, weeks 3–6:** z500 ACC is higher than ECMWF's in 6 to 8 of 9 starts per week. For t2m and precipitation the two are about level. Its clear t2m lead over the *raw* ECMWF forecast is mostly bias: R5.1 has a built-in bias correction, the raw forecast has none.
-* From week 3 on, even the best RMSE values are only slightly below climatology. GEFS and CFSv2 are not bias-corrected.
-
-The nine overlapping forecasts cover a single month. R5.1 and FuXi-S2S start from ERA5, which also supplies the verification data. ECMWF and NOAA use their own analyses. Weekly RMSE is the square root of the mean squared error across starts. ACC is averaged across starts. [Mean scores](results/examples/s2s_2020-10_scores.csv) · [Every start](results/examples/s2s_2020-10_scores_per_init.csv) · [ECMWF corrected](results/examples/s2s_2020-10_scores_ifs_corrected.csv)
-
-Both weekly score plots show the raw ECMWF forecast. The temperature map illustrates a separate start on 1 October.
+The weekly score plots show the raw ECMWF forecast. The temperature map illustrates a separate start on 1 October.
 
 <img src="docs/img/s2s_2020-10_mean_scores.png" width="100%" alt="Average weekly scores for nine starts">
 <img src="docs/img/s2s_2020-10-01_week3_t2m.png" width="100%" alt="Week 3 mean 2 m temperature anomalies for 15–21 October 2020 relative to the ERA5 1990–2017 climatology">

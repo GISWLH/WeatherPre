@@ -1,4 +1,4 @@
-"""Rebuild the shared case, the weekly-only best case and the averages from the published scores.
+"""Rebuild the two published October cases and the averages from the full-grid scores.
 
 Run from the repository root after installing WeatherPre.
     python scripts/comparison_figures.py          # offline score plots
@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCORES = ROOT / "results/examples"
 IMAGES = ROOT / "docs/img"
 FOCUS = "canglong-r5.1"
-WEEKLY = [FOCUS, "fuxi-s2s", "ifs-ext", "gefs", "cfsv2", "persistence", "climatology"]
+WEEKLY = [FOCUS, "ifs-ext", "gefs", "cfsv2", "persistence", "climatology"]
 DAILY = [FOCUS, "graphcast", "pangu", "fuxi", "ifs-hres", "ifs-ens", "gefs"]
 WEEK_FILE = "s2s_2020-10_scores_per_init.csv"
 DAY_FILE = "2020-10_12_daily_scores_per_init.csv"
@@ -66,7 +66,7 @@ def load_scores(folder=SCORES):
     # The last two planned Mondays fall outside the public FuXi weather archive.
     d = d[d.init <= "2020-12-14"]
     for frame, models, starts, lead, sizes in [
-        (w, WEEKLY, 9, "week", [18, 18, 18, 15, 18, 18, 18]),
+        (w, WEEKLY, 9, "week", [18, 18, 15, 18, 18, 18]),
         (d, DAILY, 11, "lead_h", [75, 50, 40, 75, 50, 75, 75]),
     ]:
         counts = frame.groupby(["init", "model"]).rmse.count().unstack()
@@ -75,8 +75,9 @@ def load_scores(folder=SCORES):
             or set(counts.columns) != set(models)
             or not counts[models].eq(sizes, axis="columns").all().all()
             or frame.duplicated(["init", "model", "variable", lead]).any()
+            or not frame.loc[frame.model != "climatology", "acc"].between(-1, 1).all()
         ):
-            raise ValueError(f"Incomplete or duplicate scores for {lead}")
+            raise ValueError(f"Incomplete, duplicate or invalid scores for {lead}")
     return w, d
 
 
@@ -84,7 +85,7 @@ INK = "#172D46"
 MUTED = "#50677F"
 GRID = "#DFE7EF"
 COLORS = {
-    "graphcast": "#2365DC", "pangu": "#DB680F", "fuxi": "#008978", "fuxi-s2s": "#008978",
+    "graphcast": "#2365DC", "pangu": "#DB680F", "fuxi": "#008978",
     "canglong-r5.1": "#A63785", "ifs-hres": "#D63D4F", "ifs-ens": "#6143C5",
     "ifs-ext": "#2365DC", "gefs": "#147C9E", "cfsv2": "#DB680F",
     "persistence": "#47566C", "climatology": "#939FB1",
@@ -150,9 +151,9 @@ def plot_scores(scores, path, date):
 
 
 def draw(weekly, daily, images=IMAGES):
-    start, ranks = select_start(weekly, daily)
-    best = ranks.weekly.idxmin()
-    for date, filename in [(start, "s2s_2020-10_scores.png"), (best, "s2s_2020-10_best_weekly.png")]:
+    # Keep the published dates fixed when correcting the verification grid.
+    start = "2020-10-12"
+    for date, filename in [(start, "s2s_2020-10_scores.png"), ("2020-10-08", "s2s_2020-10_best_weekly.png")]:
         plot_scores(weekly[weekly.init == date], images / filename, date)
     plot_scores(daily[daily.init == start], images / "quickstart_scores.png", start)
     plot_scores(aggregate(weekly, "week", WEEKLY), images / "s2s_2020-10_mean_scores.png", "Mean · October 2020")

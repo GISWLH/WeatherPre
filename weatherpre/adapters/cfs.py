@@ -65,12 +65,14 @@ def forecast(init: dt.datetime, max_h: int, variables, out: Path) -> xr.Dataset:
         else:
             da = da * k
         res[v] = da.astype("float32").assign_attrs(units=units, long_name=ln)
-    # pressure files are on a regular 1 deg grid, flux files (t2m, prmsl?, prate) on T126 Gaussian: put all on 1 deg
-    ref = next((d for d in res.values() if d.sizes["latitude"] == 181), next(iter(res.values())))
+    # Use the pressure grid even for surface-only requests. The T126 Gaussian
+    # grid stops short of both poles, leaving missing rows when scored on WB2.
+    latitude = np.arange(90., -91., -1.)
+    longitude = np.arange(360.)
     for v, da in res.items():
-        if da.shape[1:] == ref.shape[1:]: res[v] = da.assign_coords(latitude=ref.latitude, longitude=ref.longitude)
-        else: res[v] = da.sortby("latitude").interp(latitude=ref.latitude, longitude=ref.longitude,
-                                                                    kwargs={"fill_value": "extrapolate"}).assign_attrs(da.attrs)
+        if da.shape[1:] != (181, 360):
+            res[v] = da.interp(latitude=latitude, longitude=longitude,
+                               kwargs={"fill_value": "extrapolate"}).assign_attrs(da.attrs)
     u = xr.Dataset(res)
     u = u.assign_coords(longitude=u.longitude % 360).sortby("longitude").sortby("latitude")
     it = np.datetime64(init, "ns")
