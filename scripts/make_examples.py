@@ -65,14 +65,14 @@ if "hero" in stage:           # README hero: daily means of days 1-15, every Mon
     c = cached("hero", lambda: wp.compare(M, "t2m,t850,tp,z500,msl", "15d", init=I, mean="daily"))
     daily = c.scores.groupby(["model", "variable", "lead_h"], as_index=False)[["rmse", "acc"]].mean()
     daily.round(4).to_csv(RES / "2020-10_12_daily_scores.csv", index=False)
-    maps.plot_daily(daily, str(IMG / "daily_2020-10_12_scores.png"), title="Daily means, days 1–15: average of 11 forecasts, every Monday from 5 October to 14 December 2020",
-                    subtitle="Scored against ERA5 at 1.5°. R5.1, IFS ENS and GEFS are ensemble means, the others single forecasts; dashed = physics-based. "
-                             "Public GraphCast, Pangu and IFS HRES archives end at day 10; Pangu has no precipitation.")
+    from comparison_figures import DAILY_MEAN_TITLE, plot_scores
+    plot_scores(daily, IMG / "daily_2020-10_12_scores.png", DAILY_MEAN_TITLE)
     print(c); print("skipped:", c.skipped)
 if "quickstart" in stage:     # the same four hosted models every 12 h (instantaneous fields)
     c = cached("quickstart", lambda: wp.compare(["graphcast", "pangu", "gefs", "ifs-hres"], "z500,t2m", "7d", init=INIT))
     c.summary().round(3).to_csv(RES / f"{INIT}_quickstart_scores.csv", index=False)
-    c.plot_maps(str(IMG / "quickstart_z500_maps.png"), "z500", 120)
+    from comparison_figures import height_map
+    height_map(c.forecasts)
     print(c); print(c.ranking())
 if "s2s" in stage:            # S2S: every Monday/Thursday init of October 2020, weeks 1-6, vs ERA5 weekly means
     S2S_MODELS = ["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "climatology"]
@@ -82,7 +82,7 @@ if "s2s" in stage:            # S2S: every Monday/Thursday init of October 2020,
     c = cached("s2s_oct2020", run_s2s)
     # FuXi-S2S is scored independently on CUDA. Preserve it when refreshing the other models.
     import pandas as pd
-    from comparison_figures import WEEK_FILE, draw, load_scores
+    from comparison_figures import WEEK_FILE, draw, load_scores, temperature_map
     existing = pd.read_csv(RES / WEEK_FILE)
     fuxi = existing.loc[existing.model == "fuxi-s2s"]
     if len(fuxi) != 9 * 3 * 6 or c.skipped:
@@ -94,6 +94,6 @@ if "s2s" in stage:            # S2S: every Monday/Thursday init of October 2020,
     scores.round(4).to_csv(RES / WEEK_FILE, index=False)
     means.round(3).to_csv(RES / "s2s_2020-10_scores.csv", index=False)
     draw(*load_scores())
-    for wk in (1, 3):
-        c.plot_maps(str(IMG / f"s2s_2020-10-01_week{wk}_t2m.png"), "t2m", wk)
+    c.plot_maps(str(IMG / "s2s_2020-10-01_week1_t2m.png"), "t2m", 1)
+    temperature_map(c.forecasts)
     print(c); print(c.ranking("acc")); print("skipped:", c.skipped)

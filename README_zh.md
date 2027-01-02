@@ -13,9 +13,9 @@
 
 [English](README.md) · [中文](README_zh.md) · [示例](docs/EXAMPLES.md) · [调研](docs/SURVEY.md) · [GPU 路线](docs/GPU.md) · [贡献指南](CONTRIBUTING.md)
 
-<img src="docs/img/quickstart_scores.png" width="100%" alt="选取的 2020 年 10 月 12 日逐日预报评分">
+<img src="docs/img/quickstart_scores.png" width="100%" alt="2020 年 10 月 12 日起报的七个模型逐日 RMSE 和距平相关">
 
-**精选个例 · 2020 年 10 月 12 日起报** · [第 1–6 周与 FuXi-S2S 对比](docs/img/s2s_2020-10_scores.png) · [11 次起报的逐日平均评分](docs/img/daily_2020-10_12_scores.png) · [9 次起报的逐周平均评分](docs/img/s2s_2020-10_mean_scores.png)
+[第 1–6 周](docs/img/s2s_2020-10_scores.png) · [11 次起报的逐日平均评分](docs/img/daily_2020-10_12_scores.png) · [9 次起报的逐周平均评分](docs/img/s2s_2020-10_mean_scores.png)
 
 </div>
 
@@ -76,17 +76,18 @@ weatherpre compare ifs-ext,gefs,cfsv2,climatology t2m 6w --init 2020-10-01
 ## 📊 精度示例
 
 <!-- S2S:START -->
-**第 1–6 周的周平均预报与 ERA5 对比** · 2020 年 10 月每周一和周四，共 9 次起报
+**第 1–6 周的周平均预报与 ERA5 对比** · [2020 年 10 月 8 日](docs/img/s2s_2020-10_best_weekly.png) · [2020 年 10 月 12 日](docs/img/s2s_2020-10_scores.png)
 
-**10 月 12 日起报**的 2 米气温，R5.1 连续 6 周 RMSE 最低。合计气温、500 hPa 位势高度和降水，18 项周 RMSE 中有 12 项排第一。
+<img src="docs/img/s2s_2020-10_scores.png" width="100%" alt="2020 年 10 月 12 日起报的逐周 RMSE 和距平相关">
 
-页首的逐日图和下面的周图用同一个起报日。我们在评分后，从两组样本共有的 4 个周一中选择。10 月 12 日和 19 日的 18 项周 RMSE 平均名次均为 1.50。再比较 5 个变量、15 天的逐日平均名次，12 日为 3.65，19 日为 3.80，因此选 12 日。每项只排该时效有预报的模式，距平持续、气候态及另行订正的 ECMWF 不参排。
+<details>
+<summary>示例起报日的选择方法</summary>
 
-<img src="docs/img/s2s_2020-10_scores.png" width="100%" alt="选定起报日的周平均误差和距平相关，含 FuXi-S2S">
+评分后，按 R5.1 在各时效可用预报模型中的周 RMSE 平均名次选择日期。逐日和逐周样本共有 4 个周一，其中 10 月 12 日与 19 日周平均名次相同，再按逐日平均名次选出 12 日。10 月 8 日的示例按相同的周评分标准从全部 9 次起报中选出。
 
-单看 9 次周预报，[10 月 8 日](docs/img/s2s_2020-10_best_weekly.png)的平均名次最好（1.33）。这天是周四，逐日样本只覆盖周一。
+</details>
 
-**全部 9 次起报** · 下表和后面的平均分数图覆盖 10 月全部样本。可直接读取的预报用以下命令计算。
+**全部 9 次起报** · 2020 年 10 月每周一和周四。可直接读取的预报用以下命令计算。
 
 ```python
 cmp = wp.compare(["canglong-r5.1", "ifs-ext", "gefs", "cfsv2", "persistence", "climatology"], "t2m,z500,tp", "6w", init="2020-10-01..2020-10-29")
@@ -148,7 +149,7 @@ R5.1 的训练和调整只用到 2019 年为止的数据。† `ifs-ext` 返回�
 两张周评分图均采用未订正的 ECMWF 预报。下方的气温地图单独展示 10 月 1 日起报的例子。
 
 <img src="docs/img/s2s_2020-10_mean_scores.png" width="100%" alt="9 次起报的周平均预报评分">
-<img src="docs/img/s2s_2020-10-01_week3_t2m.png" width="100%">
+<img src="docs/img/s2s_2020-10-01_week3_t2m.png" width="100%" alt="2020 年 10 月 15–21 日第 3 周的 2 米气温相对 ERA5 1990–2017 年气候态的距平">
 <!-- S2S:END -->
 
 **第 1–15 天的日平均预报与 ERA5 对比，1.5° 网格** · 2020 年 10 月 5 日至 12 月 14 日每周一
@@ -174,6 +175,8 @@ R5.1 的训练和调整只用到 2019 年为止的数据。† `ifs-ext` 返回�
 集合平均（R5.1、IFS ENS、GEFS）在较长时效的误差小于单次预报，部分原因是平均带来的平滑。所有模型都取 00、06、12、18 UTC 的平均（降水为 24 小时总量），都未做偏差订正。起报日在评分之前就已确定；FuXi 存档到 12 月中旬为止，所以原计划的最后两次起报（12 月 21 日和 28 日）只列在逐次分数文件中，加上它们结论不变。[平均分数](results/examples/2020-10_12_daily_scores.csv) · [每个起报日](results/examples/2020-10_12_daily_scores_per_init.csv) · [2020-10-03 单次起报的 12 小时分数](results/examples/2020-10-03_quickstart_scores.csv)。
 
 更多（2020-10-03 起报的未来 48 小时 / 一周 / 15 天、最新实时循环）：[docs/EXAMPLES.md](docs/EXAMPLES.md)。
+
+<img src="docs/img/quickstart_z500_maps.png" width="100%" alt="2020 年 10 月 3 日起报的第 5 天 500 hPa 位势高度预报">
 
 ## 🗂️ 模型列表
 
